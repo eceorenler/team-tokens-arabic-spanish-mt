@@ -1,0 +1,29 @@
+{
+  "model": "facebook/nllb-200-distilled-600M",
+  "model_revision": null,
+  "language_codes": {
+    "arb": "arb_Arab",
+    "spa": "spa_Latn",
+    "eng": "eng_Latn",
+    "ary": "ary_Arab"
+  },
+  "directions": {
+    "arb-spa": "arb_Arab -> spa_Latn",
+    "spa-arb": "spa_Latn -> arb_Arab",
+    "ary-spa": "ary_Arab -> spa_Latn"
+  },
+  "pivot": "source -> eng_Latn -> target, same checkpoint, English string saved",
+  "decoding": {
+    "num_beams": 4,
+    "max_new_tokens": 256,
+    "batch_size": 16,
+    "forced_bos_token_id": "target language code"
+  },
+  "seed": 20261210,
+  "test_manifest_sha256": "104dfeee8ae3779f59ee577cd6db8136f8472c0421f41d37e586d28a1c772ad8",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "python": "3.13.18",
+  "run_date": "2026-12-10T19:05:15+00:00"
+}

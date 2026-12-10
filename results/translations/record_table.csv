@@ -1,0 +1,7 @@
+run_id,direction,route,model,beams,seed,date,test_set,output_file
+P3-arb-spa-direct,arb_Arab -> spa_Latn,direct,facebook/nllb-200-distilled-600M,4,20261210,2026-12-10T19:05:15+00:00,"FLORES+ devtest, 200 frozen (data/test_manifest.csv)",results/translations/arb-spa/direct_outputs.csv
+P3-arb-spa-pivot,arb_Arab -> spa_Latn,pivot,facebook/nllb-200-distilled-600M,4,20261210,2026-12-10T19:05:15+00:00,"FLORES+ devtest, 200 frozen (data/test_manifest.csv)",results/translations/arb-spa/pivot_outputs.csv
+P3-spa-arb-direct,spa_Latn -> arb_Arab,direct,facebook/nllb-200-distilled-600M,4,20261210,2026-12-10T19:05:15+00:00,"FLORES+ devtest, 200 frozen (data/test_manifest.csv)",results/translations/spa-arb/direct_outputs.csv
+P3-spa-arb-pivot,spa_Latn -> arb_Arab,pivot,facebook/nllb-200-distilled-600M,4,20261210,2026-12-10T19:05:15+00:00,"FLORES+ devtest, 200 frozen (data/test_manifest.csv)",results/translations/spa-arb/pivot_outputs.csv
+P3-ary-spa-direct,ary_Arab -> spa_Latn,direct,facebook/nllb-200-distilled-600M,4,20261210,2026-12-10T19:05:15+00:00,"FLORES+ devtest, 200 frozen (data/test_manifest.csv)",results/translations/ary-spa/direct_outputs.csv
+P3-ary-spa-pivot,ary_Arab -> spa_Latn,pivot,facebook/nllb-200-distilled-600M,4,20261210,2026-12-10T19:05:15+00:00,"FLORES+ devtest, 200 frozen (data/test_manifest.csv)",results/translations/ary-spa/pivot_outputs.csv

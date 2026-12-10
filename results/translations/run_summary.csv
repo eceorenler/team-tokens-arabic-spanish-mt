@@ -1,0 +1,4 @@
+direction,sentences,empty_direct,empty_pivot,wrong_lang_direct,wrong_lang_pivot_english,wrong_lang_pivot,minutes
+arb-spa,200,0,0,0,2,0,1.8
+spa-arb,200,0,0,0,2,0,2.0
+ary-spa,200,0,0,0,3,0,1.8
