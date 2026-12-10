@@ -1,0 +1,9 @@
+split,language,sentences,empty,avg_words,avg_chars
+dev,arb_Arab,997,0,18.8,110.9
+dev,spa_Latn,997,0,24.9,149.6
+dev,eng_Latn,997,0,21.0,125.6
+dev,ary_Arab,997,0,18.4,108.2
+devtest,arb_Arab,1012,0,19.4,114.9
+devtest,spa_Latn,1012,0,25.8,155.1
+devtest,eng_Latn,1012,0,21.6,130.4
+devtest,ary_Arab,1012,0,18.9,112.1

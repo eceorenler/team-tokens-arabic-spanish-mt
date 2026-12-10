@@ -1,0 +1,16 @@
+{
+  "dataset": "openlanguagedata/flores_plus",
+  "split": "devtest",
+  "languages": {
+    "arb": "arb_Arab",
+    "spa": "spa_Latn",
+    "eng": "eng_Latn",
+    "ary": "ary_Arab"
+  },
+  "filter": "English 5–60 words",
+  "n_test": 200,
+  "n_eval_per_direction": 60,
+  "seed": 20261210,
+  "test_manifest_sha256": "104dfeee8ae3779f59ee577cd6db8136f8472c0421f41d37e586d28a1c772ad8",
+  "frozen_at": "2026-12-10T18:18:38"
+}
