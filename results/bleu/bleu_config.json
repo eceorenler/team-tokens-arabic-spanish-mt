@@ -1,0 +1,10 @@
+{
+  "signatures": {
+    "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+  },
+  "n_bootstrap": 1000,
+  "seed": 20261210,
+  "arabic_normalisation": "alef forms -> ا, ى -> ي, diacritics and tatweel removed (spa-arb only)",
+  "test_manifest_sha256": "104dfeee8ae3779f59ee577cd6db8136f8472c0421f41d37e586d28a1c772ad8"
+}

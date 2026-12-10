@@ -1,0 +1,4 @@
+direction,step,BLEU,chrF
+arb-spa,pivot step 1 (source -> English),37.92,63.75
+ary-spa,pivot step 1 (source -> English),26.88,52.86
+spa-arb,pivot step 1 (source -> English),30.74,60.64

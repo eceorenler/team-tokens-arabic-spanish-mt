@@ -1,0 +1,7 @@
+direction,route,BLEU,chrF
+arb-spa,direct,19.81,49.32
+arb-spa,pivot,20.12,49.25
+ary-spa,direct,15.51,43.63
+ary-spa,pivot,15.32,43.1
+spa-arb,direct,12.0,46.89
+spa-arb,pivot,13.34,48.44
