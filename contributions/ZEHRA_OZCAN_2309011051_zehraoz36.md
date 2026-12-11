@@ -9,7 +9,7 @@
 
 I ran the LLM judge for all three directions (Arabic → Spanish, Spanish → Arabic, Darija → Spanish). For each direction the judge compared the direct and the English-pivot translation of the same 200 frozen FLORES+ sentences in three rounds, without knowing which translation came from which route: 3 directions × 3 rounds × 200 sentences = **1,800 judgments**, all with one model, no failed items. The main finding is that the judge has a **position bias**: when A and B swap places, about one third of its decisions change, and it prefers whichever translation is shown first.
 
-For the bonus I added two more judges, from two companies (Google and Anthropic), on the 60 items per direction that the bilingual reviewer also judges. A larger model is much less sensitive to the order of A and B (85–92% position consistency against 65–75% for the main judge), and the judges agree only moderately with each other (Cohen's kappa 0.41–0.74), least of all on Darija.
+For the bonus I added two more judges, from two companies (Google and Anthropic), on the 60 items per direction that the bilingual reviewer also judges. A larger model is much less sensitive to the order of A and B (85–92% position consistency against 65–75% for the main judge), and the judges agree only moderately with each other (Cohen's kappa 0.41–0.74), least of all on Darija. The council (majority of the three) agrees with the bilingual reviewer more than the main judge in all three directions (kappa 0.36–0.51 against 0.29–0.44).
 
 ## Overview of my contributions
 
@@ -24,6 +24,8 @@ For the bonus I added two more judges, from two companies (Google and Anthropic)
 | 7 | Bonus: council of judges notebook (3 judges, 2 companies) | `notebooks/05c_council_judges.ipynb` (`f475f70`) |
 | 8 | Bonus: extra judges' decisions, council decision, inter-judge kappa | `results/judge/council/` (`b2f1ee9`) |
 | 9 | README: progress list and repository layout | `README.md` (`f55d5f7`) |
+| 10 | Bonus: each judge and the council against the bilingual reviewer (kappa with bootstrap intervals) | `notebooks/05e_council_vs_reviewer.ipynb`, `results/judge/council/council_vs_reviewer_kappa.csv` |
+| 11 | Record table rows for the council runs (P5c) | `results/translations/record_table.csv` |
 
 ## 1. Setup
 
@@ -105,7 +107,20 @@ What this shows:
 - The judges agree only moderately (kappa 0.41–0.74), so the choice of judge changes the result. One judge alone is not enough.
 - The highest agreement (0.740) is between the two Google models, on Spanish → Arabic; in the other directions the pairs are close. This fits the instructor's warning that judges from the same company can be too similar.
 - Agreement is lowest on Darija in every pair: the judges disagree most when the source is a dialect.
-- Which judge (or the council) is closest to the bilingual reviewer is measured in Phase 6.
+**Agreement with the bilingual reviewer (round 1), Cohen's kappa, 60 items, 95% bootstrap interval:**
+
+| Direction | flash-lite (main) | gemini-3.8-flash | claude-haiku-5-5 | Council |
+|---|---:|---:|---:|---:|
+| Arabic → Spanish | 0.293 (0.13–0.46) | 0.298 (0.12–0.47) | **0.416** (0.25–0.58) | 0.356 (0.18–0.53) |
+| Spanish → Arabic | 0.328 (0.17–0.48) | 0.370 (0.22–0.53) | **0.432** (0.27–0.59) | 0.395 (0.24–0.55) |
+| Darija → Spanish | 0.442 (0.29–0.60) | 0.395 (0.24–0.55) | 0.419 (0.28–0.56) | **0.509** (0.36–0.66) |
+
+The main judge's values are the same as in Phase 6 (`results/judge/kappa_results.csv`), which checks the calculation.
+
+- The council agrees with the reviewer more than the main judge in all three directions.
+- Alone, the Anthropic judge is the closest to the reviewer on MSA; on Darija the council is.
+- `gemini-3.8-flash` is the most consistent judge (position consistency 85–92%) but is not closer to the reviewer: consistent is not the same as right.
+- With 60 items per direction the intervals overlap widely, so these differences are a tendency, not a proven ranking.
 
 ## 5. Problems and how they were handled
 
