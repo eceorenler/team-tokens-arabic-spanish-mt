@@ -1,0 +1,11 @@
+direction,sentence_id,info_id,pivot_english_marks,note
+arb-spa,3,1,no,"English intermediate: 'Sarah Danius - the permanent secretary'; only the name shows the gender"
+arb-spa,208,1,no,"English intermediate: 'Daniela Lantin, a United Nations disease expert'; only the name shows the gender"
+arb-spa,590,1,no,"English intermediate: 'the original parents' (dual lost); it also moves 'two' to 'two other couples'"
+arb-spa,706,1,no,"English intermediate: 'Be firm in rejecting men'; addressee gender lost"
+arb-spa,925,1,no,"English intermediate: 'as you can see'; plural addressee lost"
+spa-arb,3,1,yes,"English intermediate: 'because she could not contact Bob Dylan'; 'she' keeps the gender"
+spa-arb,706,1,no,"English intermediate: 'Be resounding in rejecting men'; addressee gender lost"
+ary-spa,3,1,no,"English intermediate: 'Sarah Danius'; only the name shows the gender"
+ary-spa,208,1,no,"English intermediate: 'Daniela Lantin, a United Nations epidemiologist'; only the name shows the gender"
+ary-spa,706,1,no,"English intermediate: 'You have to be firm'; addressee gender lost"

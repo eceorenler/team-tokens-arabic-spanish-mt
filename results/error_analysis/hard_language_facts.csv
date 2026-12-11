@@ -1,0 +1,9 @@
+fact,msa,darija,note,source_file
+Darija source identical to the MSA source (of 200),4,,"ids [641, 654, 997, 847]",data/test_manifest.csv
+Pivot step 1 corpus chrF (source -> English),63.75,52.86,,results/bleu/pivot_step1_english.csv
+Reviewer answered 'review' (of 60),1,14,,results/human_review/reviewer_decisions.csv
+Judge round 1 answered 'review' (of 200),8,22,,results/judge/<dir>/round1.csv
+Judge/reviewer disagreements where the reviewer flagged a broken pair,0,9,,results/judge/disagreements.csv
+Error-free direct translations on the paired 60,22,13,,results/error_analysis/error_labels_by_route.csv
+Error-free pivot translations on the paired 60,22,13,,results/error_analysis/error_labels_by_route.csv
+Output language check separates MSA from Darija,no,no,detect_lang only sees the script,notebooks/03_translation_direct_pivot.ipynb

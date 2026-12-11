@@ -1,0 +1,250 @@
+direction,subset,sentence_id,category,severity,span,origin,note
+arb-spa,eval60,91,meaning_shift,minor,materia natural,step1_english,"English already says ""natural matter"" instead of regular matter."
+arb-spa,eval60,115,meaning_shift,major,meningitis,step1_english,"English already says ""meningitis vaccine"" for encephalitis."
+arb-spa,eval60,121,meaning_shift,minor,impresión,step1_english,"English already says ""printing of banknotes"" instead of engraving."
+arb-spa,eval60,121,meaning_shift,minor,fotografías,step1_english,"English already says ""photographs of the prime minister"" instead of portraits."
+arb-spa,eval60,131,meaning_shift,major,Llegué a esta conclusión,step1_english,"English already has first person ""I came to this conclusion""."
+arb-spa,eval60,131,meaning_shift,minor,que he visto,step1_english,"English already says ""I've seen"" instead of sent to her."
+arb-spa,eval60,131,fluency,minor,alentamientos,step2,"English ""encouragement"" is fine; non-standard Spanish noun introduced in step 2."
+arb-spa,eval60,137,fluency,minor,cesaron que extenderían el sedimento,step1_english,"English already broken: ""seasonal flooding ceased which would spread sediment""."
+arb-spa,eval60,139,meaning_shift,major,el pez gato,step1_english,"English already says ""catfish"" for humpback chub."
+arb-spa,eval60,143,meaning_shift,minor,quedó impresionada con su despedida,step1_english,"English already says ""was impressed with her farewell""."
+arb-spa,eval60,160,meaning_shift,major,superficie del océano,step1_english,"English already says ""cooler than the ocean surface""."
+arb-spa,eval60,281,fluency,minor,lo golpeó,step1_english,"English already uses wrong pronoun: ""when the car hit him""; Spanish lo follows it."
+arb-spa,eval60,293,omission,minor,,step1_english,"English ""a continued military presence"" already omits the valley."
+arb-spa,eval60,313,meaning_shift,major,y dispararon a Mendoza,step1_english,"English already says photographers ""shot Mendoza""."
+arb-spa,eval60,345,meaning_shift,major,zanahoria,step1_english,"English already says ""carrot juice""."
+arb-spa,eval60,345,meaning_shift,minor,o contenido,step1_english,"English already says ""the acidity or content"" instead of alkalinity."
+arb-spa,eval60,349,meaning_shift,minor,y una especie de corteza,step1_english,"English already garbled: ""making it feel strange and a kind of crust""."
+arb-spa,eval60,413,meaning_shift,major,de que no son reconocidas,step1_english,"English already says ""evidence that they are not recognized""."
+arb-spa,eval60,468,fluency,minor,donde sostienes la mano al arco,step1_english,"English already garbled: ""where you hold your hand to the bow""."
+arb-spa,eval60,468,meaning_shift,minor,tirarlo,step2,"English ""pulling it"" is correct; Spanish tirarlo suggests throwing."
+arb-spa,eval60,502,meaning_shift,minor,se refieren a su membresía,step1_english,"English already says ""refer to their membership""."
+arb-spa,eval60,502,meaning_shift,minor,el uso de varios símbolos para un estilo,step1_english,"English already says ""use of various symbols for a style""."
+arb-spa,eval60,502,meaning_shift,major,costo,step1_english,"English already says ""clothing, cost, and terminology""."
+arb-spa,eval60,570,fluency,minor,fue por John Nixon,step2,"English ""was by John Nixon"" is natural; awkward agent construction only in Spanish."
+arb-spa,eval60,570,meaning_shift,minor,vestíbulo,step1_english,"English already says ""in the lobby of Independence Hall""."
+arb-spa,eval60,583,meaning_shift,major,la intrusión humana,step1_english,"English already says ""adapted greatly to human intrusion""."
+arb-spa,eval60,607,meaning_shift,minor,y conocer a otros en el camino,unclear,"English ""to go to their workplaces and meet others"" ambiguous: purpose or finite verb."
+arb-spa,eval60,607,fluency,minor,donde acaban de salir,step2,"English ""working where they just left"" acceptable; Spanish lacks required de donde."
+arb-spa,eval60,660,meaning_shift,minor,y poseyendo,step1_english,"English already says ""has been doing and possessing""."
+arb-spa,eval60,693,fluency,minor,en el punto más sur,step2,"English ""at the southernmost point"" is fluent; awkward Spanish superlative added in step 2."
+arb-spa,eval60,693,meaning_shift,minor,hermosa casa natural sin explotar,step1_english,"English already says ""beautiful, untapped nature house""."
+arb-spa,eval60,693,name,minor,Masuka,step1_english,"English already has ""Masuka""."
+arb-spa,eval60,847,name,minor,Cushamo,step1_english,"English already has ""Cushamo Valley""."
+arb-spa,eval60,875,meaning_shift,major,las heladas,step1_english,"English already says ""frost"" instead of hail."
+arb-spa,eval60,875,meaning_shift,major,la inactividad excesiva,step1_english,"English already says ""excessive inactivity""."
+arb-spa,eval60,875,meaning_shift,major,deslizamientos de tierra,step1_english,"English already says ""landslides"" instead of cyclones."
+arb-spa,eval60,876,meaning_shift,major,glaciares,step1_english,"English already says ""glaciers"" instead of ice storms."
+arb-spa,eval60,887,meaning_shift,major,ser examinadas antes de la cirugía,step1_english,"English already says ""to be screened before surgery""."
+arb-spa,eval60,932,meaning_shift,minor,las leyes de las aerolíneas nacionales,step1_english,"English already says ""domestic airline laws"" instead of internal regulations."
+arb-spa,eval60,949,name,major,scooter 403,step1_english,"English already says ""The Scooter 403""."
+arb-spa,eval60,949,omission,minor,,step1_english,"English ""The Scooter 403"" already lacks the word bus."
+arb-spa,rq3_pair,13,name,major,Los Estados Unidos,step1_english,"English already says ""The United States of America supports""."
+arb-spa,rq3_pair,13,needs_context,minor,la misión,step1_english,"English already says ""supports the mission""."
+arb-spa,rq3_pair,30,meaning_shift,minor,eje estrecho,step1_english,"English already says ""the narrow axis""."
+arb-spa,rq3_pair,30,meaning_shift,minor,una evolución posterior de estas otras características,step1_english,"English already says ""a later evolution of these other features""."
+arb-spa,rq3_pair,46,needs_context,minor,Dijo,step1_english,"English already has ""He stated""; name Hu lost in step 1."
+arb-spa,rq3_pair,69,meaning_shift,major,estuvo en su recepción discutiendo asuntos,step1_english,"English already makes Wong subject: ""was at his reception discussing""."
+arb-spa,rq3_pair,69,name,minor,Singh,step1_english,"English already has ""Wong Kan Singh""."
+arb-spa,rq3_pair,88,meaning_shift,major,La mayor parte del trabajo teórico se hizo,step1_english,"English already says ""Most of the theoretical work was done""."
+arb-spa,rq3_pair,88,name,major,galaxia de arco,step1_english,"English already says ""the arc galaxy""."
+arb-spa,rq3_pair,111,omission,minor,,step2,"English keeps ""for about a day""; approximation dropped in Spanish."
+arb-spa,rq3_pair,159,meaning_shift,minor,resultan ser posibles cuevas,step1_english,"English already says temperature changes ""turn out to be possible caves""."
+arb-spa,rq3_pair,169,meaning_shift,minor,un antiguo teatro de radio,step2,"English ""an old-fashioned radio theater"" is correct; Spanish antiguo means old."
+arb-spa,rq3_pair,169,meaning_shift,minor,nuevo y gritando,step1_english,"English already literal: ""new and screaming!""; Spanish gerund adds ungrammaticality."
+arb-spa,rq3_pair,200,name,minor,Yokimsen,step1_english,"English already has ""Anna Yokimsen""."
+arb-spa,rq3_pair,200,name,minor,Sarenin,step1_english,"English already has ""Katia Sarenin""."
+arb-spa,rq3_pair,244,fluency,minor,que se separan,step2,"English ""separating"" is tense-neutral; present-tense clash arises only in Spanish."
+arb-spa,rq3_pair,250,name,minor,Hokurico,step1_english,"English already has ""Hokurico Electric Power Company""."
+arb-spa,rq3_pair,250,meaning_shift,minor,ningún rastro del terremoto,step1_english,"English already says ""any traces of the earthquake""."
+arb-spa,rq3_pair,250,name,minor,Cheka,step1_english,"English already has ""the Cheka nuclear power plant""."
+arb-spa,rq3_pair,298,omission,minor,,step1_english,"English ""fifth interim council"" already omits electoral."
+arb-spa,rq3_pair,312,fluency,minor,Se liberaron temprano a seis rehenes,step2,"English ""Six hostages were released"" fine; Spanish impersonal-se agreement error."
+arb-spa,rq3_pair,318,numeral,minor,los registros de vuelo,step1_english,"English ""recovered flight logs"" already loses the dual (two recorders)."
+arb-spa,rq3_pair,362,meaning_shift,major,cutaneos,step1_english,"English already has ""called cutanees""."
+arb-spa,rq3_pair,374,needs_context,minor,Los pueblos indígenas,step1_english,"English already says ""Indigenous peoples""."
+arb-spa,rq3_pair,374,meaning_shift,major,que prometimos,step1_english,"English already says ""as we promised""."
+arb-spa,rq3_pair,444,meaning_shift,major,ha hundido aguas internacionales,step1_english,"English already says ""Britain has sunk international waters""."
+arb-spa,rq3_pair,480,meaning_shift,minor,La Alta Edad Media,step2,"English ""High Middle Ages"" correct; Spanish Alta Edad Media is the wrong period."
+arb-spa,rq3_pair,520,name,minor,Amy,step1_english,"English already has ""by Amy and McCord""."
+arb-spa,rq3_pair,530,needs_context,minor,recursos vegetales eran los más fáciles de acceder,step1_english,"English already says ""Plant resources were the easiest to access""."
+arb-spa,rq3_pair,560,meaning_shift,major,se convirtió en un nombre familiar,step1_english,"English already says ""This became a familiar name""."
+arb-spa,rq3_pair,568,meaning_shift,minor,el congresista John Hancock,step1_english,"English already says ""Congressman John Hancock""."
+arb-spa,rq3_pair,578,meaning_shift,minor,se denominan números binarios,step1_english,"English already says ""referred to as binary numbers""."
+arb-spa,rq3_pair,596,fluency,minor,autociclos,step1_english,"English already uses non-standard coinage ""self-cycles""; Spanish calques it."
+arb-spa,rq3_pair,603,meaning_shift,minor,solo se pueden transmitir a los niños,step1_english,"English already misplaces only: ""can only be passed on to children""."
+arb-spa,rq3_pair,649,meaning_shift,major,con poca o ninguna simetría,step1_english,"English already says ""little or no symmetry""."
+arb-spa,rq3_pair,670,meaning_shift,minor,superar las barreras para la aparición,step1_english,"English already says ""overcoming barriers to the emergence""."
+arb-spa,rq3_pair,686,name,minor,Bennett High School,step1_english,"English already has ""Bennett High School""."
+arb-spa,rq3_pair,706,meaning_shift,major,no hagas que las diferencias culturales sean aceptables,step1_english,"English already says ""do not make cultural differences acceptable!""."
+arb-spa,rq3_pair,726,name,minor,tarjeta salvaje,step2,"English keeps the name ""Wild Card""; literal Spanish rendering introduced in step 2."
+arb-spa,rq3_pair,731,fluency,minor,donde los colonos británicos lo tomaron,step1_english,"English already has redundant pronoun: ""took it as their own place""."
+arb-spa,rq3_pair,777,meaning_shift,major,están llenas de una buena variedad de tiendas,step1_english,"English already reads ""crowded with a good array of shops""."
+arb-spa,rq3_pair,777,omission,major,,step1_english,"English already omits ""Swimming is safe""."
+arb-spa,rq3_pair,818,meaning_shift,major,no hay vacío,step1_english,"English already says ""If there's no vacuum""."
+arb-spa,rq3_pair,818,omission,major,,step1_english,"English ""don't like to wear socks"" already drops ironed; step 2 also drops wear."
+arb-spa,rq3_pair,819,fluency,minor,(que puede,step2,"English ""(which may crush"" is grammatical; Spanish needs lo que."
+arb-spa,rq3_pair,819,meaning_shift,major,aplastarla,step1_english,"English already says ""which may crush or burn it""."
+arb-spa,rq3_pair,858,omission,minor,,step2,"English keeps ""acts somewhat like""; hedge dropped in Spanish."
+arb-spa,rq3_pair,950,name,minor,Fátima la Grande,step1_english,"English already has ""Our Lady of Fatima the Great""."
+arb-spa,rq3_pair,1005,meaning_shift,minor,la noche ártica,step1_english,"English already says ""you'll experience Arctic night""."
+arb-spa,rq3_pair,1009,meaning_shift,major,apodos profesionales,step1_english,"English already says ""occupational nicknames""."
+spa-arb,eval60,3,gender_number_address,minor,الأمين الدائم,step2,English 'Sara Danius' and 'she could not contact' signal female; Arabic used masculine
+spa-arb,eval60,3,fluency,minor,لجنة أكاديمية السويد,step2,English 'secretary of the Swedish Academy's Committee' fine; Arabic dropped the preposition
+spa-arb,eval60,3,meaning_shift,minor,لإرسال جائزة الأدب,unclear,Awkward calque 'communicate the 2016 Literature Prize to him' invites a 'transmit/send' reading
+spa-arb,eval60,6,meaning_shift,major,مكبر,unclear,'Wi-Fi buzzer' already loses 'doorbell'; Arabic further shifted to amplifier
+spa-arb,eval60,63,fluency,minor,القضايا السهلة لحلها,step2,'easy-to-resolve cases' is fine; unnatural construction arose in Arabic
+spa-arb,eval60,72,gender_number_address,minor,طلبت لايتون,step2,"'Layton had requested' is gender-neutral; Arabic chose feminine, inconsistently"
+spa-arb,eval60,72,meaning_shift,minor,قانون البيئة المحافظ,step1_english,'conservative environmental law' already drops the Conservatives' possessive
+spa-arb,eval60,72,fluency,minor,صياغه,step2,'to its wording' is correct; Arabic misspelled the possessive form
+spa-arb,eval60,80,fluency,minor,العاصفة العاشرة المسمى,step2,'the tenth named storm' is fine; gender agreement error only in Arabic
+spa-arb,eval60,119,fluency,minor,هو معروف جدا انه,step2,'are so recognized that he has become' is fine; Arabic construction broken
+spa-arb,eval60,119,meaning_shift,minor,الفيلاتيل,step2,"'among philatelists' is correct; Arabic rendered the hobby, not the people"
+spa-arb,eval60,119,omission,major,,step1_english,pivot English ends after 'among philatelists'; second sentence already missing
+spa-arb,eval60,168,meaning_shift,minor,تعزيزها,step1_english,'dramatically versified' already garbles 'diversified'; Arabic guessed strengthened
+spa-arb,eval60,168,meaning_shift,minor,للأجهزة المحمولة,step2,'for laptops' is correct; Arabic generalized to portable devices
+spa-arb,eval60,175,meaning_shift,minor,ولقي,step2,'blamed the southern protesters' is correct; wrong Arabic verb chosen
+spa-arb,eval60,175,meaning_shift,major,في الهجوم,unclear,'for the rampage' already leans toward violence; Arabic narrowed it to attack
+spa-arb,eval60,207,fluency,minor,ذكرت معهد,step2,'The Institute ... has mentioned' fine; verb gender agreement error in Arabic
+spa-arb,eval60,207,meaning_shift,major,محاكمات,step1_english,'independent trials' already mistranslates 'ensayos' (studies)
+spa-arb,eval60,207,meaning_shift,major,للأمم المتحدة في نيبال,step1_english,'the UN peacekeeping battalion in Nepal' already wrong for Nepalese battalion
+spa-arb,eval60,265,meaning_shift,minor,الأسطورة,unclear,'with the legend 18' is ambiguous; Arabic picked the myth sense
+spa-arb,eval60,269,gender_number_address,minor,عمرهم,step2,'aged 25 and 21' is fine; dual vs plural error only in Arabic
+spa-arb,eval60,269,omission,major,,step1_english,"pivot English ends at 'respectively, died'; driver sentence already missing"
+spa-arb,eval60,301,meaning_shift,major,تسبب في عدم إجراء الانتخابات,step2,'were provoked by the fact that elections are not held' is correct
+spa-arb,eval60,304,addition,minor,شركة METI,step2,'METI announced' has no 'company'; Arabic added it
+spa-arb,eval60,304,meaning_shift,minor,آبل أعلنت عن,unclear,"'Apple had reported' drops recipient 'to them', easily read as announced"
+spa-arb,eval60,304,meaning_shift,major,الاحتباس الحراري,step2,'incidents of overheating' is correct; Arabic gave global warming
+spa-arb,eval60,320,name,major,(مون),step1_english,'Moon was the first queen' already translates the name Luna
+spa-arb,eval60,320,omission,major,,step1_english,"pivot English ends at 'something unique, like her'; 'strong woman' already missing"
+spa-arb,eval60,323,meaning_shift,minor,رئيسة الوزراء بالعمل,step2,'acting prime minister' is correct; Arabic calqued 'acting' as garbled phrase
+spa-arb,eval60,355,meaning_shift,minor,الأقمار الصناعية,step2,'The satellite was sent' is singular; Arabic pluralized
+spa-arb,eval60,385,meaning_shift,major,والدجاج الملكي,step1_english,'royal turkeys' already mistranslates 'pavos reales' (peacocks)
+spa-arb,eval60,385,meaning_shift,major,والخفافيش,step2,'snails' is correct in English; Arabic gave bats
+spa-arb,eval60,385,meaning_shift,major,الزنبور,step1_english,'the lily' already mistranslates dormouse; Arabic distorted further to hornet
+spa-arb,eval60,431,meaning_shift,minor,علاقته الأبعادية,step1_english,"'its dimensional relationship' already a calque, not aspect ratio"
+spa-arb,eval60,441,meaning_shift,major,القبة المركزية,step1_english,'The central dome of the church' already mistranslates cupula (leadership)
+spa-arb,eval60,441,meaning_shift,minor,التركيز على السلطة,step2,'this concentration of power and money' is correct; Arabic used focus on
+spa-arb,eval60,463,meaning_shift,minor,المعجزات,step2,'Of the seven wonders' is correct; Arabic chose miracles
+spa-arb,eval60,463,fluency,minor,السبعة,step2,'seven wonders' fine; numeral gender agreement error only in Arabic
+spa-arb,eval60,463,name,major,غزة,step2,'the Great Pyramid of Giza' is correct; Arabic rendered Gaza
+spa-arb,eval60,541,meaning_shift,major,العلمانية,step1_english,'laism is very simple' already fails to convey Lamaism/Tibetan Buddhism
+spa-arb,eval60,555,meaning_shift,minor,البقاء معهم,step1_english,'began to stay with them' already mistranslates keeping the animals
+spa-arb,eval60,584,meaning_shift,major,حشرات السرير القاتلة,step1_english,'Killer bed bugs' already mistranslates assassin bugs
+spa-arb,eval60,584,meaning_shift,major,هي حشرات السرير,step1_english,'are nesting bed bugs' already loses nidicolous; Arabic carried the tautology
+spa-arb,eval60,584,meaning_shift,minor,في مكان مضيفها,step2,'their host's nest or home' is correct; Arabic dropped nest
+spa-arb,eval60,590,meaning_shift,minor,شريك آخر,step1_english,'a different partner' already mistranslates 'another couple'
+spa-arb,eval60,595,needs_context,minor,سيطرة اللغة اليونانية,step1_english,'the dominance of the Greek language' already picks the wrong sense
+spa-arb,eval60,641,meaning_shift,minor,جزيئات,step2,'tiny particles' is correct; Arabic chose molecules
+spa-arb,eval60,653,fluency,minor,أكثر رققا,step2,'its crust is thinner' is fine; malformed comparative only in Arabic
+spa-arb,eval60,680,needs_context,minor,البرمجة,step1_english,'planning and programming' already picks programming over scheduling
+spa-arb,eval60,684,fluency,minor,من أيدي التكنولوجيا,step1_english,'comes from the hands of technology' calque already in English
+spa-arb,eval60,684,meaning_shift,minor,التفكير في,unclear,'contemplate beautiful works of art' ambiguous between gazing at and thinking about
+spa-arb,eval60,684,meaning_shift,major,الجالسة مع صفهم,unclear,'works of art sitting with their class' has ambiguous participle attachment
+spa-arb,eval60,685,meaning_shift,minor,رحلة افتراضية,step1_english,'Sharing a virtual excursion' already shifts from sharing a trip virtually
+spa-arb,eval60,711,meaning_shift,major,والأنابيب المائية,unclear,'water pipes' is ambiguous between hookahs and plumbing
+spa-arb,eval60,711,wrong_language,major,الباجتيلات,step1_english,'a whole range of bagatellas' already leaves the Spanish word untranslated
+spa-arb,eval60,748,fluency,minor,لثلاث قرون,step2,'for three centuries' fine; numeral gender agreement error only in Arabic
+spa-arb,eval60,797,meaning_shift,major,الكوخ,unclear,'check where the cabin is located' lacks ship context; cabin ambiguous with hut
+spa-arb,eval60,797,omission,minor,,step2,'for those most affected' keeps 'most'; Arabic dropped it
+spa-arb,eval60,801,meaning_shift,minor,المشروبات الحرة,unclear,'serve free spirits' is ambiguous: free of charge vs free as in liberty
+spa-arb,eval60,801,omission,minor,,step2,'free spirits' keeps alcohol meaning; Arabic reduced it to generic drinks
+spa-arb,eval60,801,meaning_shift,major,مستيقظ,step2,'staying sober' is correct; Arabic gave awake
+spa-arb,eval60,814,addition,major,تأجيل الرحلة,step2,'announcement of the postponement' has no trip; Arabic added it
+spa-arb,eval60,905,name,major,والخداع,step2,'Livingston Island and Deception' keeps capitalized name; Arabic translated it literally
+spa-arb,eval60,905,meaning_shift,major,المجمدة,step2,'flooded caldera' is correct; Arabic gave frozen
+spa-arb,eval60,915,fluency,minor,برنامج دراسية,step2,'a study abroad programme' fine; adjective gender error only in Arabic
+spa-arb,eval60,959,fluency,minor,باريسيون,step2,'Parisians have a reputation' fine; missing article only in Arabic
+spa-arb,eval60,959,meaning_shift,major,أنفسية,step2,'self-centered' is correct; Arabic produced a garbled non-word
+spa-arb,eval60,959,meaning_shift,minor,وقحلة,step2,'rude' is correct; Arabic produced a garbled form
+spa-arb,eval60,959,meaning_shift,major,وغامرة,step1_english,'greedy' already mistranslates engreidos (arrogant); Arabic distorted further
+spa-arb,eval60,1007,fluency,minor,عدد السكان الصغيرون,step2,'the small population' fine; adjective agreement error only in Arabic
+spa-arb,eval60,1007,omission,minor,,step1_english,'and the fact that light pollution' already drops the causal 'as a result'
+ary-spa,eval60,13,gender_number_address,minor,Las gimnastas estadounidenses,step2,English 'American gymnasts' is gender-neutral; feminine 'las' chosen in Spanish
+ary-spa,eval60,13,needs_context,minor,la misión del Comité Olímpico,step1_english,English already says 'support the mission of the Olympic Committee'
+ary-spa,eval60,30,meaning_shift,minor,derivado de estas otras características,step1_english,English already says 'evolutionary origin derived from these other characteristics'
+ary-spa,eval60,46,meaning_shift,minor,desde aquí hasta 2020,step1_english,English already says 'from here to 2020'
+ary-spa,eval60,69,gender_number_address,minor,les dio la bienvenida,step1_english,English already plural: 'welcomed them'
+ary-spa,eval60,69,needs_context,minor,y discutió asuntos de comercio,step1_english,English already makes deputy PM subject: 'welcomed them and discussed'
+ary-spa,eval60,69,name,minor,Wong Kan Singh,step1_english,English already corrupts name: 'Wong Kan Singh'
+ary-spa,eval60,88,meaning_shift,minor,Mi trabajo,step1_english,English already says 'My work was mostly theoretical'
+ary-spa,eval60,88,meaning_shift,minor,mis observaciones,step1_english,English already says 'to simulate my observations'
+ary-spa,eval60,88,name,major,galaxia de arco,step1_english,English already literal: 'the arc galaxy'
+ary-spa,eval60,169,meaning_shift,minor,Un sitio web de radio,step1_english,English already says 'A radio website'
+ary-spa,eval60,169,meaning_shift,minor,a algo nuevo y original,step1_english,English already says 'to something new and original'
+ary-spa,eval60,186,meaning_shift,major,sospecho que estoy infectado,step1_english,English already says 'I suspect that I am infected'
+ary-spa,eval60,186,omission,minor,,step1_english,Croatia already missing in English 'infected with the H5N1 virus'
+ary-spa,eval60,186,negation,major,todavía están confirmados,step1_english,English already loses negation: 'are still confirmed'
+ary-spa,eval60,200,name,minor,a Anna Yosemsen,step1_english,English already has garbled duplicate 'to Anna Yosemsen'
+ary-spa,eval60,211,meaning_shift,major,Los pacientes siguen,step1_english,English already says 'Patients follow infection control protocols'
+ary-spa,eval60,211,negation,major,para la transmisión de la infección,step1_english,English already loses negation: 'for transmission of infection'
+ary-spa,eval60,250,name,minor,Hokurico,step1_english,English already misspells 'Hokurico Electric Power'
+ary-spa,eval60,250,name,minor,Cheka,step1_english,English already says 'the Cheka Nuclear Power Plant'
+ary-spa,eval60,250,meaning_shift,minor,estaban cerrando,step1_english,English already says 'were shutting down'
+ary-spa,eval60,312,meaning_shift,minor,adultos,step1_english,English already says 'children and adults'
+ary-spa,eval60,312,meaning_shift,major,fueron disparados primero,step1_english,English already says 'were shot first'
+ary-spa,eval60,312,meaning_shift,major,incluso por fotógrafos filipinos,step1_english,English already makes photographers agents: 'even by Filipino photographers'
+ary-spa,eval60,318,name,minor,Shenhua,step1_english,English already says 'Shenhua said'
+ary-spa,eval60,318,numeral,minor,dos investigadores,step1_english,English already adds number: 'two government investigators'
+ary-spa,eval60,318,meaning_shift,major,dos palos de armas,step1_english,English already wrong: 'found two gun clubs'; Spanish renders literally
+ary-spa,eval60,318,numeral,major,el vuelo diario,step1_english,English already drops Wednesday: 'the day-to-day flight'
+ary-spa,eval60,356,meaning_shift,minor,aterrizar,step1_english,English already says 'to land a satellite or telescope'
+ary-spa,eval60,362,omission,minor,,step1_english,English already relative clause: 'cats that live in'
+ary-spa,eval60,362,meaning_shift,major,grupos contemporáneos,step1_english,English already says 'contemporary groups'
+ary-spa,eval60,374,negation,major,siguen cambiando,step1_english,English already loses negation: 'are still changing'
+ary-spa,eval60,420,meaning_shift,minor,cada vez más populares,step1_english,English already says 'becoming increasingly popular'
+ary-spa,eval60,444,meaning_shift,major,cerró,step1_english,English already says 'Britain closed international waters'
+ary-spa,eval60,455,meaning_shift,minor,esto significaba que,step1_english,English already says 'this meant that'
+ary-spa,eval60,480,meaning_shift,major,fue precedida por la Edad Media Alta,step1_english,English already reverses: 'Early Middle Ages were preceded by the High'
+ary-spa,eval60,480,meaning_shift,major,se deriva de la Edad Media tardía,step1_english,English already says 'derived from the Late Middle Ages'
+ary-spa,eval60,480,meaning_shift,major,floreció,step1_english,English already says 'known to have flourished around the 1500s'
+ary-spa,eval60,520,name,minor,Igme,step1_english,English already corrupts name: 'Igme and McCord'
+ary-spa,eval60,530,meaning_shift,minor,hojas verdes y verdes,step1_english,English already says 'green and green leaves'
+ary-spa,eval60,530,meaning_shift,major,para fermentarlas,step1_english,English already says 'digest them to ferment'
+ary-spa,eval60,560,negation,major,Esta no es una práctica conocida,step1_english,English already negates: 'This is not a well-known practice'
+ary-spa,eval60,568,meaning_shift,minor,el congresista John Hancock,step1_english,English already says 'Congressman John Hancock'
+ary-spa,eval60,568,meaning_shift,major,la remota editorial,step1_english,English already says 'far-flung publishing house'
+ary-spa,eval60,571,meaning_shift,minor,voló a,step1_english,English already says 'One flew to George Washington'
+ary-spa,eval60,571,meaning_shift,minor,leyó a sus tropas,step1_english,English already active with unclear agent: 'and read to his troops'
+ary-spa,eval60,571,omission,major,,unclear,English garbled but present: 'A copy of the London Links'; Spanish dropped it
+ary-spa,eval60,578,meaning_shift,minor,dependiendo del lenguaje de la computadora,step1_english,English already says 'depending on the language of the computer'
+ary-spa,eval60,596,meaning_shift,minor,También observaron,step1_english,English already says 'They also noted'
+ary-spa,eval60,596,meaning_shift,minor,"los ritmos, la fisiología y el comportamiento",step1_english,"English already lists 'rhythms, physiology, and behavior' separately"
+ary-spa,eval60,603,meaning_shift,minor,que se espera,step1_english,English already says 'A mutation that is expected'
+ary-spa,eval60,603,meaning_shift,minor,es una que se puede transmitir,step1_english,English already weakens: 'is one that can be transmitted'
+ary-spa,eval60,617,meaning_shift,major,Esto incluye la colaboración,step1_english,English already says 'This includes collaboration'
+ary-spa,eval60,617,meaning_shift,minor,mejora de las carreteras,step1_english,English already says 'road improvement processes'
+ary-spa,eval60,649,meaning_shift,minor,un solo núcleo,step1_english,English already says 'a single unstable nucleus'
+ary-spa,eval60,649,meaning_shift,major,de modo que se desplazan o son inestables,step1_english,English already says 'so that they are somewhat displaced or unstable'
+ary-spa,eval60,670,meaning_shift,minor,gestionar procedimientos,step1_english,English already says 'managing innovative and innovative procedures'
+ary-spa,eval60,670,fluency,minor,innovadores e innovadores,step1_english,English already repeats 'innovative and innovative'
+ary-spa,eval60,686,meaning_shift,minor,en su viaje,unclear,English 'design a website on their trip' ambiguous between about and during
+ary-spa,eval60,706,meaning_shift,major,acerca de dónde están los hombres,step1_english,English already says 'firm about where men stand'
+ary-spa,eval60,726,name,major,tarjeta salvaje,step2,English keeps product name 'a Wild Card'; Spanish translated it literally
+ary-spa,eval60,726,omission,minor,,step1_english,English already lacks 'all': 'or South African National Parks'
+ary-spa,eval60,731,meaning_shift,minor,encontraron su propio lugar,step1_english,English already says 'found their own place'
+ary-spa,eval60,731,needs_context,minor,una guía al pasado colonial,step1_english,English already says 'looking at a guide to'
+ary-spa,eval60,777,meaning_shift,major,una tienda de juguetes familiar y familiar,step1_english,English already says 'family-owned and family-owned toy store'
+ary-spa,eval60,777,omission,major,,step1_english,English already lost meaning: 'Not afraid of one of the two'; Spanish dropped it
+ary-spa,eval60,802,fluency,minor,pases montañosos,step2,English 'mountain passes' correct; wrong Spanish word 'pases'
+ary-spa,eval60,804,meaning_shift,major,puedes dejar caer,step1_english,English already says 'you can drop enough snow'
+ary-spa,eval60,809,meaning_shift,minor,Algunos elefantes y animales parecidos a jirafas,step1_english,English already says 'Some elephant and giraffe-like animals'
+ary-spa,eval60,809,meaning_shift,minor,están demasiado cerca,step1_english,English already says 'are too close to cars'
+ary-spa,eval60,809,meaning_shift,major,darán un buen aspecto,unclear,English 'will give a good look' ambiguous: view or appearance
+ary-spa,eval60,818,meaning_shift,major,calentador,step1_english,English already says 'If you don't have a heater'
+ary-spa,eval60,818,meaning_shift,major,pañales específicos,step1_english,English already says 'wear specific diapers'
+ary-spa,eval60,819,fluency,minor,esto puede encogerse,step1_english,English already objectless: 'this can shrink or wear off'
+ary-spa,eval60,819,meaning_shift,minor,desgastarse,step1_english,English already says 'wear off'
+ary-spa,eval60,858,meaning_shift,minor,es un país único,step2,English 'serves as a single country' fine; Spanish drops the 'as'
+ary-spa,eval60,910,meaning_shift,minor,donde tienes que,step1_english,English already says 'where you have to be outdoors'
+ary-spa,eval60,950,meaning_shift,minor,Por encima de esto,step1_english,English already literal: 'Above this on the north side'
+ary-spa,eval60,950,meaning_shift,minor,Fátima la Grande,step1_english,English already says 'Our Lady of Fatima the Great'
+ary-spa,eval60,974,meaning_shift,minor,es fácil de leer,step1_english,English already says 'it is easy to read'
+ary-spa,eval60,974,meaning_shift,minor,debe usarse,step1_english,English already says 'is to be used in a fixed form'
+ary-spa,eval60,979,meaning_shift,minor,la introducción de este libro de reglas,step1_english,English already says 'this rulebook introduction'
+ary-spa,eval60,1005,meaning_shift,minor,intentarás,step1_english,English already says 'you will try Arctic Night'
+ary-spa,eval60,1005,meaning_shift,minor,Noche Ártica,step1_english,English already says 'Arctic Night'
+ary-spa,eval60,1005,negation,major,el sol está veintiocho en el horizonte,step1_english,English already garbled: 'the sun is twenty-eight on the horizon'
+ary-spa,eval60,1009,meaning_shift,major,Los laxantes,step1_english,English already says 'Laxatives are official service clothes'
+ary-spa,eval60,1009,meaning_shift,minor,apodos profesionales,step1_english,English already says 'occupational nicknames'

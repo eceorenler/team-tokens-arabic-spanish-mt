@@ -1,0 +1,7 @@
+direction,measure,direct_total,pivot_total,pivot_worse,direct_worse,equal,p_sign_test
+arb-spa,all errors,43,41,12,15,33,0.701
+arb-spa,major errors,14,15,4,3,53,1.0
+spa-arb,all errors,71,71,13,12,35,1.0
+spa-arb,major errors,29,28,8,9,43,1.0
+ary-spa,all errors,81,87,16,12,32,0.572
+ary-spa,major errors,40,31,4,13,43,0.049

@@ -1,0 +1,11 @@
+direction,sentence_id,info_id,info_type,source_cue,note,direct,pivot,pivot_english_marks
+arb-spa,3,1,gender,السكرتيرة الدائمة,Feminine 'permanent secretary' and verb for Sara Danius; English has only the name. Both give 'secretaria'.,kept,kept,no
+arb-spa,208,1,gender,إحدى خبراء,"Feminine verb and quantifier for Danielle Lantagne; English has only the name. A 'una de las expertas', B 'experta'.",kept,kept,no
+arb-spa,590,1,number,الوالدان الأصليان,"Dual for the two birth parents, also dual pronoun; both give plain plural 'los padres originales'.",lost,lost,no
+arb-spa,706,1,address,كوني حازمة,"Feminine singular imperatives to a woman; A uses tú, B usted, both with gender-neutral 'firme'.",lost,lost,no
+arb-spa,925,1,address,ترون,Plural 'you (pl.) see'; English 'you' unmarked; both use impersonal 'como se puede ver'.,lost,lost,no
+spa-arb,3,1,gender,secretaria permanente,"feminine title, English unmarked; A masculine title but feminine verb for Sara; B feminine title",kept,kept,yes
+spa-arb,706,1,address,Sea rotunda,"feminine formal addressee (rotunda, usted); both use masculine imperative",lost,lost,no
+ary-spa,3,1,gender,السكريترة الدائمة,"Sara Danius marked feminine (السكريترة, علنات); English 'permanent secretary' unmarked. Both: la secretaria permanente.",kept,kept,no
+ary-spa,208,1,gender,إحدى خبراء المرض,"Danielle Lantagne marked feminine (صرحت, إحدى); English 'expert' unmarked. A epidemióloga, B una de las expertas.",kept,kept,no
+ary-spa,706,1,address,تكوني حازمة,"Addressee is feminine singular (تكوني حازمة, ترفضي, تخافيش). A decidida keeps it; B firme is neutral.",kept,lost,no

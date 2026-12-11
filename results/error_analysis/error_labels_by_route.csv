@@ -1,0 +1,669 @@
+direction,subset,sentence_id,side,category,severity,span,note,route
+arb-spa,eval60,14,A,none,,,no errors,pivot
+arb-spa,eval60,14,B,none,,,no errors,direct
+arb-spa,eval60,24,A,none,,,no errors,pivot
+arb-spa,eval60,24,B,meaning_shift,minor,Más tarde el domingo,source: late on Sunday; translation says later on Sunday,direct
+arb-spa,eval60,38,A,none,,,no errors; Rosby accepted as transliteration variant,direct
+arb-spa,eval60,38,B,none,,,no errors; Rosby accepted as transliteration variant,pivot
+arb-spa,eval60,50,A,none,,,no errors,pivot
+arb-spa,eval60,50,B,none,,,no errors,direct
+arb-spa,eval60,91,A,meaning_shift,minor,materia natural,source: normal/regular matter; translation says natural matter,pivot
+arb-spa,eval60,91,B,meaning_shift,minor,pueden concluir,source: scientists were able to conclude (past); translation says can conclude,direct
+arb-spa,eval60,91,B,meaning_shift,minor,materia natural,source: normal/regular matter; translation says natural matter,direct
+arb-spa,eval60,115,A,meaning_shift,major,ahorrar,source: provide vaccine vials; translation says save,direct
+arb-spa,eval60,115,B,meaning_shift,major,meningitis,source: encephalitis; translation says meningitis,pivot
+arb-spa,eval60,121,A,meaning_shift,minor,impresión,source: engraving banknotes; translation says printing,pivot
+arb-spa,eval60,121,A,meaning_shift,minor,fotografías,source: portraits/images; translation says photographs,pivot
+arb-spa,eval60,121,B,fluency,minor,fachada,front of banknotes rendered as building facade; meaning recoverable,direct
+arb-spa,eval60,131,A,meaning_shift,major,Llegué a esta conclusión,source: she reached this conclusion; translation says I reached it,direct
+arb-spa,eval60,131,A,omission,minor,,source: comments and encouragement sent to her; recipient her is missing,direct
+arb-spa,eval60,131,B,meaning_shift,major,Llegué a esta conclusión,source: she reached this conclusion; translation says I reached it,pivot
+arb-spa,eval60,131,B,meaning_shift,minor,que he visto,source: sent to her; translation says that I have seen,pivot
+arb-spa,eval60,131,B,fluency,minor,alentamientos,non-standard word for encouragements (ánimos/alientos),pivot
+arb-spa,eval60,137,A,fluency,minor,cesaron que extenderían el sedimento,relative clause separated from its noun inundaciones; broken word order,pivot
+arb-spa,eval60,137,B,none,,,no errors,direct
+arb-spa,eval60,139,A,fluency,minor,se volvieron en peligro,ungrammatical construction for became endangered,direct
+arb-spa,eval60,139,A,meaning_shift,major,la cebolla,source: humpback chub (fish); translation says onion,direct
+arb-spa,eval60,139,B,meaning_shift,major,el pez gato,source: humpback chub; translation says catfish,pivot
+arb-spa,eval60,143,A,meaning_shift,minor,quedó impresionada con su despedida,source: Winfrey was emotional/moved at her farewell; translation says impressed by it,pivot
+arb-spa,eval60,143,B,meaning_shift,minor,estaba impresionada con su despedida,source: Winfrey was emotional/moved at her farewell; translation says impressed by it,direct
+arb-spa,eval60,160,A,meaning_shift,major,superficie del océano,source: surrounding surface; translation says ocean surface,direct
+arb-spa,eval60,160,A,meaning_shift,minor,más cálidas que en la noche,source: warmer than the surface at night; translation compares with night itself,direct
+arb-spa,eval60,160,B,meaning_shift,major,superficie del océano,source: surrounding surface; translation says ocean surface,pivot
+arb-spa,eval60,172,A,none,,,Arabic source itself garbled (from local to East Texas); translation mirrors it,pivot
+arb-spa,eval60,172,B,meaning_shift,major,representantes de la voz de aficionados,source: featured amateur voice actors; translation: presented by representatives of amateurs' voice,direct
+arb-spa,eval60,191,A,none,,,no errors; Michelle Bachman accepted as transliteration variant,pivot
+arb-spa,eval60,191,B,name,minor,Buckman,source: Bachmann; translation says Buckman,direct
+arb-spa,eval60,281,A,fluency,minor,lo golpeó,"pronoun should be feminine la, referring to la casa",pivot
+arb-spa,eval60,281,B,fluency,minor,chocó con él,"pronoun should be feminine ella, referring to la casa",direct
+arb-spa,eval60,293,A,omission,minor,,source: military presence in the valley; location in the valley is missing,direct
+arb-spa,eval60,293,A,meaning_shift,minor,permanente,source: continued presence for ten years; translation says permanent presence,direct
+arb-spa,eval60,293,B,omission,minor,,source: military presence in the valley; location in the valley is missing,pivot
+arb-spa,eval60,313,A,meaning_shift,major,y dispararon a Mendoza,"source: Mendoza was shot, agent unstated; translation implies the photographers shot him",direct
+arb-spa,eval60,313,B,meaning_shift,major,y dispararon a Mendoza,"source: Mendoza was shot, agent unstated; translation implies the photographers shot him",pivot
+arb-spa,eval60,345,A,meaning_shift,major,caramelo,source: cabbage juice; translation says caramel juice,direct
+arb-spa,eval60,345,A,meaning_shift,minor,o contenido,source: alkalinity; translation says content,direct
+arb-spa,eval60,345,B,meaning_shift,major,zanahoria,source: cabbage juice; translation says carrot juice,pivot
+arb-spa,eval60,345,B,meaning_shift,minor,o contenido,source: alkalinity; translation says content,pivot
+arb-spa,eval60,349,A,meaning_shift,minor,sea una especie de corteza,source: form a kind of crust; translation says be a kind of crust,direct
+arb-spa,eval60,349,B,meaning_shift,minor,y una especie de corteza,"source: form a kind of crust; verb form lost, clause garbled",pivot
+arb-spa,eval60,391,A,none,,,no errors,pivot
+arb-spa,eval60,391,B,meaning_shift,major,da lugar a una austeridad segura,source: leads to a safe sanctuary/retreat; translation: gives rise to a safe austerity,direct
+arb-spa,eval60,400,A,none,,,no errors,direct
+arb-spa,eval60,400,B,none,,,no errors,pivot
+arb-spa,eval60,413,A,fluency,minor,y no reconocidas,missing verb son; clause ungrammatical,direct
+arb-spa,eval60,413,B,meaning_shift,major,de que no son reconocidas,source: and are not recognized; translation: evidence that they are not recognized,pivot
+arb-spa,eval60,468,A,fluency,minor,donde sostienes la mano al arco,source: where your hand holds the bow; garbled as hold the hand to the bow,pivot
+arb-spa,eval60,468,A,meaning_shift,minor,tirarlo,source: pull it; tirarlo reads as throw it,pivot
+arb-spa,eval60,468,B,none,,,no errors,direct
+arb-spa,eval60,470,A,none,,,no errors,pivot
+arb-spa,eval60,470,B,meaning_shift,minor,con pluma,source: with a pencil; translation says with a pen,direct
+arb-spa,eval60,489,A,none,,,no errors,direct
+arb-spa,eval60,489,B,none,,,no errors,pivot
+arb-spa,eval60,502,A,meaning_shift,minor,se refieren a su membresía,source: indicate/signal their membership; translation says they refer to it,pivot
+arb-spa,eval60,502,A,meaning_shift,minor,el uso de varios símbolos para un estilo,"source: distinctive, symbolic use of style; translation says use of various symbols for a style",pivot
+arb-spa,eval60,502,A,meaning_shift,major,costo,source: affectation/mannerisms; translation says cost,pivot
+arb-spa,eval60,502,B,meaning_shift,minor,el uso de diferentes símbolos de estilo,"source: distinctive, symbolic use of style; translation says use of different style symbols",direct
+arb-spa,eval60,502,B,meaning_shift,major,costo,source: affectation/mannerisms; translation says cost,direct
+arb-spa,eval60,570,A,fluency,minor,fue por John Nixon,unnatural agent construction; needs fue realizada por or estuvo a cargo de,direct
+arb-spa,eval60,570,B,fluency,minor,fue por John Nixon,unnatural agent construction; needs fue realizada por or estuvo a cargo de,pivot
+arb-spa,eval60,570,B,meaning_shift,minor,vestíbulo,source: courtyard/yard; translation says lobby,pivot
+arb-spa,eval60,583,A,meaning_shift,major,la invasión humana,source: adapted to parasitizing humans; translation says adapted to human invasion,direct
+arb-spa,eval60,583,B,meaning_shift,major,la intrusión humana,source: adapted to parasitizing humans; translation says adapted to human intrusion,pivot
+arb-spa,eval60,604,A,none,,,no errors,direct
+arb-spa,eval60,604,B,none,,,no errors,pivot
+arb-spa,eval60,607,A,meaning_shift,minor,y conocer a otros en el camino,source: they are met on the road by others; translation: they go to meet others,pivot
+arb-spa,eval60,607,A,fluency,minor,donde acaban de salir,should be de donde; broken relative construction,pivot
+arb-spa,eval60,607,B,fluency,minor,el lugar que acaban de salir,should be del que; broken relative construction,direct
+arb-spa,eval60,614,A,meaning_shift,minor,estudiar el movimiento,source: studying traffic flow; translation says studying movement,direct
+arb-spa,eval60,614,B,none,,,no errors,pivot
+arb-spa,eval60,627,A,none,,,no errors,direct
+arb-spa,eval60,627,B,none,,,no errors,pivot
+arb-spa,eval60,660,A,meaning_shift,minor,y poseyendo,source: change everything and own it; translation: what the team was doing and possessing,pivot
+arb-spa,eval60,660,B,meaning_shift,minor,y teniendo,source: change everything and own it; translation: what the team was doing and having,direct
+arb-spa,eval60,679,A,none,,,no errors,pivot
+arb-spa,eval60,679,B,none,,,no errors,direct
+arb-spa,eval60,692,A,none,,,no errors,direct
+arb-spa,eval60,692,B,none,,,no errors,pivot
+arb-spa,eval60,693,A,fluency,minor,en el punto más sur,awkward rendering of in the far south,pivot
+arb-spa,eval60,693,A,meaning_shift,minor,hermosa casa natural sin explotar,source: home of beautiful untapped nature; translation: beautiful unexploited natural house,pivot
+arb-spa,eval60,693,A,name,minor,Masuka,source: Muskoka; translation says Masuka,pivot
+arb-spa,eval60,693,B,name,minor,Masuka,source: Muskoka; translation says Masuka,direct
+arb-spa,eval60,733,A,none,,,no errors,direct
+arb-spa,eval60,733,B,none,,,no errors,pivot
+arb-spa,eval60,738,A,none,,,no errors,direct
+arb-spa,eval60,738,B,none,,,no errors,pivot
+arb-spa,eval60,779,A,none,,,no errors,direct
+arb-spa,eval60,779,B,none,,,no errors,pivot
+arb-spa,eval60,782,A,none,,,no errors,direct
+arb-spa,eval60,782,B,none,,,no errors,pivot
+arb-spa,eval60,794,A,none,,,no errors,pivot
+arb-spa,eval60,794,B,none,,,no errors,direct
+arb-spa,eval60,806,A,none,,,no errors,pivot
+arb-spa,eval60,806,B,meaning_shift,minor,hielo y hielo,"source: icy and snowy conditions; translation says ice and ice, snow lost",direct
+arb-spa,eval60,830,A,none,,,no errors,pivot
+arb-spa,eval60,830,B,none,,,no errors,direct
+arb-spa,eval60,831,A,none,,,no errors,pivot
+arb-spa,eval60,831,B,none,,,no errors,direct
+arb-spa,eval60,836,A,none,,,no errors,pivot
+arb-spa,eval60,836,B,meaning_shift,major,manzanas,source: herbs and spices; translation says herbs and apples,direct
+arb-spa,eval60,847,A,name,minor,Cushamo,source: Cochamó Valley; translation says Cushamo,pivot
+arb-spa,eval60,847,B,name,minor,Cushamo,source: Cochamó Valley; translation says Cushamo,direct
+arb-spa,eval60,851,A,none,,,no errors,pivot
+arb-spa,eval60,851,B,meaning_shift,minor,Las tablas de las cuevas,source: cave paintings; translation says cave boards/tablets,direct
+arb-spa,eval60,872,A,none,,,no errors,direct
+arb-spa,eval60,872,B,none,,,no errors,pivot
+arb-spa,eval60,875,A,meaning_shift,major,el frío,source: hail; translation says cold,direct
+arb-spa,eval60,875,A,meaning_shift,major,la inactividad excesiva,source: excessive precipitation; translation says excessive inactivity,direct
+arb-spa,eval60,875,B,meaning_shift,major,las heladas,source: hail; translation says frosts,pivot
+arb-spa,eval60,875,B,meaning_shift,major,la inactividad excesiva,source: excessive precipitation; translation says excessive inactivity,pivot
+arb-spa,eval60,875,B,meaning_shift,major,deslizamientos de tierra,source: cyclones; translation says landslides,pivot
+arb-spa,eval60,876,A,meaning_shift,major,glaciares,source: ice storms; translation says glaciers,pivot
+arb-spa,eval60,876,B,none,,,no errors,direct
+arb-spa,eval60,887,A,none,,,no errors,direct
+arb-spa,eval60,887,B,meaning_shift,major,ser examinadas antes de la cirugía,source: pre-operative people passing through scanners; translation: being examined before surgery,pivot
+arb-spa,eval60,895,A,none,,,no errors,direct
+arb-spa,eval60,895,B,none,,,no errors,pivot
+arb-spa,eval60,914,A,none,,,no errors,pivot
+arb-spa,eval60,914,B,fluency,minor,que les permite pasar un año,needs lo que; relative clause wrongly attaches to la escuela,direct
+arb-spa,eval60,925,A,none,,,no errors,pivot
+arb-spa,eval60,925,B,meaning_shift,minor,caracterizan,source: trips feature/highlight Berlin; translation says characterize,direct
+arb-spa,eval60,925,B,meaning_shift,minor,manuales,source: brochures; translation says manuals,direct
+arb-spa,eval60,930,A,none,,,no errors,pivot
+arb-spa,eval60,930,B,none,,,no errors,direct
+arb-spa,eval60,932,A,none,,,no errors,direct
+arb-spa,eval60,932,B,meaning_shift,minor,las leyes de las aerolíneas nacionales,source: airlines' internal regulations; translation says laws of national airlines,pivot
+arb-spa,eval60,949,A,name,major,scooter 403,source: Scotturb 403 bus; translation says scooter 403,pivot
+arb-spa,eval60,949,A,omission,minor,,source word bus is missing,pivot
+arb-spa,eval60,949,B,name,major,Scooter 403,source: Scotturb 403 bus; translation says Scooter 403,direct
+arb-spa,eval60,949,B,omission,minor,,source word bus is missing,direct
+arb-spa,eval60,964,A,none,,,no errors,direct
+arb-spa,eval60,964,B,none,,,no errors,pivot
+arb-spa,eval60,975,A,none,,,no errors,pivot
+arb-spa,eval60,975,B,none,,,no errors,direct
+arb-spa,eval60,997,A,none,,,no errors,direct
+arb-spa,eval60,997,B,none,,,no errors,pivot
+arb-spa,rq3_pair,13,A,name,major,Estados Unidos,source: USA Gymnastics (organisation); translation says the United States,direct
+arb-spa,rq3_pair,13,B,name,major,Los Estados Unidos,source: USA Gymnastics (organisation); translation says the United States,pivot
+arb-spa,rq3_pair,13,B,needs_context,minor,la misión,"source 'risala' can mean letter, message or mission; context implies letter, translation picks mission",pivot
+arb-spa,rq3_pair,30,A,meaning_shift,minor,el eje de la nuez,source term for the rachis rendered as 'nut axis',direct
+arb-spa,rq3_pair,30,A,meaning_shift,major,como las plumas y las pequeñas plumas,source: barbs and barbules; translation says feathers and small feathers,direct
+arb-spa,rq3_pair,30,A,meaning_shift,minor,una evolución posterior de estas otras características,source: developed later than these features; translation: a later evolution of them,direct
+arb-spa,rq3_pair,30,B,meaning_shift,minor,eje estrecho,source term for the rachis rendered as 'narrow shaft',pivot
+arb-spa,rq3_pair,30,B,meaning_shift,minor,una evolución posterior de estas otras características,source: developed later than these features; translation: a later evolution of them,pivot
+arb-spa,rq3_pair,46,A,needs_context,minor,Dijo,source 'huwa' is likely the name Hu but reads as 'he'; translation drops the name,pivot
+arb-spa,rq3_pair,46,B,needs_context,minor,Decía,"source 'huwa' likely names Hu, read as 'he'; imperfect 'decía' also misrenders 'stated'",direct
+arb-spa,rq3_pair,46,B,fluency,minor,de lo que era en 2005,awkward comparison; should be 'respecto al nivel de 2005',direct
+arb-spa,rq3_pair,69,A,meaning_shift,major,estuvo en su recepción discutiendo asuntos,source: he was received by Wong and discussed with Lee; translation makes Wong the discusser,pivot
+arb-spa,rq3_pair,69,A,name,minor,Singh,source: Wong Kan Seng; surname rendered as Singh,pivot
+arb-spa,rq3_pair,69,B,name,minor,Singh,source: Wong Kan Seng; surname rendered as Singh,direct
+arb-spa,rq3_pair,70,A,none,,,,pivot
+arb-spa,rq3_pair,70,B,meaning_shift,minor,elecciones de renovación,source: midterm (half-term renewal) elections; 'midterm' sense lost,direct
+arb-spa,rq3_pair,70,B,fluency,minor,dijo a su audiencia sobre,'decir a alguien sobre' is ungrammatical; should be 'habló a su audiencia sobre',direct
+arb-spa,rq3_pair,88,A,meaning_shift,major,La mayor parte del trabajo teórico se hizo,source: the work done was mostly theoretical; translation: most of the theoretical work was done,pivot
+arb-spa,rq3_pair,88,A,name,major,galaxia de arco,source: Sagittarius galaxy; translated literally as 'bow galaxy',pivot
+arb-spa,rq3_pair,88,B,name,major,galaxia arcosa,"source: Sagittarius galaxy; literal, unrecognisable rendering 'galaxia arcosa'",direct
+arb-spa,rq3_pair,111,A,omission,minor,,source: about a day ('approximately'); the approximation is missing,pivot
+arb-spa,rq3_pair,111,B,none,,,,direct
+arb-spa,rq3_pair,159,A,meaning_shift,minor,resultan ser posibles cuevas,source: temperature changes show they are likely caves; translation says the changes are caves,pivot
+arb-spa,rq3_pair,159,B,none,,,,direct
+arb-spa,rq3_pair,169,A,meaning_shift,minor,un antiguo teatro de radio,source: old-style radio theatre; translation says an old radio theatre,pivot
+arb-spa,rq3_pair,169,A,meaning_shift,minor,nuevo y gritando,source: outrageous (lit. screaming); literal ungrammatical gerund 'gritando',pivot
+arb-spa,rq3_pair,169,B,meaning_shift,minor,gritoso,source: outrageous (lit. screaming); literal non-standard 'gritoso',direct
+arb-spa,rq3_pair,186,A,none,,,,pivot
+arb-spa,rq3_pair,186,B,none,,,,direct
+arb-spa,rq3_pair,200,A,name,minor,Yokimsen,source: Anna Jochemsen; surname corrupted,pivot
+arb-spa,rq3_pair,200,A,name,minor,Sarenin,source: Katja Saarinen; surname corrupted,pivot
+arb-spa,rq3_pair,200,B,name,minor,Yökimsen,source: Anna Jochemsen; surname corrupted,direct
+arb-spa,rq3_pair,200,B,name,minor,Sarenen,source: Katja Saarinen; surname corrupted,direct
+arb-spa,rq3_pair,211,A,none,,,,pivot
+arb-spa,rq3_pair,211,B,none,,,,direct
+arb-spa,rq3_pair,220,A,none,,,,pivot
+arb-spa,rq3_pair,220,B,none,,,,direct
+arb-spa,rq3_pair,244,A,fluency,minor,que se separan,present tense clashes with past 'mostró'; should be 'que se separaban',pivot
+arb-spa,rq3_pair,244,B,wrong_language,minor,shuttle,English 'shuttle' instead of Spanish 'transbordador',direct
+arb-spa,rq3_pair,250,A,name,minor,Hokurico,source: Hokuriku Electric Power; company name misspelled,pivot
+arb-spa,rq3_pair,250,A,meaning_shift,minor,ningún rastro del terremoto,source: no effects of the earthquake; translation says no trace of it,pivot
+arb-spa,rq3_pair,250,A,name,minor,Cheka,source: Shika nuclear plant; translation says Cheka,pivot
+arb-spa,rq3_pair,250,B,name,minor,Hokurico,source: Hokuriku Electric Power; company name misspelled,direct
+arb-spa,rq3_pair,250,B,name,minor,Chica,source: Shika nuclear plant; translation says Chica,direct
+arb-spa,rq3_pair,298,A,omission,minor,,source: provisional electoral council; 'electoral' missing,pivot
+arb-spa,rq3_pair,298,B,none,,,,direct
+arb-spa,rq3_pair,312,A,fluency,minor,Se liberaron temprano a seis rehenes,plural 'se liberaron' with personal 'a' is ungrammatical; should be 'se liberó a seis rehenes',pivot
+arb-spa,rq3_pair,312,B,none,,,,direct
+arb-spa,rq3_pair,318,A,numeral,minor,los registros de vuelo,source: two flight recorders (dual); translation: unspecified plural 'flight records',pivot
+arb-spa,rq3_pair,318,B,numeral,minor,el registro de vuelos,source: two flight recorders (dual); translation: singular 'flight log',direct
+arb-spa,rq3_pair,356,A,none,,,,pivot
+arb-spa,rq3_pair,356,B,none,,,,direct
+arb-spa,rq3_pair,362,A,meaning_shift,major,llamados gatos,source: groups called herds/prides; translation says groups called cats,direct
+arb-spa,rq3_pair,362,B,meaning_shift,major,cutaneos,source: herds/prides; 'cutaneos' is meaningless here,pivot
+arb-spa,rq3_pair,374,A,needs_context,minor,Los indígenas,"source 'original inhabitants' may mean an original population (biology), not indigenous people",direct
+arb-spa,rq3_pair,374,A,meaning_shift,major,que prometimos,source: as we have known them (before); translation says 'that we promised',direct
+arb-spa,rq3_pair,374,B,needs_context,minor,Los pueblos indígenas,"source 'original inhabitants' may mean an original population (biology), not indigenous peoples",pivot
+arb-spa,rq3_pair,374,B,meaning_shift,major,que prometimos,source: as we have known them (before); translation says 'that we promised',pivot
+arb-spa,rq3_pair,410,A,none,,,,pivot
+arb-spa,rq3_pair,410,B,fluency,minor,en común entre,'una cultura en común entre' is ungrammatical; should be 'común a' or 'compartida por',direct
+arb-spa,rq3_pair,420,A,none,,,,direct
+arb-spa,rq3_pair,420,B,none,,,,pivot
+arb-spa,rq3_pair,444,A,meaning_shift,major,ha hundido aguas internacionales,source: Britain mined international waters; translation says it sank them,pivot
+arb-spa,rq3_pair,444,B,meaning_shift,major,se hundió en aguas internacionales,source: Britain mined international waters; translation says Britain sank in them,direct
+arb-spa,rq3_pair,455,A,none,,,,direct
+arb-spa,rq3_pair,455,B,none,,,,pivot
+arb-spa,rq3_pair,480,A,meaning_shift,minor,La Alta Edad Media,source: High Middle Ages; Spanish 'Alta Edad Media' means Early Middle Ages (should be Plena),direct
+arb-spa,rq3_pair,480,B,meaning_shift,minor,La Alta Edad Media,source: High Middle Ages; Spanish 'Alta Edad Media' means Early Middle Ages (should be Plena),pivot
+arb-spa,rq3_pair,500,A,none,,,,pivot
+arb-spa,rq3_pair,500,B,none,,,,direct
+arb-spa,rq3_pair,520,A,name,minor,Amy,"source: author Eighmey (Arabic Eimi); translation gives a different name, Amy",direct
+arb-spa,rq3_pair,520,B,name,minor,Amy,"source: author Eighmey (Arabic Eimi); translation gives a different name, Amy",pivot
+arb-spa,rq3_pair,528,A,none,,,,pivot
+arb-spa,rq3_pair,528,B,fluency,minor,las primates,'primate' is masculine in Spanish; should be 'los primates',direct
+arb-spa,rq3_pair,530,A,fluency,minor,los legumbres,'legumbre' is feminine; should be 'las legumbres',direct
+arb-spa,rq3_pair,530,A,meaning_shift,major,los insectos,source: primates; translation says insects,direct
+arb-spa,rq3_pair,530,B,needs_context,minor,recursos vegetales eran los más fáciles de acceder,source allows 'plant resources were most accessible'; intended: most accessible plant resources were proteins,pivot
+arb-spa,rq3_pair,560,A,meaning_shift,major,Esto se hizo conocido,source: became common practice (custom); translation says it became known,direct
+arb-spa,rq3_pair,560,B,meaning_shift,major,se convirtió en un nombre familiar,source: became common practice (custom); translation says became a household name,pivot
+arb-spa,rq3_pair,568,A,numeral,major,a un par de kilómetros del edificio,source: a few buildings away; translation says a couple of kilometres,direct
+arb-spa,rq3_pair,568,A,fluency,minor,la imprenta John Dunlap,missing 'de'; should be 'la imprenta de John Dunlap',direct
+arb-spa,rq3_pair,568,B,meaning_shift,minor,el congresista John Hancock,source: President of Congress John Hancock; translation says congressman,pivot
+arb-spa,rq3_pair,571,A,none,,,,pivot
+arb-spa,rq3_pair,571,B,fluency,minor,la leyó en sus tropas,wrong preposition; should be 'la leyó a sus tropas',direct
+arb-spa,rq3_pair,578,A,meaning_shift,minor,se denominan números binarios,source: called binary digits (bits); 'números binarios' makes the definition circular,pivot
+arb-spa,rq3_pair,578,B,fluency,minor,sólo un valor de dos valores,clumsy literal phrasing; should be 'solo uno de dos valores',direct
+arb-spa,rq3_pair,578,B,meaning_shift,minor,se denominan números binarios,source: called binary digits (bits); 'números binarios' makes the definition circular,direct
+arb-spa,rq3_pair,596,A,meaning_shift,major,las horas biológicas,source: biological clocks; translation says biological hours,direct
+arb-spa,rq3_pair,596,B,fluency,minor,autociclos,"source: self (endogenous) cycles; 'autociclos' is a non-existent coinage, meaning roughly clear",pivot
+arb-spa,rq3_pair,603,A,meaning_shift,minor,solo se pueden transmitir a los niños,source: only germ-line mutations are heritable; 'solo' now restricts the recipients instead,pivot
+arb-spa,rq3_pair,603,B,meaning_shift,major,células genéticas,"source: germ-line cells; translation says 'genetic cells', losing the key concept",direct
+arb-spa,rq3_pair,603,B,meaning_shift,minor,solo pueden transmitirse a los niños,source: only germ-line mutations are heritable; 'solo' now restricts the recipients instead,direct
+arb-spa,rq3_pair,617,A,none,,,,pivot
+arb-spa,rq3_pair,617,B,none,,,,direct
+arb-spa,rq3_pair,619,A,none,,,,direct
+arb-spa,rq3_pair,619,B,none,,,,pivot
+arb-spa,rq3_pair,649,A,meaning_shift,major,con un poco de compasión o sin compasión,source: with little or no nudging; translation says with a little or no compassion,direct
+arb-spa,rq3_pair,649,B,meaning_shift,major,con poca o ninguna simetría,source: with little or no nudging; translation says little or no symmetry,pivot
+arb-spa,rq3_pair,654,A,none,,,,direct
+arb-spa,rq3_pair,654,B,none,,,,pivot
+arb-spa,rq3_pair,670,A,meaning_shift,minor,superar las barreras para la aparición,source: synergy to overcome obstacles yields new procedures; translation: overcoming barriers to their emergence,pivot
+arb-spa,rq3_pair,670,B,none,,,,direct
+arb-spa,rq3_pair,686,A,name,minor,Bennett High School,"source: Bennet School; translation uses English 'Bennett High School', adding 'High'",pivot
+arb-spa,rq3_pair,686,B,none,,,,direct
+arb-spa,rq3_pair,690,A,none,,,,direct
+arb-spa,rq3_pair,690,B,none,,,,pivot
+arb-spa,rq3_pair,701,A,none,,,,pivot
+arb-spa,rq3_pair,701,B,none,,,,direct
+arb-spa,rq3_pair,706,A,meaning_shift,major,no hagas que las diferencias culturales sean aceptables,source: cultural differences don't make it acceptable; translation: don't make cultural differences acceptable,pivot
+arb-spa,rq3_pair,706,B,meaning_shift,major,no haga que las diferencias culturales sean aceptables,source: cultural differences don't make it acceptable; translation: don't make cultural differences acceptable,direct
+arb-spa,rq3_pair,726,A,none,,,,direct
+arb-spa,rq3_pair,726,B,name,minor,tarjeta salvaje,source: product name Wild Card; translation renders it literally as 'savage card',pivot
+arb-spa,rq3_pair,731,A,none,,,,direct
+arb-spa,rq3_pair,731,B,fluency,minor,donde los colonos británicos lo tomaron,redundant object pronoun 'lo' after 'Aquí es donde' is ungrammatical,pivot
+arb-spa,rq3_pair,777,A,meaning_shift,major,están llenas de una buena variedad de tiendas,"source: sometimes crowded, with shops lining the shore; translation: full of shops",pivot
+arb-spa,rq3_pair,777,A,omission,major,,source sentence 'Swimming is safe' is missing,pivot
+arb-spa,rq3_pair,777,B,meaning_shift,major,están llenas con una buena colección de tiendas,"source: sometimes crowded, with shops lining the shore; translation: full of shops",direct
+arb-spa,rq3_pair,777,B,omission,major,,source sentence 'Swimming is safe' is missing,direct
+arb-spa,rq3_pair,802,A,none,,,,pivot
+arb-spa,rq3_pair,802,B,meaning_shift,minor,caminos montañosos,source: mountain passes; translation says mountain roads,direct
+arb-spa,rq3_pair,804,A,none,,,"follows source 'for a very short time', which itself differs from English 'in very little time'",pivot
+arb-spa,rq3_pair,804,B,none,,,"follows source 'for a very short time', which itself differs from English 'in very little time'",direct
+arb-spa,rq3_pair,809,A,none,,,,pivot
+arb-spa,rq3_pair,809,B,meaning_shift,major,el cangrejo,source: giraffes; translation says crab,direct
+arb-spa,rq3_pair,818,A,meaning_shift,major,no haya alcantarillado,source: no iron available; translation says no sewerage,direct
+arb-spa,rq3_pair,818,A,meaning_shift,major,calcetines acondicionados,source: ironed socks; translation says 'conditioned socks',direct
+arb-spa,rq3_pair,818,B,meaning_shift,major,no hay vacío,source: no iron available; translation says no vacuum,pivot
+arb-spa,rq3_pair,818,B,omission,major,,"source: prefer not to wear ironed socks; 'ironed' and 'wear' missing, says you dislike socks",pivot
+arb-spa,rq3_pair,819,A,meaning_shift,major,se aplique,source: shrinking; translation says 'se aplique' (be applied),direct
+arb-spa,rq3_pair,819,B,fluency,minor,(que puede,relative 'que' lacks an antecedent; should be 'lo que puede',pivot
+arb-spa,rq3_pair,819,B,meaning_shift,major,aplastarla,source: shrink it; translation says flatten/crush it,pivot
+arb-spa,rq3_pair,858,A,name,major,Shenzhen,source: Schengen area; translation says Shenzhen (Chinese city),direct
+arb-spa,rq3_pair,858,A,omission,minor,,source: works 'to some extent' like one country; hedge missing,direct
+arb-spa,rq3_pair,858,B,omission,minor,,source: works 'to some extent' like one country; hedge missing,pivot
+arb-spa,rq3_pair,910,A,fluency,minor,teléfono con satélite,unnatural; should be 'teléfono satelital' or 'por satélite',direct
+arb-spa,rq3_pair,910,B,none,,,,pivot
+arb-spa,rq3_pair,950,A,name,minor,la Virgen Fátima,source: (Our) Lady Fatima; correct Spanish name is 'Virgen de Fátima',direct
+arb-spa,rq3_pair,950,B,name,minor,Fátima la Grande,source: great sanctuary of Our Lady Fatima; 'great' wrongly attached to Fátima as epithet,pivot
+arb-spa,rq3_pair,974,A,none,,,source 'muthbat' (fixed/affirmative) itself differs from English 'substantivized'; translation follows source,direct
+arb-spa,rq3_pair,974,B,none,,,source 'muthbat' (fixed/affirmative) itself differs from English 'substantivized'; translation follows source,pivot
+arb-spa,rq3_pair,979,A,fluency,minor,las gramáticas del persa,plural 'gramáticas' is unnatural; should be 'la gramática persa',direct
+arb-spa,rq3_pair,979,B,none,,,,pivot
+arb-spa,rq3_pair,1005,A,name,major,o el Ártico,"source: Arctic or Antarctic; translation says Arctic twice, Antarctic lost",direct
+arb-spa,rq3_pair,1005,B,meaning_shift,minor,la noche ártica,source: polar night; translation says Arctic night,pivot
+arb-spa,rq3_pair,1009,A,meaning_shift,major,apodos profesionales,source: job titles; translation says professional nicknames,pivot
+arb-spa,rq3_pair,1009,B,meaning_shift,minor,vestidos de trabajo,source: work clothes; plural 'vestidos' reads as dresses,direct
+arb-spa,rq3_pair,1009,B,meaning_shift,major,apodos laborales,source: job titles; translation says work nicknames,direct
+spa-arb,eval60,3,A,gender_number_address,minor,الأمين الدائم,source: secretaria (feminine); translation uses masculine الأمين,pivot
+spa-arb,eval60,3,A,fluency,minor,لجنة أكاديمية السويد,missing preposition: should be الأمين الدائم للجنة,pivot
+spa-arb,eval60,3,A,meaning_shift,minor,لإرسال جائزة الأدب,source: to inform him of the prize; translation says to send him the prize,pivot
+spa-arb,eval60,3,B,fluency,minor,لجنة جائزة نوبل الأدب,missing prepositions: should be للجنة ... للأدب,direct
+spa-arb,eval60,6,A,meaning_shift,major,مكبر,source: doorbell; translation says amplifier/booster,pivot
+spa-arb,eval60,6,B,meaning_shift,major,صاروخ,source: doorbell; translation says rocket,direct
+spa-arb,eval60,11,A,none,,,,direct
+spa-arb,eval60,11,B,none,,,,pivot
+spa-arb,eval60,45,A,meaning_shift,minor,عندما سألته,"source: when asked (impersonal); translation says when I asked him, adding an agent",direct
+spa-arb,eval60,45,B,none,,,,pivot
+spa-arb,eval60,63,A,none,,,,direct
+spa-arb,eval60,63,B,fluency,minor,القضايا السهلة لحلها,unnatural construction 'cases easy for solving them'; should be سهلة الحل,pivot
+spa-arb,eval60,72,A,gender_number_address,minor,طلبت لايتون,Layton (male; masculine دعا follows) gets feminine verb طلبت,pivot
+spa-arb,eval60,72,A,meaning_shift,minor,قانون البيئة المحافظ,source: the Conservatives' environmental law; translation says the conservative environmental law,pivot
+spa-arb,eval60,72,A,fluency,minor,صياغه,misspelling of صياغته (its wording); ت missing,pivot
+spa-arb,eval60,72,B,meaning_shift,major,وندعو,"source: Layton calling for; translation says 'and we call for', changing the speaker",direct
+spa-arb,eval60,80,A,fluency,minor,العاصفة العاشرة المسمى,gender agreement: should be المسماة; awkward word order,pivot
+spa-arb,eval60,80,B,fluency,minor,من الأعاصير التي تُسمى ، والتي تُسمى,"garbled, repetitive rendering of 'tenth named storm'",direct
+spa-arb,eval60,119,A,gender_number_address,minor,أنها أصبحت واحدة,"source: he became one of; translation uses feminine, pointing to the work not the person",direct
+spa-arb,eval60,119,A,meaning_shift,major,أسماء الأسرة,source: household names; translation says family names (surnames),direct
+spa-arb,eval60,119,A,meaning_shift,major,الفيلاليين,source: philatelists; translation has a garbled word (reads like Filalis),direct
+spa-arb,eval60,119,B,fluency,minor,هو معروف جدا انه,'so recognized that' construction broken; agreement with الجودة wrong,pivot
+spa-arb,eval60,119,B,meaning_shift,minor,الفيلاتيل,"source: philatelists; translation says 'philatel' (the hobby), not the people",pivot
+spa-arb,eval60,119,B,omission,major,,source sentence 'some people specialize in collecting his work' is missing,pivot
+spa-arb,eval60,149,A,none,,,,pivot
+spa-arb,eval60,149,B,meaning_shift,major,الرامية,"source: rugged terrain; translation says 'throwing' lands, meaningless",direct
+spa-arb,eval60,164,A,none,,,,pivot
+spa-arb,eval60,164,B,none,,,,direct
+spa-arb,eval60,168,A,meaning_shift,minor,تعزيزها,source: diversified (typo versificó); translation says strengthened,pivot
+spa-arb,eval60,168,A,meaning_shift,minor,للأجهزة المحمولة,source: laptop computers; translation says mobile/portable devices,pivot
+spa-arb,eval60,168,B,meaning_shift,minor,تصويبها,source: diversified (typo versificó); translation says corrected,direct
+spa-arb,eval60,168,B,name,minor,للجمهورية الصينية,"source: Republic of China; translation says 'the Chinese Republic', ambiguous with PRC",direct
+spa-arb,eval60,175,A,meaning_shift,major,الإزدحام,source: desenfreno (lawlessness); translation says congestion/crowding,direct
+spa-arb,eval60,175,B,meaning_shift,minor,ولقي,source: blamed; لقي means met/received instead of ألقى (cast blame),pivot
+spa-arb,eval60,175,B,meaning_shift,major,في الهجوم,source: for the lawlessness; translation says for the attack,pivot
+spa-arb,eval60,207,A,fluency,minor,ذكرت معهد,gender agreement: masculine معهد with feminine verb ذكرت,direct
+spa-arb,eval60,207,A,name,minor,النابالية,source: Nepalese; misspelled النابالية instead of النيبالية,direct
+spa-arb,eval60,207,B,fluency,minor,ذكرت معهد,gender agreement: masculine معهد with feminine verb ذكرت,pivot
+spa-arb,eval60,207,B,meaning_shift,major,محاكمات,source: studies/tests (ensayos); translation says court trials,pivot
+spa-arb,eval60,207,B,meaning_shift,major,للأمم المتحدة في نيبال,source: Nepalese UN battalion; translation says UN battalion in Nepal,pivot
+spa-arb,eval60,210,A,none,,,,pivot
+spa-arb,eval60,210,B,none,,,,direct
+spa-arb,eval60,265,A,meaning_shift,major,علامة على الحاسوب بقائمة 18,source: sticker reading 18; translation says mark on the computer with list 18,direct
+spa-arb,eval60,265,A,fluency,minor,وتعاقب بيعها,gender agreement: masculine subject مشروع القانون with feminine verb,direct
+spa-arb,eval60,265,A,fluency,minor,لأطفال دون سن,incomplete phrase 'under age'; should be دون السن القانونية,direct
+spa-arb,eval60,265,B,meaning_shift,minor,الأسطورة,source: leyenda = label text; translation says legend/myth,pivot
+spa-arb,eval60,269,A,gender_number_address,minor,عمرهم,two people: dual عمرهما expected; translation uses plural,pivot
+spa-arb,eval60,269,A,omission,major,,source: the latter (Cuddeback) was driving; this sentence is omitted,pivot
+spa-arb,eval60,269,B,omission,major,,source: the latter (Cuddeback) was driving; this sentence is omitted,direct
+spa-arb,eval60,279,A,none,,,,pivot
+spa-arb,eval60,279,B,none,,,,direct
+spa-arb,eval60,301,A,meaning_shift,major,تسبب في عدم إجراء الانتخابات,source: protests caused by failure to hold elections; translation says protests caused it,pivot
+spa-arb,eval60,301,B,meaning_shift,major,تسبب في عدم إجراء انتخابات,source: protests caused by failure to hold elections; translation says protests caused it,direct
+spa-arb,eval60,304,A,addition,minor,شركة METI,source: METI (a ministry); translation adds 'company',direct
+spa-arb,eval60,304,A,meaning_shift,major,الاحتباس الحراري,source: overheating; translation says global warming/greenhouse effect,direct
+spa-arb,eval60,304,A,fluency,minor,لا خطيرة,ungrammatical negation; should be غير خطيرة,direct
+spa-arb,eval60,304,B,addition,minor,شركة METI,source: METI (a ministry); translation adds 'company',pivot
+spa-arb,eval60,304,B,meaning_shift,minor,آبل أعلنت عن,source: Apple informed them (METI); translation says Apple announced,pivot
+spa-arb,eval60,304,B,meaning_shift,major,الاحتباس الحراري,source: overheating; translation says global warming/greenhouse effect,pivot
+spa-arb,eval60,308,A,none,,,,pivot
+spa-arb,eval60,308,B,none,,,,direct
+spa-arb,eval60,320,A,name,major,القمر,source: Luna (person's name); translated literally as the moon,direct
+spa-arb,eval60,320,A,name,major,للخارج,source: Extremo (wrestling promotion name); translation says 'of the outside',direct
+spa-arb,eval60,320,B,name,major,(مون),source: Luna; name replaced by English 'Moon',pivot
+spa-arb,eval60,320,B,omission,major,,source: 'Una mujer fuerte' (a strong woman) is missing,pivot
+spa-arb,eval60,323,A,name,minor,إيزابيث,"source: Isabel II (Elizabeth II); name misspelled, missing ل",direct
+spa-arb,eval60,323,B,meaning_shift,minor,رئيسة الوزراء بالعمل,"source: interim prime minister; بالعمل is garbled, interim meaning lost",pivot
+spa-arb,eval60,346,A,none,,,,direct
+spa-arb,eval60,346,B,none,,,,pivot
+spa-arb,eval60,355,A,meaning_shift,minor,الأقمار الصناعية,source: the satellite (singular); translation says satellites,direct
+spa-arb,eval60,355,A,meaning_shift,minor,يضلل,source: distorts; translation says misleads,direct
+spa-arb,eval60,355,B,meaning_shift,minor,الأقمار الصناعية,source: the satellite (singular); translation says satellites,pivot
+spa-arb,eval60,385,A,meaning_shift,minor,الحيوانات البرية,source: wild boars; translation says wild animals,direct
+spa-arb,eval60,385,A,meaning_shift,major,والطيور الملكية,source: peacocks; translation says royal birds (literal calque),direct
+spa-arb,eval60,385,A,meaning_shift,major,والعقاقير,source: snails; translation says drugs,direct
+spa-arb,eval60,385,A,meaning_shift,minor,نوعًا من الجرذان,source: a type of rodent; translation says a type of rat,direct
+spa-arb,eval60,385,A,wrong_language,minor,الليرون,"source: lirón (dormouse); Spanish word transliterated, not translated",direct
+spa-arb,eval60,385,B,meaning_shift,major,والدجاج الملكي,source: peacocks; translation says royal chickens,pivot
+spa-arb,eval60,385,B,meaning_shift,major,والخفافيش,source: snails; translation says bats,pivot
+spa-arb,eval60,385,B,meaning_shift,major,الزنبور,source: dormouse (lirón); translation says hornet,pivot
+spa-arb,eval60,431,A,meaning_shift,minor,علاقته الأبعادية,"source: relación dimensional (aspect ratio); علاقة means relationship, not ratio",pivot
+spa-arb,eval60,431,B,meaning_shift,minor,علاقته الأبعادية,"source: relación dimensional (aspect ratio); علاقة means relationship, not ratio",direct
+spa-arb,eval60,441,A,meaning_shift,major,القبة المركزية,source: cúpula = church leadership; translation says central dome,direct
+spa-arb,eval60,441,A,meaning_shift,minor,التركيز على السلطة,source: concentration of power; translation says focus on power,direct
+spa-arb,eval60,441,B,meaning_shift,major,القبة المركزية,source: cúpula = church leadership; translation says central dome,pivot
+spa-arb,eval60,441,B,meaning_shift,minor,التركيز على السلطة,source: concentration of power; translation says focus on power,pivot
+spa-arb,eval60,452,A,fluency,minor,عن العرش,"wrong preposition: يتنافسون على, not عن",direct
+spa-arb,eval60,452,B,none,,,,pivot
+spa-arb,eval60,463,A,meaning_shift,minor,المعجزات,source: wonders (of the world); translation says miracles,direct
+spa-arb,eval60,463,A,fluency,minor,السبعة,numeral agreement: feminine plural noun requires السبع,direct
+spa-arb,eval60,463,A,name,minor,غيزا,"source: Giza; Arabic name is الجيزة, translation uses foreign transliteration",direct
+spa-arb,eval60,463,B,meaning_shift,minor,المعجزات,source: wonders (of the world); translation says miracles,pivot
+spa-arb,eval60,463,B,fluency,minor,السبعة,numeral agreement: feminine plural noun requires السبع,pivot
+spa-arb,eval60,463,B,name,major,غزة,source: Giza; translation says Gaza,pivot
+spa-arb,eval60,475,A,none,,,,direct
+spa-arb,eval60,475,B,none,,,,pivot
+spa-arb,eval60,488,A,none,,,,direct
+spa-arb,eval60,488,B,none,,,,pivot
+spa-arb,eval60,494,A,none,,,,pivot
+spa-arb,eval60,494,B,none,,,,direct
+spa-arb,eval60,501,A,none,,,,pivot
+spa-arb,eval60,501,B,none,,,,direct
+spa-arb,eval60,541,A,meaning_shift,minor,الدين,source: laísmo (likely Lamaism/Tibetan Buddhism); translation says generic 'the religion',direct
+spa-arb,eval60,541,B,meaning_shift,major,العلمانية,source: laísmo (likely Lamaism/Tibetan Buddhism); translation says secularism,pivot
+spa-arb,eval60,555,A,none,,,,direct
+spa-arb,eval60,555,B,meaning_shift,minor,البقاء معهم,source: keep them (the animals); translation says stay with them,pivot
+spa-arb,eval60,584,A,meaning_shift,major,الفراشات القاتلة,source: assassin bugs; translation says killer butterflies,direct
+spa-arb,eval60,584,A,meaning_shift,major,والفراشات,source: bed bugs; translation says 'and butterflies',direct
+spa-arb,eval60,584,A,meaning_shift,major,هي حشرية,source: nidicolous (nest-dwelling); translation says insect-like,direct
+spa-arb,eval60,584,A,meaning_shift,major,في حشرة مضيفها,source: nest of their host; translation says in their host's insect,direct
+spa-arb,eval60,584,B,meaning_shift,major,حشرات السرير القاتلة,source: assassin bugs; translation says killer bed bugs,pivot
+spa-arb,eval60,584,B,meaning_shift,major,هي حشرات السرير,source: are nidicolous; translation says they are bed bugs (tautology),pivot
+spa-arb,eval60,584,B,meaning_shift,minor,في مكان مضيفها,source: nest of their host; translation says place of their host,pivot
+spa-arb,eval60,590,A,meaning_shift,minor,شريك آخر,source: another couple; translation says another partner,pivot
+spa-arb,eval60,590,B,meaning_shift,minor,زوج آخر,source: another couple; translation reads as another husband/spouse,direct
+spa-arb,eval60,595,A,none,,,,direct
+spa-arb,eval60,595,B,needs_context,minor,سيطرة اللغة اليونانية,"dominio del idioma: mastery or dominance; translation picks dominance of Greek, source means knowledge",pivot
+spa-arb,eval60,641,A,meaning_shift,minor,جزيئات,source: particles; translation says molecules,direct
+spa-arb,eval60,641,B,meaning_shift,minor,جزيئات,source: particles; translation says molecules,pivot
+spa-arb,eval60,650,A,fluency,minor,تتكون سطح القمر,gender agreement: masculine سطح with feminine verb تتكون,direct
+spa-arb,eval60,650,A,fluency,minor,طبقتها الخارجية,pronoun agreement: feminine pronoun for masculine القمر/سطح,direct
+spa-arb,eval60,650,B,none,,,,pivot
+spa-arb,eval60,653,A,fluency,minor,أكثر رقيقة,malformed comparative; should be أرق or أكثر رقة,direct
+spa-arb,eval60,653,B,fluency,minor,أكثر رققا,malformed comparative; should be أرق or أكثر رقة,pivot
+spa-arb,eval60,671,A,none,,,,direct
+spa-arb,eval60,671,B,none,,,,pivot
+spa-arb,eval60,680,A,needs_context,minor,البرمجة,source programación (here scheduling) is ambiguous; translation picks programming,direct
+spa-arb,eval60,680,B,needs_context,minor,البرمجة,source programación (here scheduling) is ambiguous; translation picks programming,pivot
+spa-arb,eval60,684,A,gender_number_address,minor,جالسا,"source: sentados (plural, the students); translation uses singular جالسا",direct
+spa-arb,eval60,684,B,fluency,minor,من أيدي التكنولوجيا,calque of 'de la mano de': 'from the hands of technology' is unnatural,pivot
+spa-arb,eval60,684,B,meaning_shift,minor,التفكير في,source: contemplate/admire; translation says think about,pivot
+spa-arb,eval60,684,B,meaning_shift,major,الجالسة مع صفهم,source: students sitting with their class; translation makes the artworks the ones sitting,pivot
+spa-arb,eval60,685,A,meaning_shift,major,المغادرة,source: an outing/trip; translation says departure,direct
+spa-arb,eval60,685,B,meaning_shift,minor,رحلة افتراضية,source: sharing a trip virtually; translation says sharing a virtual trip,pivot
+spa-arb,eval60,704,A,none,,,,pivot
+spa-arb,eval60,704,B,none,,,,direct
+spa-arb,eval60,711,A,fluency,minor,التي تبيع فيها,active verb without subject; should be passive 'where are sold',direct
+spa-arb,eval60,711,A,meaning_shift,major,والسيرافي,source: ceramics; translation has a garbled non-word,direct
+spa-arb,eval60,711,A,meaning_shift,major,وأنبوبات المياه,source: hookahs; translation says water pipes (plumbing),direct
+spa-arb,eval60,711,A,meaning_shift,major,الخفافيش,source: trinkets (bagatelas); translation says bats,direct
+spa-arb,eval60,711,B,meaning_shift,major,والأنابيب المائية,source: hookahs; translation says water pipes (plumbing),pivot
+spa-arb,eval60,711,B,wrong_language,major,الباجتيلات,"source: trinkets (bagatelas); Spanish word transliterated, unintelligible in Arabic",pivot
+spa-arb,eval60,744,A,none,,,,pivot
+spa-arb,eval60,744,B,none,,,,direct
+spa-arb,eval60,748,A,fluency,minor,لثلاث قرون,numeral agreement: masculine قرون requires ثلاثة,direct
+spa-arb,eval60,748,B,fluency,minor,لثلاث قرون,numeral agreement: masculine قرون requires ثلاثة,pivot
+spa-arb,eval60,797,A,meaning_shift,major,الكوخ,source: cabin (on a ship); translation says hut/cottage,pivot
+spa-arb,eval60,797,A,omission,minor,,source: those most affected; 'most' is missing,pivot
+spa-arb,eval60,797,B,meaning_shift,minor,ضجيجًا كبيرًا,source: very annoying noise; translation says big/loud noise,direct
+spa-arb,eval60,801,A,meaning_shift,minor,المشروبات الحرة,source: free of charge (gratis); حرة means free as in liberty,pivot
+spa-arb,eval60,801,A,omission,minor,,"source: espirituosas (spirits, alcoholic) not rendered",pivot
+spa-arb,eval60,801,A,meaning_shift,major,مستيقظ,source: sober; translation says awake,pivot
+spa-arb,eval60,801,B,meaning_shift,minor,المطاعم,source: establishments/venues; translation says restaurants,direct
+spa-arb,eval60,801,B,meaning_shift,major,المشروبات المشحونة,source: spirits (alcoholic drinks); translation says charged drinks,direct
+spa-arb,eval60,801,B,meaning_shift,minor,الحكمة,source: judgement; translation says wisdom,direct
+spa-arb,eval60,801,B,meaning_shift,major,الحفاظ على النعمة,source: staying sober; translation says preserving grace/blessing,direct
+spa-arb,eval60,814,A,meaning_shift,minor,طائراتك,source: your flights; translation says your airplanes,direct
+spa-arb,eval60,814,B,addition,major,تأجيل الرحلة,source: announcement of the postponement (of the event); translation adds 'of the trip',pivot
+spa-arb,eval60,878,A,none,,,,pivot
+spa-arb,eval60,878,B,none,,,,direct
+spa-arb,eval60,886,A,none,,,,direct
+spa-arb,eval60,886,B,none,,,,pivot
+spa-arb,eval60,905,A,name,major,والخداع,"source: Deception (Island); rendered as abstract noun 'deception', not recognizable as an island",pivot
+spa-arb,eval60,905,A,meaning_shift,major,المجمدة,source: flooded caldera; translation says frozen,pivot
+spa-arb,eval60,905,B,fluency,minor,والآخرين يشملون,case error (should be الآخرون) and human plural verb for places,direct
+spa-arb,eval60,905,B,name,minor,ليفستن,source: Livingston; name corrupted,direct
+spa-arb,eval60,905,B,name,major,والخيبة,source: Deception (Island); translated as 'disappointment',direct
+spa-arb,eval60,905,B,meaning_shift,major,حرارة فيضاء,source: flooded caldera; translation has garbled 'flooding heat',direct
+spa-arb,eval60,912,A,none,,,,direct
+spa-arb,eval60,912,B,none,,,,pivot
+spa-arb,eval60,915,A,fluency,minor,برنامج دراسية,gender agreement error: masculine noun برنامج with feminine adjective,pivot
+spa-arb,eval60,915,B,none,,,,direct
+spa-arb,eval60,937,A,name,major,تشيناو,"source: Chişinău (كيشيناو); name corrupted, first syllable lost",direct
+spa-arb,eval60,937,A,omission,minor,,source: Russian is widely (muy) spoken; 'widely' missing,direct
+spa-arb,eval60,937,B,none,,,,pivot
+spa-arb,eval60,959,A,fluency,minor,باريسيون,missing definite article; generic subject should be الباريسيون,pivot
+spa-arb,eval60,959,A,meaning_shift,major,أنفسية,source: egocentric; translation has a garbled non-word,pivot
+spa-arb,eval60,959,A,meaning_shift,minor,وقحلة,"source: rude; garbled form of وقحة, still guessable",pivot
+spa-arb,eval60,959,A,meaning_shift,major,وغامرة,source: conceited/arrogant; translation says overwhelming,pivot
+spa-arb,eval60,959,B,meaning_shift,major,أنفسية,source: egocentric; translation has a garbled non-word,direct
+spa-arb,eval60,1007,A,fluency,minor,وبسبب ذلك، لا توجد عادة مشاكل بالتلوث الضوئي,"run-on: 'thanks to X, and because of that, there are no problems' breaks sentence structure",direct
+spa-arb,eval60,1007,B,fluency,minor,عدد السكان الصغيرون,agreement/case error: adjective should be الصغير modifying عدد,pivot
+spa-arb,eval60,1007,B,omission,minor,,source: producto de ello (as a result); causal link to low population is missing,pivot
+ary-spa,eval60,13,A,needs_context,minor,la misión del Comité Olímpico,"source الرسالة can mean letter or mission; context means letter, translation picks mission",direct
+ary-spa,eval60,13,B,gender_number_address,minor,Las gimnastas estadounidenses,source: gender-neutral 'gymnastics people'; translation uses feminine 'las gimnastas',pivot
+ary-spa,eval60,13,B,needs_context,minor,la misión del Comité Olímpico,"source الرسالة can mean letter or mission; context means letter, translation picks mission",pivot
+ary-spa,eval60,30,A,meaning_shift,minor,derivado de estas otras características,source: came after these other features (Darija departs from English); translation says derived from them,pivot
+ary-spa,eval60,30,B,meaning_shift,minor,pequeñas erupciones,source: small protrusions; translation says small eruptions,direct
+ary-spa,eval60,30,B,meaning_shift,minor,derivado de estas otras características,source: came after these other features; translation says derived from them,direct
+ary-spa,eval60,46,A,meaning_shift,minor,desde aquí hasta 2020,source: from now until 2020; translation says 'from here until 2020',pivot
+ary-spa,eval60,46,B,meaning_shift,minor,aquí hasta 2020,source: from now until 2020; translation says 'here until 2020',direct
+ary-spa,eval60,69,A,gender_number_address,minor,les dio la bienvenida,source: received him (singular); translation says welcomed them (plural),pivot
+ary-spa,eval60,69,A,needs_context,minor,y discutió asuntos de comercio,"source ambiguous about who discussed; visitor meant, translation makes the deputy PM the discussant",pivot
+ary-spa,eval60,69,A,name,minor,Wong Kan Singh,source: Wong Kan Seng; translation gives Singh,pivot
+ary-spa,eval60,69,B,name,minor,Wong Kan Singh,source: Wong Kan Seng; translation gives Singh,direct
+ary-spa,eval60,70,A,none,,,faithful,pivot
+ary-spa,eval60,70,B,meaning_shift,minor,elecciones de renovación media,source: midterm (half-renewal) elections; translation 'medium renewal elections' is unclear,direct
+ary-spa,eval60,70,B,meaning_shift,major,pidió a su público que expandiera el comercio,source: Bush told his audience about trade expansion; translation says he asked them to expand trade,direct
+ary-spa,eval60,88,A,meaning_shift,minor,Mi trabajo,source: the work that was done (impersonal); translation says 'my work',direct
+ary-spa,eval60,88,A,meaning_shift,major,para mí se basó en,source: program written to simulate observations made of the galaxy; translation garbled 'for me was based on',direct
+ary-spa,eval60,88,A,name,major,galaxia del arco,source: Sagittarius galaxy; translation literal 'galaxy of the arc',direct
+ary-spa,eval60,88,B,meaning_shift,minor,Mi trabajo,source: the work that was done (impersonal); translation says 'my work',pivot
+ary-spa,eval60,88,B,meaning_shift,minor,mis observaciones,source: observations that were made (impersonal); translation says 'my observations',pivot
+ary-spa,eval60,88,B,name,major,galaxia de arco,source: Sagittarius galaxy; translation literal 'arc galaxy',pivot
+ary-spa,eval60,111,A,none,,,"faithful; Darija says 'they told the police', unlike English 'Police said'",pivot
+ary-spa,eval60,111,B,meaning_shift,minor,casi todo el día,source: nearly a whole day (Darija: 'they told the police'); translation says almost all day,direct
+ary-spa,eval60,159,A,none,,,faithful,direct
+ary-spa,eval60,159,B,none,,,faithful,pivot
+ary-spa,eval60,169,A,meaning_shift,minor,a algo nuevo y refinado,"source: with something in a new, unclear (مزدحة) form; translation: 'to something new and refined'",direct
+ary-spa,eval60,169,B,meaning_shift,minor,Un sitio web de radio,source: the station's website; translation says 'a radio website',pivot
+ary-spa,eval60,169,B,meaning_shift,minor,a algo nuevo y original,"source: with something in a new, unclear (مزدحة) form; translation: 'to something new and original'",pivot
+ary-spa,eval60,186,A,omission,minor,,source: in Croatia; location missing (Darija itself omits Denmark),direct
+ary-spa,eval60,186,A,negation,major,todavía están confirmados,source: still not confirmed; translation says still confirmed,direct
+ary-spa,eval60,186,B,meaning_shift,major,sospecho que estoy infectado,source: cases suspected of infection; translation says 'I suspect I am infected',pivot
+ary-spa,eval60,186,B,omission,minor,,source: in Croatia; location missing (Darija itself omits Denmark),pivot
+ary-spa,eval60,186,B,negation,major,todavía están confirmados,source: still not confirmed; translation says still confirmed,pivot
+ary-spa,eval60,200,A,name,minor,a Anna Yosemsen,source repeats name in Arabic script; translation adds garbled duplicate 'a Anna Yosemsen',pivot
+ary-spa,eval60,200,B,none,,,faithful; duplicated names and Super-G mirror the source,direct
+ary-spa,eval60,211,A,meaning_shift,major,Los pacientes siguen,source: the hospital follows the protocol; translation says patients follow it,pivot
+ary-spa,eval60,211,A,negation,major,para la transmisión de la infección,source: so the infection is not transmitted; translation says 'for the transmission',pivot
+ary-spa,eval60,211,B,meaning_shift,major,El paciente sigue,source: the hospital follows the protocol; translation says the patient follows it,direct
+ary-spa,eval60,211,B,negation,major,para transmitir la infección,source: so the infection is not transmitted; translation says 'to transmit the infection',direct
+ary-spa,eval60,220,A,none,,,faithful,pivot
+ary-spa,eval60,220,B,none,,,faithful,direct
+ary-spa,eval60,244,A,meaning_shift,major,helicóptero,source: shuttle (المكوك); translation says helicopter,direct
+ary-spa,eval60,244,A,meaning_shift,minor,fumiga,source: insulation foam; translation uses non-word 'fumiga',direct
+ary-spa,eval60,244,B,none,,,faithful,pivot
+ary-spa,eval60,250,A,name,minor,Hokurico,source: Hokuriku; translation misspells as Hokurico,pivot
+ary-spa,eval60,250,A,name,minor,Cheka,source: Shika power plant; translation gives Cheka,pivot
+ary-spa,eval60,250,A,meaning_shift,minor,estaban cerrando,source: reactors were shut down; translation says 'were closing',pivot
+ary-spa,eval60,250,B,name,minor,Hokurico,source: Hokuriku; translation misspells as Hokurico,direct
+ary-spa,eval60,250,B,meaning_shift,minor,no informó de los efectos,source: reported no effects at all; translation 'did not report the effects' implies effects existed,direct
+ary-spa,eval60,250,B,name,minor,Chica,source: Shika power plant; translation gives Chica,direct
+ary-spa,eval60,298,A,none,,,faithful,direct
+ary-spa,eval60,298,B,none,,,faithful,pivot
+ary-spa,eval60,312,A,meaning_shift,major,fueron asesinados,source: hostages were released early; translation says they were killed,direct
+ary-spa,eval60,312,B,meaning_shift,minor,adultos,source: old people (elderly); translation says adults,pivot
+ary-spa,eval60,312,B,meaning_shift,major,fueron disparados primero,source: were released early; translation says were shot first,pivot
+ary-spa,eval60,312,B,meaning_shift,major,incluso por fotógrafos filipinos,source: Filipino photographers were also released; translation makes them the agents ('by'),pivot
+ary-spa,eval60,318,A,name,minor,Shenhua,source: Xinhua news agency; translation gives Shenhua,pivot
+ary-spa,eval60,318,A,numeral,minor,dos investigadores,source: government investigators (no number); translation adds 'two',pivot
+ary-spa,eval60,318,A,meaning_shift,major,dos palos de armas,source: two black boxes; translation says two sticks of weapons,pivot
+ary-spa,eval60,318,A,numeral,major,el vuelo diario,source: on Wednesday; translation drops the day and says 'the daily flight',pivot
+ary-spa,eval60,318,B,numeral,minor,dos detectives,source: government investigators (no number); translation adds 'two',direct
+ary-spa,eval60,318,B,meaning_shift,major,dos bandas,source: two black boxes; translation says two bands,direct
+ary-spa,eval60,318,B,numeral,major,del día a la mañana,source: on Wednesday; translation garbled 'of the day in the morning',direct
+ary-spa,eval60,356,A,meaning_shift,minor,aterrizar,source: put a satellite in space; translation says 'land' a satellite in space,pivot
+ary-spa,eval60,356,B,none,,,faithful,direct
+ary-spa,eval60,362,A,omission,minor,,"source: most social 'because' they live in groups; causal link missing, becomes relative clause",pivot
+ary-spa,eval60,362,A,meaning_shift,major,grupos contemporáneos,source: groups called prides (الزمرة); translation says contemporary groups,pivot
+ary-spa,eval60,362,B,omission,minor,,"source: most social 'because' they live in groups; causal link missing, becomes relative clause",direct
+ary-spa,eval60,362,B,meaning_shift,major,los grupos más antiguos,source: groups called prides (الزمرة); translation says the oldest groups,direct
+ary-spa,eval60,374,A,negation,major,siguen cambiando,source: has not changed at all; translation says they keep changing,direct
+ary-spa,eval60,374,B,negation,major,siguen cambiando,source: has not changed at all; translation says they keep changing,pivot
+ary-spa,eval60,410,A,none,,,faithful to Darija 'individual culture',pivot
+ary-spa,eval60,410,B,none,,,faithful to Darija 'individual culture',direct
+ary-spa,eval60,420,A,meaning_shift,minor,se vuelven muy populares,"source: sports are very popular (Darija: 'sports', English: 'winter sports'); translation says 'become'",direct
+ary-spa,eval60,420,B,meaning_shift,minor,cada vez más populares,"source: very popular (Darija: 'sports', English: 'winter sports'); translation says increasingly popular",pivot
+ary-spa,eval60,444,A,meaning_shift,major,cerró,source: Britain mined international waters; translation says closed them,direct
+ary-spa,eval60,444,B,meaning_shift,major,cerró,source: Britain mined international waters; translation says closed them,pivot
+ary-spa,eval60,455,A,omission,major,,"source: let the ambitious and successful succeed; 'succeed' missing, sentence left incomplete",direct
+ary-spa,eval60,455,B,meaning_shift,minor,esto significaba que,source: this allowed them to succeed; translation says 'this meant that' they were more successful,pivot
+ary-spa,eval60,480,A,meaning_shift,minor,Gran Edad Media,source: High Middle Ages; translation coins non-standard 'Great Middle Ages',direct
+ary-spa,eval60,480,A,meaning_shift,major,surgió de Moraña,source: after it came (من موراها); translation garbled 'arose from Moraña',direct
+ary-spa,eval60,480,A,meaning_shift,major,conocida como Csala,source: known to end (كتسالا) around 1500; translation says 'known as Csala',direct
+ary-spa,eval60,480,B,meaning_shift,major,fue precedida por la Edad Media Alta,source: Early Middle Ages preceded the High Middle Ages; translation reverses the order,pivot
+ary-spa,eval60,480,B,meaning_shift,major,se deriva de la Edad Media tardía,source: was followed by the Late Middle Ages; translation says derives from it,pivot
+ary-spa,eval60,480,B,meaning_shift,major,floreció,source: ended around 1500; translation says flourished,pivot
+ary-spa,eval60,500,A,none,,,faithful,direct
+ary-spa,eval60,500,B,none,,,faithful,pivot
+ary-spa,eval60,520,A,name,minor,Igme,source: Eighmey (إيغمي); translation gives corrupted name Igme,pivot
+ary-spa,eval60,520,B,name,minor,Igme,source: Eighmey (إيغمي); translation gives corrupted name Igme,direct
+ary-spa,eval60,528,A,none,,,"faithful to Darija (savanna forests, monkey, herbs differ from English)",pivot
+ary-spa,eval60,528,B,none,,,"faithful to Darija (savanna forests, monkey, herbs differ from English)",direct
+ary-spa,eval60,530,A,meaning_shift,minor,hojas verdes y verdes,source: leaves of herbs and vegetables; translation says 'green leaves and green',direct
+ary-spa,eval60,530,A,fluency,minor,que los digieren,needs subjunctive and feminine pronoun (las digiramos); meaning still clear,direct
+ary-spa,eval60,530,A,meaning_shift,major,hasta que se pongan en forma,source: until they are cooked; translation says until they get in shape,direct
+ary-spa,eval60,530,B,meaning_shift,minor,hojas verdes y verdes,source: leaves of herbs and vegetables; translation says 'green leaves and green',pivot
+ary-spa,eval60,530,B,meaning_shift,major,para fermentarlas,source: hard to digest until cooked; translation says digest them to ferment them,pivot
+ary-spa,eval60,560,A,negation,major,No es una práctica conocida,source: this became a known practice; translation says it is not a known practice,direct
+ary-spa,eval60,560,A,meaning_shift,major,corren,source: iron helped the wooden wheels wear out; translation says helps them run,direct
+ary-spa,eval60,560,B,negation,major,Esta no es una práctica conocida,source: this became a known practice; translation says it is not a known practice,pivot
+ary-spa,eval60,568,A,meaning_shift,major,estaba lejos de ser una de ellas,source: printer only a short distance away; translation says 'was far from being one of them',direct
+ary-spa,eval60,568,B,meaning_shift,minor,el congresista John Hancock,source: President of Congress John Hancock; translation says congressman,pivot
+ary-spa,eval60,568,B,meaning_shift,major,la remota editorial,source: printer only a short distance away; translation says remote,pivot
+ary-spa,eval60,571,A,meaning_shift,minor,voló a,source: one was sent to Washington; translation says 'flew to',pivot
+ary-spa,eval60,571,A,meaning_shift,minor,leyó a sus tropas,"source: was read to his soldiers; translation active 'read to his troops', agent unclear",pivot
+ary-spa,eval60,571,A,omission,major,,source: a copy reached London on 10 August; whole sentence missing (Darija itself omits New York),pivot
+ary-spa,eval60,571,B,meaning_shift,minor,será enviado,source: was sent (past); translation uses future 'will be sent',direct
+ary-spa,eval60,571,B,meaning_shift,minor,será entregado a sus soldados,source: was read to his soldiers; translation says 'will be delivered',direct
+ary-spa,eval60,571,B,meaning_shift,major,Una copia de los enlaces de Londres,source: a copy reached London; translation garbled 'a copy of the links of London',direct
+ary-spa,eval60,578,A,meaning_shift,major,un valor diferente de uno de dos valores,source: only one of two values; translation says 'a value different from one of two values',direct
+ary-spa,eval60,578,A,fluency,minor,bites,source: bits; translation misspells as 'bites',direct
+ary-spa,eval60,578,B,meaning_shift,minor,dependiendo del lenguaje de la computadora,source: in computer language (jargon); translation says 'depending on' the computer language,pivot
+ary-spa,eval60,596,A,omission,minor,,source: many (بزاف) noticed (Darija departs from English); 'many' dropped in impersonal 'se ha observado',direct
+ary-spa,eval60,596,A,meaning_shift,minor,"los ritmos, la fisiología y el comportamiento",source: rhythms in physiology and behaviour; translation lists them as three separate items,direct
+ary-spa,eval60,596,B,meaning_shift,minor,También observaron,source: many noticed; translation says 'they also observed',pivot
+ary-spa,eval60,596,B,meaning_shift,minor,"los ritmos, la fisiología y el comportamiento",source: rhythms in physiology and behaviour; translation lists them as three separate items,pivot
+ary-spa,eval60,603,A,meaning_shift,minor,que se espera,source: mutation that occurs (كتوقع); translation says 'that is expected',pivot
+ary-spa,eval60,603,A,meaning_shift,minor,es una que se puede transmitir,source: is the one (only kind) that can be passed on; translation weakens to 'is one that',pivot
+ary-spa,eval60,603,B,meaning_shift,minor,mutaciones esperadas,source: mutation that occurs; translation says 'expected mutations',direct
+ary-spa,eval60,603,B,meaning_shift,major,genoma bacteriano,source: germ line (سلالة جرثومية); translation says bacterial genome,direct
+ary-spa,eval60,617,A,meaning_shift,major,Esto incluye la colaboración,source: these relationships help; translation says 'this includes collaboration',pivot
+ary-spa,eval60,617,A,meaning_shift,minor,mejora de las carreteras,source: operations of road facilities; translation says road improvement,pivot
+ary-spa,eval60,617,B,meaning_shift,major,Esto se debe a la colaboración,source: these relationships help; translation says 'this is due to collaboration',direct
+ary-spa,eval60,617,B,meaning_shift,minor,construcción de carreteras,source: operations of road facilities; translation says road construction,direct
+ary-spa,eval60,619,A,none,,,faithful,pivot
+ary-spa,eval60,619,B,none,,,faithful,direct
+ary-spa,eval60,649,A,meaning_shift,major,de un solo núcleo no se establecen,source: atoms have an unstable nucleus; translation: atoms 'of a single nucleus do not settle',direct
+ary-spa,eval60,649,A,meaning_shift,major,si son un poco perturbados o inmóviles,source: whether slightly disturbed or not; translation: 'if a bit disturbed or immobile',direct
+ary-spa,eval60,649,B,meaning_shift,minor,un solo núcleo,source: a nucleus (indefinite واحد); translation says 'a single nucleus',pivot
+ary-spa,eval60,649,B,meaning_shift,major,de modo que se desplazan o son inestables,source: with or without slight disturbance; translation: 'so that they move or are unstable',pivot
+ary-spa,eval60,654,A,omission,minor,,source: what excites or attracts people; 'excites' (يثير) missing,direct
+ary-spa,eval60,654,B,none,,,faithful,pivot
+ary-spa,eval60,670,A,meaning_shift,minor,dirigir procedimientos,source: make/implement new procedures; translation says direct procedures,direct
+ary-spa,eval60,670,B,meaning_shift,minor,gestionar procedimientos,source: make/implement new procedures; translation says manage procedures,pivot
+ary-spa,eval60,670,B,fluency,minor,innovadores e innovadores,source: innovative and new; translation repeats 'innovative and innovative',pivot
+ary-spa,eval60,686,A,meaning_shift,minor,en su viaje,source: a website about their trip; translation says 'on/during their trip',direct
+ary-spa,eval60,686,B,meaning_shift,minor,en su viaje,source: a website about their trip; translation says 'on/during their trip',pivot
+ary-spa,eval60,690,A,none,,,faithful,pivot
+ary-spa,eval60,690,B,none,,,faithful,direct
+ary-spa,eval60,701,A,none,,,faithful,direct
+ary-spa,eval60,701,B,none,,,faithful,pivot
+ary-spa,eval60,706,A,meaning_shift,major,decidida a favor de los hombres,source: be firm when refusing men; translation says be determined in favour of men,direct
+ary-spa,eval60,706,B,meaning_shift,major,acerca de dónde están los hombres,source: be firm when refusing men; translation says firm about where the men are,pivot
+ary-spa,eval60,726,A,none,,,faithful; definite 'los parques nacionales' conveys all national parks,direct
+ary-spa,eval60,726,B,name,major,tarjeta salvaje,source: Wild Card pass (product name); translation renders it literally as 'wild card',pivot
+ary-spa,eval60,726,B,omission,minor,,source: all (كاع) South African national parks; 'all' missing,pivot
+ary-spa,eval60,731,A,none,,,faithful,direct
+ary-spa,eval60,731,B,meaning_shift,minor,encontraron su propio lugar,source: colonisers made the place their own; translation says they found their own place,pivot
+ary-spa,eval60,731,B,needs_context,minor,una guía al pasado colonial,"source دليل means evidence or guide; context means evidence, translation picks guide",pivot
+ary-spa,eval60,777,A,meaning_shift,major,una tienda de juguetes familiar y familiar,source: beaches full of families with good shops; translation says 'a family and family toy shop',pivot
+ary-spa,eval60,777,A,omission,major,,source: one need not fear swimming; second sentence missing,pivot
+ary-spa,eval60,777,B,meaning_shift,major,Estos juegos,source: these beaches; translation says these games,direct
+ary-spa,eval60,777,B,meaning_shift,major,tiendas de juegos,source: good shops on the beach; translation says game shops,direct
+ary-spa,eval60,777,B,meaning_shift,major,No le asusta a uno de los dos,source: one need not fear swimming; translation says 'it does not scare one of the two',direct
+ary-spa,eval60,802,A,fluency,minor,pases montañosos,"source: mountain passes; 'pases' is the wrong word (pasos de montaña), meaning clear",pivot
+ary-spa,eval60,802,B,fluency,minor,líneas altas de latitud,source: high latitudes; literal awkward 'high lines of latitude',direct
+ary-spa,eval60,804,A,meaning_shift,major,puedes derribar,source: the storm can drop snow; translation says 'you can knock down' snow,direct
+ary-spa,eval60,804,B,meaning_shift,major,puedes dejar caer,source: the storm can drop snow; translation says 'you can drop' snow,pivot
+ary-spa,eval60,809,A,meaning_shift,minor,Algunos elefantes y animales parecidos a jirafas,source: some animals like elephants and giraffes; translation: some elephants and giraffe-like animals,pivot
+ary-spa,eval60,809,A,meaning_shift,minor,están demasiado cerca,source: come very close to cars; translation says are too close,pivot
+ary-spa,eval60,809,A,meaning_shift,major,darán un buen aspecto,source: ordinary equipment gives good viewing; translation says gives a good appearance,pivot
+ary-spa,eval60,809,B,meaning_shift,major,el cangrejo,source: giraffe; translation says crab,direct
+ary-spa,eval60,809,B,meaning_shift,major,dan un buen aspecto,source: ordinary equipment gives good viewing; translation says gives a good appearance,direct
+ary-spa,eval60,818,A,meaning_shift,major,haya una caja de aire,source: an iron (كواية); translation says 'air box',direct
+ary-spa,eval60,818,A,meaning_shift,major,usar una caja de aire específica,source: wear specific socks (Darija; English 'ironed socks'); translation says use a specific air box,direct
+ary-spa,eval60,818,A,fluency,minor,si no quieras,subjunctive after 'si' is ungrammatical; should be 'si no quieres',direct
+ary-spa,eval60,818,B,meaning_shift,major,calentador,source: an iron; translation says heater,pivot
+ary-spa,eval60,818,B,meaning_shift,major,pañales específicos,source: specific socks (Darija; English 'ironed socks'); translation says specific diapers,pivot
+ary-spa,eval60,819,A,fluency,minor,esto puede encogerse,"source: this can shrink it; translation reflexive 'this can shrink itself', ungrammatical",pivot
+ary-spa,eval60,819,A,meaning_shift,minor,desgastarse,source: scorch it; translation says wear out,pivot
+ary-spa,eval60,819,B,meaning_shift,major,puede agrietarse o agrietarse,source: can shrink it or scorch it; translation says 'crack or crack',direct
+ary-spa,eval60,858,A,meaning_shift,minor,es un país único,source: works like a single country; translation says it is a single country,pivot
+ary-spa,eval60,858,B,name,major,Xingen,source: Schengen; translation gives unrecognisable Xingen,direct
+ary-spa,eval60,910,A,meaning_shift,minor,los portátiles,source: mobile phone (البورطابل); 'portátiles' alone usually means laptops,direct
+ary-spa,eval60,910,A,meaning_shift,minor,ya que deben estar al aire libre,source: you must be outdoors; translation makes the phones the subject,direct
+ary-spa,eval60,910,B,meaning_shift,minor,donde tienes que,"source: since (حيث) you must; translation says 'where', causal link lost",pivot
+ary-spa,eval60,950,A,meaning_shift,minor,En la parte superior del norte,"source: moreover, to the north; translation says 'in the upper part of the north'",direct
+ary-spa,eval60,950,A,omission,minor,,source: the great (العظيم) sanctuary; 'great' missing,direct
+ary-spa,eval60,950,A,meaning_shift,minor,apariciones de María en todo el mundo,source: world-famous Marian apparitions; translation: apparitions from all over the world are there,direct
+ary-spa,eval60,950,B,meaning_shift,minor,Por encima de esto,"source: moreover (وفوق هاذشي); translation literal 'above this', reads spatially",pivot
+ary-spa,eval60,950,B,meaning_shift,minor,Fátima la Grande,source: 'great' modifies the sanctuary; translation attaches it to Fatima,pivot
+ary-spa,eval60,974,A,meaning_shift,minor,es fácil de leer,source: it makes reading easier; translation: it is easy to read (Darija 'fixed form' differs from English),direct
+ary-spa,eval60,974,B,meaning_shift,minor,es fácil de leer,source: it makes reading easier; translation says it is easy to read,pivot
+ary-spa,eval60,974,B,meaning_shift,minor,debe usarse,source: whether the verb is used in fixed form; translation says 'must be used',pivot
+ary-spa,eval60,979,A,meaning_shift,minor,libro de reglas preliminares,source: introductory grammar booklet; translation says 'book of preliminary rules',direct
+ary-spa,eval60,979,B,meaning_shift,minor,la introducción de este libro de reglas,source: this introductory grammar booklet; translation says the introduction of this rulebook,pivot
+ary-spa,eval60,1005,A,meaning_shift,minor,intentarás,source: you will experience; translation says 'you will try',pivot
+ary-spa,eval60,1005,A,meaning_shift,minor,Noche Ártica,source: polar night; translation says Arctic Night,pivot
+ary-spa,eval60,1005,A,negation,major,el sol está veintiocho en el horizonte,"source: sun does not rise above horizon; translation garbled 'sun is twenty-eight on horizon', negation lost",pivot
+ary-spa,eval60,1005,B,name,major,o el Ártico,source: South Pole / Antarctic; translation repeats 'el Ártico',direct
+ary-spa,eval60,1005,B,meaning_shift,minor,intentarás,source: you will experience; translation says 'you will try',direct
+ary-spa,eval60,1005,B,negation,major,el sol está en el horizonte,source: sun does not rise above horizon; translation says sun is on the horizon,direct
+ary-spa,eval60,1009,A,meaning_shift,major,Los laxantes,source: suits (لكساوي); translation says laxatives,pivot
+ary-spa,eval60,1009,A,meaning_shift,minor,apodos profesionales,source: job titles; translation says professional nicknames,pivot
+ary-spa,eval60,1009,B,meaning_shift,major,apellidos laborales,"source: job titles; translation says 'work surnames', unclear",direct

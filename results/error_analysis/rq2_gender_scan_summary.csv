@@ -1,0 +1,4 @@
+direction,sentences_with_marked_info,info_items,gender_items,number_items,address_items,direct_kept,pivot_kept,kept_only_by_direct,kept_only_by_pivot,p_sign_test,pivot_english_lacks_info,pivot_kept_when_english_lacks,pivot_kept_when_english_marks
+arb-spa,5,5,2,1,2,2,2,0,0,,5,2,0
+spa-arb,2,2,1,0,1,1,1,0,0,,1,0,1
+ary-spa,3,3,2,0,1,3,2,1,0,1.0,3,2,0

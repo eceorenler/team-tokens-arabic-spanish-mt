@@ -1,0 +1,6 @@
+measure,route,n,msa,darija,darija_worse,msa_worse,equal,test,p
+major errors per sentence (paired 60),direct,60,0.37,0.67,18,3,39,sign,0.001
+major errors per sentence (paired 60),pivot,60,0.27,0.52,13,4,43,sign,0.049
+sentence chrF (200),direct,200,48.8,42.8,142,51,7,wilcoxon,0.0
+sentence chrF (200),pivot,200,48.8,42.3,144,48,8,wilcoxon,0.0
+pivot step 1: English chrF vs FLORES English (200),pivot,200,63.1,51.9,153,44,3,wilcoxon,0.0

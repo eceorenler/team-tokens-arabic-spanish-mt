@@ -1,0 +1,4 @@
+direction,n,mean_pivot_advantage_chrF,sentences_pivot_ahead,sentences_direct_ahead,mean_step1_chrF,spearman_rho,p,direct_errors_eval60,pivot_errors_eval60
+arb-spa,200,-0.04,103,92,63.1,0.171,0.0156,43,41
+spa-arb,200,1.28,110,86,60.4,0.121,0.0868,71,71
+ary-spa,200,-0.55,87,110,51.9,0.172,0.0151,81,87
