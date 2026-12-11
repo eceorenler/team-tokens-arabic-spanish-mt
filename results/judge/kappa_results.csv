@@ -1,0 +1,4 @@
+direction,n,kappa,ci_low,ci_high,raw_agreement_%,disagreements,n_no_review,kappa_no_review,n_both_sided,kappa_A_vs_B
+arb-spa,60,0.293,0.125,0.446,50.0,30,56,0.299,23,0.62
+spa-arb,60,0.328,0.172,0.479,51.7,29,56,0.363,26,0.69
+ary-spa,60,0.442,0.295,0.602,58.3,25,44,0.522,28,0.851

@@ -1,0 +1,85 @@
+direction,sentence_id,human_decision,judge_decision,pattern,cause,note
+arb-spa,779,tie,A,tie / A,A and B nearly identical,Only the opening clause differs; both miss 'travel better'.
+arb-spa,160,tie,B,tie / B,reviewer slip,A's 'mas calidas que en la noche' breaks the comparison; B is correct.
+arb-spa,914,tie,A,tie / A,A and B nearly identical,"Same content, different wording for 'school leavers'."
+arb-spa,627,tie,B,tie / B,A and B nearly identical,Only the verb and 'rio Amazonas' differ.
+arb-spa,949,tie,A,tie / A,A and B nearly identical,Both turn Scotturb into 'scooter'; they differ only in 'Cabo da/de Roca'.
+arb-spa,121,tie,A,tie / A,judge wrong,A says 'impresion' (printing) and 'fotografias'; B keeps 'grabado' and 'imagenes'. Judge still picked A.
+arb-spa,604,tie,B,tie / B,A and B nearly identical,B adds a redundant 'la flora y la fauna'; the content is the same.
+arb-spa,281,tie,A,tie / A,A and B nearly identical,Only the verb of impact differs.
+arb-spa,400,tie,A,tie / A,A and B nearly identical,B keeps 'each country was Scandinavian'; the difference is slight.
+arb-spa,115,tie,B,tie / B,judge wrong,B renames encephalitis as meningitis; A keeps 'inflamacion cerebral'. Judge picked B.
+arb-spa,830,tie,A,tie / A,A and B nearly identical,Wording only; both keep the figures.
+arb-spa,692,B,A,B / A,judge wrong,"Judge credited A with 'galerias', which is actually in B."
+arb-spa,614,B,A,B / A,judge wrong,"B keeps 'trafico', A loses it; judge chose A on the article. Round 3 flipped to B."
+arb-spa,139,B,review,B / review,judge wrong,Judge said review although A names an onion as a fish species and B is clearly better.
+arb-spa,831,A,tie,A / tie,A and B nearly identical,B splits the sentence in two; content is the same.
+arb-spa,583,tie,A,tie / A,A and B nearly identical,A specifies 'chinches de la cama'; both mistranslate 'parasitize'.
+arb-spa,925,A,B,A / B,judge wrong,Judge invented a contradiction in A. Round 3 flipped to A.
+arb-spa,345,B,tie,B / tie,judge wrong,"Both mistranslate cabbage, but B keeps 'acidez' which A drops; judge called it a tie."
+arb-spa,489,tie,A,tie / A,A and B nearly identical,B drops 'd.C.' on the second date; otherwise the same.
+arb-spa,738,B,tie,B / tie,A and B nearly identical,"Both miss 'inter-district'; A says 'within the zones', B 'local'."
+arb-spa,679,tie,B,tie / B,A and B nearly identical,Wording only.
+arb-spa,660,B,A,B / A,judge wrong,Both poor; judge praised the meaningless 'poseyendo' in A.
+arb-spa,293,tie,B,tie / B,A and B nearly identical,Both drop 'in the valley'; only word order differs.
+arb-spa,191,tie,A,tie / A,reviewer slip,B turns Bachmann into 'Buckman'; the reviewer still called it a tie.
+arb-spa,836,tie,A,tie / A,reviewer slip,B says 'manzanas' (apples) for spices; the reviewer still called it a tie.
+arb-spa,313,A,review,A / review,A and B nearly identical,The two differ only in 'anciana' vs 'mujer mayor'; judge said review.
+arb-spa,782,tie,A,tie / A,A and B nearly identical,B joins the two sentences; content is the same.
+arb-spa,607,tie,B,tie / B,A and B nearly identical,B reads better but both keep the same content.
+arb-spa,349,tie,A,tie / A,A and B nearly identical,Wording only.
+arb-spa,143,A,review,A / review,A and B nearly identical,Both mistranslate 'tearful' as 'impresionada'; judge said review.
+spa-arb,175,review,A,review / A,judge wrong,Both mistranslate 'lawlessness' (congestion vs attack); the reviewer's 'review' is the fairer verdict.
+spa-arb,680,tie,B,tie / B,A and B nearly identical,A adds a redundant 'among other examples'.
+spa-arb,488,tie,B,tie / B,A and B nearly identical,Wording only.
+spa-arb,915,A,B,A / B,reviewer looked at something else,A's 'barnamij dirasiyya' is ungrammatical; the judge weighed MSA grammar.
+spa-arb,463,B,A,B / A,reviewer slip,B writes Gaza for Giza; the judge caught the name error.
+spa-arb,711,A,B,A / B,reviewer slip,A renders trinkets as 'bats' and ceramics wrongly; the judge caught it.
+spa-arb,685,tie,B,tie / B,reviewer slip,A says 'thinking about the departure' instead of 'about a trip'; B is correct.
+spa-arb,452,tie,B,tie / B,A and B nearly identical,Only the preposition after 'compete' differs.
+spa-arb,301,review,tie,review / tie,A and B nearly identical,Both reverse the causality. 'review' and 'tie' are counted as a disagreement but neither picks a winner.
+spa-arb,11,tie,A,tie / A,A and B nearly identical,Word order only.
+spa-arb,744,tie,B,tie / B,A and B nearly identical,Only the term for customs checks differs.
+spa-arb,886,tie,A,tie / A,A and B nearly identical,Both drop the year 2001; only the opening differs.
+spa-arb,441,tie,A,tie / A,A and B nearly identical,Both say 'central dome' instead of 'central authority'; only the connector differs.
+spa-arb,210,tie,B,tie / B,A and B nearly identical,Word order only.
+spa-arb,653,tie,B,tie / B,A and B nearly identical,Both use an awkward comparative for 'thinner'.
+spa-arb,269,tie,A,tie / A,A and B nearly identical,Both drop 'Cuddeback had been the driver'; B states the ages better.
+spa-arb,541,A,tie,A / tie,judge wrong,B renders Tibetan Buddhism as 'secularism'; the judge called it a tie.
+spa-arb,320,review,A,review / A,judge wrong,A translates the name Luna as 'the moon'; the judge still picked A.
+spa-arb,63,tie,A,tie / A,A and B nearly identical,Wording only.
+spa-arb,650,tie,B,tie / B,reviewer slip,A has a gender agreement error on 'surface'; B is correct.
+spa-arb,168,tie,A,tie / A,A and B nearly identical,Both mistranslate the verb; A reads slightly better.
+spa-arb,801,review,A,review / A,reviewer looked at something else,"Both outputs are poor; the reviewer said review, the judge picked the less bad one."
+spa-arb,797,tie,B,tie / B,reviewer slip,A says 'hut' for cabin; B says 'cabin'.
+spa-arb,494,B,tie,B / tie,A and B nearly identical,Only the word for 'communication' differs.
+spa-arb,304,tie,A,tie / A,A and B nearly identical,Both say 'global warming' for overheating; B repeats the verb.
+spa-arb,3,B,A,B / A,judge wrong,"A says 'to send the prize', B 'to inform him'; judge picked A for fluency."
+spa-arb,595,tie,A,tie / A,A and B nearly identical,Word order only.
+spa-arb,308,tie,B,tie / B,A and B nearly identical,Wording only.
+spa-arb,748,tie,A,tie / A,A and B nearly identical,Wording only.
+ary-spa,13,tie,A,tie / A,A and B nearly identical,Only the gender of 'gimnastas' differs - relevant to the gender question (RQ2).
+ary-spa,1005,review,tie,review / tie,reviewer looked at something else,"Both lose the negation ('the sun does not rise'); the reviewer flagged it, the judge called it a tie."
+ary-spa,88,review,B,review / B,reviewer looked at something else,Both turn 'the work' into 'my work' and mistranslate Sagittarius; reviewer flagged it.
+ary-spa,420,tie,B,tie / B,A and B nearly identical,Both drop 'winter' sports; wording only.
+ary-spa,974,review,A,review / A,reviewer looked at something else,"Both say 'forma fija' for 'substantivized'; reviewer flagged it, judge picked one."
+ary-spa,480,review,B,review / B,reviewer looked at something else,"Both outputs are broken; A invents words. Reviewer flagged, judge picked B."
+ary-spa,1009,B,review,B / review,judge wrong,A renders suits as 'laxatives'; the judge said review although B is clearly better.
+ary-spa,818,review,B,review / B,reviewer looked at something else,"Both are broken (A 'air box', B 'nappies'); reviewer flagged it."
+ary-spa,46,tie,A,tie / A,A and B nearly identical,"A abbreviates CO2, B spells it out; both drop 'Hu said'."
+ary-spa,804,B,review,B / review,A and B nearly identical,Both reverse the meaning (you drop the snow); judge said review.
+ary-spa,500,tie,B,tie / B,A and B nearly identical,Both say 'raza' for ethnicity; wording only.
+ary-spa,701,tie,A,tie / A,A and B nearly identical,B keeps 'Ruta del Cabo' as a name; otherwise the same.
+ary-spa,690,tie,B,tie / B,A and B nearly identical,Both keep the content; A drops 'inspires'.
+ary-spa,374,review,B,review / B,reviewer looked at something else,Both lose the negation ('has not changed at all'); reviewer flagged it (RQ2).
+ary-spa,250,tie,A,tie / A,A and B nearly identical,Both corrupt the plant name (Cheka / Chica); aspect differs slightly.
+ary-spa,111,tie,A,tie / A,A and B nearly identical,Both turn 'police said' into 'they said to the police'.
+ary-spa,318,review,tie,review / tie,reviewer looked at something else,Both garble 'black box'; A also corrupts Xinhua. Reviewer flagged it.
+ary-spa,530,review,A,review / A,reviewer looked at something else,Both outputs are broken ('green and green leaves'); reviewer flagged it.
+ary-spa,169,tie,B,tie / B,A and B nearly identical,Both miss 'outrageous geeky'; wording only.
+ary-spa,858,B,A,B / A,judge wrong,A drops 'works like' and claims Schengen is one country; judge weighed the name error higher.
+ary-spa,159,tie,A,tie / A,A and B nearly identical,Wording only.
+ary-spa,455,B,A,B / A,judge wrong,A truncates the final clause; judge missed it and criticised B instead.
+ary-spa,910,tie,A,tie / A,A and B nearly identical,Wording only.
+ary-spa,777,review,tie,review / tie,reviewer looked at something else,Both outputs collapse completely (Darija input); reviewer flagged it.
+ary-spa,619,tie,A,tie / A,A and B nearly identical,Only the verb differs; both drop 'along the body'.
