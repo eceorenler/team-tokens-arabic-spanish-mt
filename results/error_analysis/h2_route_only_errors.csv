@@ -1,0 +1,5 @@
+direction,pivot_only_errors,gna_in_pivot_only,direct_only_errors,gna_in_direct_only,p_fisher_pivot_vs_direct_only,all_other_errors,gna_in_all_other,p_fisher_pivot_only_vs_all_other_biased
+arb-spa,14,0,17,0,1.0,70,0,1.0
+spa-arb,24,3,19,2,0.613,118,2,0.034
+ary-spa,17,2,15,0,0.274,151,0,0.01
+all,55,5,51,2,0.251,339,2,0.001

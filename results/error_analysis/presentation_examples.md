@@ -72,7 +72,7 @@ The Darija word for suits (لكساوي) is misread in the English step as "laxa
 
 The Darija negation (مازال متبدلش كاع, "still has not changed at all") is lost. Both routes say "they keep changing", the opposite of the source. On the same sentence with the MSA source, neither route loses the negation. The reviewer flagged the item; the judge still picked one side.
 
-## 6. BLEU is misleading: 33 points for the worse translation
+## 6. BLEU is misleading: 33 points for the less complete translation
 
 `ary-spa` · sentence 654 · reviewer: **pivot** · judge: **pivot**
 
@@ -83,6 +83,6 @@ The Darija negation (مازال متبدلش كاع, "still has not changed at a
 | Direct | Las teorías de contenido se centran en encontrar lo que atrae a la gente. | 50.4 |
 | Pivot | Las teorías de contenido giran en torno a encontrar lo que **emociona o atrae** a las personas. | 17.6 |
 
-The direct output drops half of the meaning ("excites"). It shares more words with the reference ("se centran en"), so BLEU puts it 33 points ahead. The reviewer and the judge both prefer the complete pivot translation.
+The direct output drops one of the two verbs: "what excites or attracts people" becomes "what attracts people" (`omission`, minor). It shares more words with the reference ("se centran en"), so BLEU puts it 33 points ahead. The reviewer and the judge both prefer the complete pivot translation.
 
 This sentence is also one of the four where the Darija text is identical to the MSA text. With the MSA language code, the direct route keeps both verbs ("lo que entusiasma o atrae a la gente"). Only the source language tag changed.

@@ -85,7 +85,7 @@ Per sentence, the number of errors in the two translations is compared. A sign t
 | Darija → Spanish | all errors | 81 | 87 | 16 | 12 | 32 | 0.57 |
 | Darija → Spanish | major errors | 40 | 31 | 4 | 13 | 43 | **0.049** |
 
-The error analysis agrees with Phase 6: for MSA → Spanish and Spanish → MSA, the two routes are indistinguishable. The only difference is in Darija, and it favours the **pivot**. The direct route has more major errors in 13 sentences, the pivot in 4.
+The error analysis agrees with Phase 6: for MSA → Spanish and Spanish → MSA, the two routes are indistinguishable. The only test below 0.05 is for major errors in Darija, and it favours the **pivot**: the direct route has more major errors in 13 sentences, the pivot in 4. This is an indication, not a finding. It is one of six tests, it is just under 0.05, and the pivot has slightly *more* errors in total (87 vs 81).
 
 ### 3.2 Where do the pivot's errors come from?
 
@@ -97,22 +97,29 @@ The error analysis agrees with Phase 6: for MSA → Spanish and Spanish → MSA,
 
 (`pivot_error_steps.csv`; 249 pivot errors, all directions and both annotated sets)
 
-- **For an Arabic source, the English step is where the pivot goes wrong.** Every major pivot error in MSA → Spanish was already in the model's English, and 28 of 31 in Darija → Spanish. The English → Spanish step adds almost nothing: 13 minor errors for MSA (mostly Spanish grammar) and 4 for Darija.
+- **For an Arabic source, the English step is where the pivot goes wrong.** Every major pivot error in MSA → Spanish was already in the model's English, and 28 of 31 in Darija → Spanish. The English → Spanish step adds almost nothing: 13 minor errors for MSA (mostly Spanish grammar) and 4 for Darija (one of them major: "Wild Card" rendered as "tarjeta salvaje").
 - **In the reverse direction it is the other way round.** Spanish → English is a strong step (pivot step-1 chrF 60.6, Phase 4). Most pivot errors appear in English → Arabic: agreement, the dual, misspellings, and clean English words mistranslated, such as "overheating" → global warming, Giza → Gaza, snails → bats.
 
 ### 3.3 H2 – are pivot-only errors concentrated in gender, number and address?
 
-A *pivot-only error* is an error in the pivot translation whose category does not occur in the direct translation of the same sentence.
+A *pivot-only error* is an error in the pivot translation whose category does not occur in the direct translation of the same sentence. A *direct-only error* is the mirror case. The fair comparison is pivot-only against direct-only errors (`h2_route_only_errors.csv`):
 
-| | Pivot-only errors | of which gender/number/address | Other errors | of which gender/number/address | p (Fisher, one-sided) |
-|---|---:|---:|---:|---:|---:|
-| all directions | 55 | 5 (9.1%) | 339 | 2 (0.6%) | 0.001 |
+| All directions | Route-only errors | of which gender/number/address |
+|---|---:|---:|
+| pivot-only | 55 | 5 (9.1%) |
+| direct-only | 51 | 2 (3.9%) |
 
-On paper the share is higher, as H2 predicts. But it rests on **seven minor errors**, and reading them shows that only one has the cause H2 describes: Darija 69, where "received him" became "welcomed **them**" in the English step. The other four pivot-only errors are agreement choices made in the target language, not information lost in English:
+Fisher's exact test, one-sided: **p = 0.25**.
+
+The pivot-only share is a little higher, but not significantly. Against *all* other errors the same five errors would look highly significant (2 of 339, p = 0.001). That comparison is biased: rare categories almost never occur in both translations of a sentence, so they are always route-only.
+
+All seven of these errors are minor, and only one has the cause H2 describes: Darija 69, where "received him" became "welcomed **them**" in the English step. The other four pivot-only errors are agreement choices made in the target language, not information lost in English:
 - *Layton* gets a feminine verb;
 - plural instead of the dual for two victims;
 - "las gimnastas" (feminine) for a neutral source;
-- a masculine title for Sara Danius, although the English intermediate says "she".
+- a masculine title for Sara Danius (spa-arb 3), although the English intermediate says "she".
+
+The two label files treat spa-arb 3 differently, and both are reported as frozen. The error labels count the masculine title as a gender error. The RQ2 scan counts the same translation as `kept`, because the verb for Sara stays feminine.
 
 ### 3.4 The RQ2 scan on all 200 sentences
 
@@ -128,7 +135,7 @@ The scan lists every person reference whose gender, number or addressee is marke
   - a woman addressed with feminine imperatives (706);
   - the dual "the two birth parents" (590), which the English step turns into "the original parents … two other couples".
 - Where the information exists, the two routes behave almost the same. The pivot loses it once more than the direct route: Darija 706, "decidida" vs "firme".
-- In Spanish → MSA, 16 further sentences only mark the formal *usted*. Modern Standard Arabic has no formal "you", so there is nothing to keep or lose; they are recorded as `none`.
+- In Spanish → MSA, 16 further sentences only mark the formal *usted*. Modern Standard Arabic has no formal "you", so there is nothing to keep or lose; they are recorded as `none`. Two more (349, 895) are `none` because the English already shows "you"/"your".
 
 **Verdict on H2: not supported.** The direction of the effect is visible, but the evidence is too thin to support the hypothesis. FLORES+ is Wikipedia-style text and contains almost none of the sentences the project is about, such as a doctor addressing a woman or a form telling "you" what to sign. Testing RQ2 properly needs a targeted set, like the addressee-gender test proposed for the cross-group exchange.
 
@@ -155,8 +162,14 @@ The 60 reviewer items of `ary-spa` were also annotated with their MSA source (`r
 What made Darija hard (`hard_language_facts.csv`):
 
 - **The pivot's first step breaks down.** Darija → English chrF is 52.9, against 63.8 for MSA → English. Almost every Darija pivot error is already in the English (§3.2). Example: "suits" read as "laxatives" (sentence 1009).
-- **Negation is lost.** In five Darija sentences both routes turn the meaning around: "has not changed at all" → "keep changing" (374); "remain unconfirmed" → "are still confirmed" (186); "the sun doesn't rise" → "the sun is on the horizon" (1005); and 211, 560. With the MSA source, none of these sentences loses its negation.
-- **The language tag alone changes the output.** In four test sentences the Darija text is identical to the MSA text (641, 654, 847, 997). In three of them, the direct translation still differs when the source is tagged `ary_Arab`. In 654 the Darija-tagged output drops a verb that the MSA-tagged output keeps.
+- **Polarity flips.** In five Darija sentences both routes turn the meaning around, and four lose the negation:
+  - "has not changed at all" → "keep changing" (374);
+  - "remain unconfirmed" → "are still confirmed" (186);
+  - "the sun doesn't rise" → "the sun is on the horizon" (1005);
+  - "to prevent infection" → "to transmit the infection" (211).
+
+  One adds a negation: "became a common practice" → "is not a known practice" (560). With the MSA source, none of these five sentences has a negation error.
+- **The language tag alone changes the output.** In four test sentences the Darija text is identical to the MSA text (641, 654, 847, 997). In three of them (641, 654, 847), the direct translation still differs when the source is tagged `ary_Arab`. In 654 the Darija-tagged output drops a verb that the MSA-tagged output keeps.
 - **Our checks cannot see Darija.** The Phase 3 language check only looks at the script, so it cannot tell MSA from Darija (`notebooks/03_translation_direct_pivot.ipynb`).
 - **Humans and the judge were less sure:**
   - The reviewer answered `review` on 14 of 60 Darija items, against 1 of 60 for MSA.
@@ -181,7 +194,7 @@ On meaning it is not. Phase 6 found the judge split 85–88 and the reviewer 14�
 | Darija → Spanish (control) | −0.55 | 0.17 | 0.015 |
 
 **Result.**
-- The pivot's lead in Spanish → MSA comes **without fewer errors**, so it is a metric effect, not a quality effect.
+- The pivot's lead in Spanish → MSA comes **without fewer errors**. This is consistent with a metric effect rather than a quality difference, although equal error counts on 60 items cannot rule out a small quality difference.
 - The link to English closeness is **not stronger** than in the control directions: a good first step helps the pivot everywhere.
 - This test therefore does not isolate the reference effect, and it does not rule it out either.
 - Only a reference translated directly from Spanish into Arabic could separate the two explanations: (a) English-origin references, and (b) wording that the English → Arabic step shares with the references.
@@ -196,7 +209,7 @@ Phase 4 listed sentences with a large BLEU gap, or where BLEU and chrF disagree.
 
 The two clearest cases:
 - **Sentence 50.** Both translations are error-free; BLEU gives 49.2 vs 72.0 because of capital letters in a name.
-- **Darija sentence 654.** BLEU puts the direct output 33 points ahead, although it drops half of the meaning; the reviewer and the judge both chose the pivot.
+- **Darija sentence 654.** BLEU puts the direct output 33 points ahead, although it drops one of the two verbs ("what excites or attracts people" → "what attracts people"); the reviewer and the judge both chose the complete pivot translation.
 
 ## 8. Examples for the presentation (task 36)
 
@@ -216,7 +229,7 @@ Full texts are in `results/error_analysis/presentation_examples.md`.
 | | Hypothesis (stated before the results, `doc/research_problem.md`) | Status | Evidence |
 |---|---|---|---|
 | H1 | Direct is preferred over the pivot for MSA → Spanish on meaning-based evaluation | **Not supported** | Reviewer 12 vs 17, judge 71 vs 85, n.s. (`results/judge/rq1_route_results.csv`); errors 43 vs 41 (§3.1) |
-| H2 | Pivot-only errors over-represent gender/number/address; the English already lacks the information | **Not supported** (too few cases) | 5 of 55 vs 2 of 339 minor errors, only one caused by the English step; 10 of 600 sentences carry such information (§3.3–3.4) |
+| H2 | Pivot-only errors over-represent gender/number/address; the English already lacks the information | **Not supported** (too few cases) | 5 of 55 pivot-only vs 2 of 51 direct-only errors, p = 0.25; only one caused by the English step; 10 of 600 sentences carry such information (§3.3–3.4) |
 | H3 | Both routes score lower with Darija; the pivot is hurt less or helps | **First part supported, second part partly** | §4: Darija worse on every measure; pivot has fewer major errors within Darija, no chrF advantage |
 | H4 | The judge agrees less with the reviewer on Arabic output, and shows position bias | **Bias supported, Arabic part not** | Position consistency 64.5–67% (Phase 5b); kappa 0.33 for Arabic output vs 0.29 / 0.44 (`results/judge/kappa_results.csv`) |
 
@@ -238,7 +251,8 @@ These extend the limitations stated before the results (`doc/research_problem.md
   - Each translation was labelled once; agreement between annotators was not measured.
   - Some boundaries are judgement calls: transliterated names, `meaning_shift` vs `name`, and `major` vs `minor`.
   - Pivot error origins depend on reading the English intermediate, and 14 of 249 were left `unclear`.
-- **Small numbers and many tests.** The paired comparisons use 60 items. The two p-values just under 0.05 (Darija major errors, direct vs pivot and MSA vs Darija pivot) should be read as indications, not findings.
+- **Small numbers and many tests.** The paired comparisons use 60 items. The two p-values just under 0.05 should be read as indications, not findings: Darija major errors direct vs pivot, and MSA vs Darija for the pivot.
+- **Severity was not harmonised between label sets.** The MSA (`rq3_pair`) and Darija sets were labelled separately. The same span can carry a different severity: "tarjeta salvaje" for *Wild Card* is `minor` in the MSA set and `major` in the Darija set. Harmonising it would move the RQ3 pivot comparison from 13 vs 4 (p = 0.049) to 12 vs 4 (p = 0.077).
 - **Formality.** The formal Spanish *usted* has no counterpart in Modern Standard Arabic and was left out of the RQ2 scan.
 - **Darija coverage.** Darija appears in Arabic script only, and in 4 of 200 sentences the Darija text is identical to the MSA text. Latin-script Darija, as real users often write it, is not tested.
 - **Spanish variety.** We did not control which variety of Spanish the references and outputs use.

@@ -24,7 +24,7 @@ Every translation was labelled with the ten error categories of task 34. Labels 
 - **No route wins on errors.** The direct and pivot routes make the same number of errors in MSA -> Spanish and Spanish -> MSA. In Darija the pivot makes fewer major errors.
 - **For Arabic sources, the English step is the bottleneck.** 85% (MSA) and 92% (Darija) of the pivot's errors are already in its English intermediate. In the reverse direction, most pivot errors appear in the English -> Arabic step.
 - **H2 is not supported.** FLORES+ hardly contains the gender and addressee information the hypothesis is about: only 10 of 600 sentences.
-- **Darija is clearly harder than MSA on the same sentences.** Negation is lost in five Darija sentences, against none with the MSA source.
+- **Darija is clearly harder than MSA on the same sentences.** In five Darija sentences both routes flip the polarity (four lose the negation, one adds it), against none with the MSA source.
 
 ## Overview of my contributions
 
@@ -61,7 +61,7 @@ Errors in the reviewer's 60 items per direction:
   | Darija -> Spanish | 80 | 4 | 3 |
   | Spanish -> MSA | 24 | 37 | 10 |
 
-- **H2:** gender/number/address errors make up 5 of 55 pivot-only errors, against 2 of 339 other errors. Only one of the five is caused by the English step. The RQ2 scan finds such information in only 10 of 600 sentences, and the two routes keep it almost equally often (6 vs 5 items).
+- **H2:** gender/number/address errors make up 5 of 55 pivot-only errors, against 2 of 51 direct-only errors (Fisher one-sided p = 0.25). Only one of the five is caused by the English step. The RQ2 scan finds such information in only 10 of 600 sentences, and the two routes keep it almost equally often (6 vs 5 items).
 
 ## 3. Darija vs MSA (RQ3) and Darija as a hard language
 
@@ -73,20 +73,20 @@ Sentence chrF drops by about six points in both routes.
 
 The hard-language section shows:
 - the pivot's English step breaking down (chrF 52.9 vs 63.8);
-- negation lost in five Darija sentences;
+- polarity flipped in five Darija sentences: four lose the negation, one adds it;
 - the language tag alone changing the direct output for identical MSA/Darija text;
 - a language check that cannot see Darija;
 - a reviewer and a judge who were much less sure (14 and 22 `review` answers).
 
 ## 4. Reverse direction and BLEU (task 36)
 
-**Reverse direction.** In Spanish -> MSA the pivot leads on chrF (+1.28 per sentence) with exactly as many errors as the direct route (71 vs 71). The lead is a metric effect. A correlation test against the closeness of the pivot's English to the FLORES English does not isolate the English-reference explanation: rho 0.12, against 0.17 in the control directions.
+**Reverse direction.** In Spanish -> MSA the pivot leads on chrF (+1.28 per sentence) with exactly as many errors as the direct route (71 vs 71). This is consistent with a metric effect rather than a quality difference. A correlation test against the closeness of the pivot's English to the FLORES English does not isolate the English-reference explanation: rho 0.12, against 0.17 in the control directions.
 
 **BLEU.** Among the 39 BLEU candidates inside the reviewer's items:
 - in 12 the reviewer and the judge both prefer the route BLEU ranks lower;
 - in 5 BLEU shows a gap of 20 or more points on a pair the reviewer calls a tie.
 
-The clearest case is Darija 654: BLEU puts the incomplete direct translation 33 points ahead.
+The clearest case is Darija 654: BLEU puts the direct translation, which drops one of the two verbs, 33 points ahead.
 
 ## 5. Limitations
 

@@ -6,4 +6,5 @@ Judge round 1 answered 'review' (of 200),8,22,,results/judge/<dir>/round1.csv
 Judge/reviewer disagreements where the reviewer flagged a broken pair,0,9,,results/judge/disagreements.csv
 Error-free direct translations on the paired 60,22,13,,results/error_analysis/error_labels_by_route.csv
 Error-free pivot translations on the paired 60,22,13,,results/error_analysis/error_labels_by_route.csv
+Identical Darija/MSA source: direct output differs with the Darija language tag (of 4),,3,"ids [641, 654, 847]",results/translations/<dir>/direct_outputs.csv
 Output language check separates MSA from Darija,no,no,detect_lang only sees the script,notebooks/03_translation_direct_pivot.ipynb
