@@ -3,11 +3,13 @@
 - Student ID: 2309011051
 - GitHub: [@zehraoz36](https://github.com/zehraoz36)
 - Repository: [eceorenler/team-tokens-arabic-spanish-mt](https://github.com/eceorenler/team-tokens-arabic-spanish-mt)
-- Role: Person B – Phase 5b, LLM judge
+- Role: Person B – Phase 5b, LLM judge, and Phase 5c bonus, council of judges
 
 ## Summary
 
 I ran the LLM judge for all three directions (Arabic → Spanish, Spanish → Arabic, Darija → Spanish). For each direction the judge compared the direct and the English-pivot translation of the same 200 frozen FLORES+ sentences in three rounds, without knowing which translation came from which route: 3 directions × 3 rounds × 200 sentences = **1,800 judgments**, all with one model, no failed items. The main finding is that the judge has a **position bias**: when A and B swap places, about one third of its decisions change, and it prefers whichever translation is shown first.
+
+For the bonus I added two more judges, from two companies (Google and Anthropic), on the 60 items per direction that the bilingual reviewer also judges. A larger model is much less sensitive to the order of A and B (85–92% position consistency against 65–75% for the main judge), and the judges agree only moderately with each other (Cohen's kappa 0.41–0.74), least of all on Darija.
 
 ## Overview of my contributions
 
@@ -18,7 +20,10 @@ I ran the LLM judge for all three directions (Arabic → Spanish, Spanish → Ar
 | 3 | Full run: 1,800 judgments with decision, reason and listed source facts | `results/judge/<direction>/round1–3.csv` (`1c4ea83`) |
 | 4 | Position consistency, round 3 conflicts and items flagged for human review | `decisions_all_rounds.csv`, `flagged_for_review.csv`, `judge_summary.csv` |
 | 5 | Run record: model, temperature, start and end time, prompt hash | `results/judge/judge_config.json`, `judge_prompt.txt` |
-| 6 | Problems and how they were handled | `problems_log.md`, Phase 5b rows |
+| 6 | Problems and how they were handled | `problems_log.md`, Phase 5b and 5c rows |
+| 7 | Bonus: council of judges notebook (3 judges, 2 companies) | `notebooks/05c_council_judges.ipynb` (`f475f70`) |
+| 8 | Bonus: extra judges' decisions, council decision, inter-judge kappa | `results/judge/council/` (`b2f1ee9`) |
+| 9 | README: progress list and repository layout | `README.md` (`f55d5f7`) |
 
 ## 1. Setup
 
@@ -68,7 +73,41 @@ What these results mean for the project:
 
 Which route (direct or pivot) wins is not known yet: the A/B mapping stays hidden until the reviewer's decisions are recorded (Phase 6).
 
-## 4. Problems and how they were handled
+## 4. Bonus: council of judges (Phase 5c)
+
+| Part | Choice |
+|---|---|
+| Judges | `gemini-3.5-flash-lite` (main judge, results reused from 5b), `gemini-3.8-flash` (Google, larger model), `claude-haiku-5-5` (Anthropic) |
+| Items | The 60 evaluation items per direction that the bilingual reviewer also judges |
+| Rounds | Round 1 (blind) and round 2 (A and B swapped), same prompt as 5b (SHA-256 checked) |
+| Council decision | Majority of the three round 1 decisions; no majority → `review` |
+| Requests | 2 new judges × 3 directions × 2 rounds × 60 = 720 |
+
+**Position consistency (round 1 = round 2), 60 items:**
+
+| Direction | flash-lite (main) | gemini-3.8-flash | claude-haiku-5-5 |
+|---|---:|---:|---:|
+| Arabic → Spanish | 75.0% | 91.7% | 76.7% |
+| Spanish → Arabic | 70.0% | 91.7% | 78.3% |
+| Darija → Spanish | 65.0% | 85.0% | 75.0% |
+
+**Agreement between judges (round 1), Cohen's kappa:**
+
+| Direction | flash-lite vs 3.8-flash | flash-lite vs Claude | 3.8-flash vs Claude |
+|---|---:|---:|---:|
+| Arabic → Spanish | 0.587 | 0.487 | 0.549 |
+| Spanish → Arabic | 0.740 | 0.533 | 0.508 |
+| Darija → Spanish | 0.445 | 0.433 | 0.414 |
+
+What this shows:
+
+- The larger Gemini model is far less affected by the order of A and B. Part of the position bias in 5b comes from using a small judge.
+- The judges agree only moderately (kappa 0.41–0.74), so the choice of judge changes the result. One judge alone is not enough.
+- The highest agreement (0.740) is between the two Google models, on Spanish → Arabic; in the other directions the pairs are close. This fits the instructor's warning that judges from the same company can be too similar.
+- Agreement is lowest on Darija in every pair: the judges disagree most when the source is a dialect.
+- Which judge (or the council) is closest to the bilingual reviewer is measured in Phase 6.
+
+## 5. Problems and how they were handled
 
 | Problem | What I did |
 |---|---|
@@ -78,12 +117,16 @@ Which route (direct or pivot) wins is not known yet: the A/B mapping stays hidde
 | A wrong model name would retry for minutes before failing | The notebook now stops at once on model or key errors (404, 401, 403). |
 | Failed requests were first saved as done and then skipped | Fixed: failed items are tried again on the next run. Final run has 0 failed items. |
 | The setup cell output still shows `model: gemini-2.5-flash` (printed before the change) | The model used is recorded in every result row and in `judge_config.json`. |
+| 5c: the current Anthropic SDK rejects the `temperature` argument | The call falls back to the default temperature for Claude; the Gemini judges use temperature 0. |
+| 5c: 18 of 360 Claude answers could not be parsed (cut off or empty), because the model's internal reasoning used up the 800-token limit | Raised the limit to 4,000 tokens and re-ran only those 18 items. Final run: 0 parse errors. |
 
-## 5. Limitations
+## 6. Limitations
 
-- One judge model from one company. A second judge from a different company (council of judges) is planned as a bonus.
-- `flash-lite` is a small, fast model; a larger judge might be more consistent.
-- Temperature 0 does not make the API fully deterministic; running the same prompt again may give a different answer for a few items.
+- The main judge (`flash-lite`) is a small model; the council shows that a larger judge is much more consistent.
+- The council has two companies, not three: no OpenAI judge was used.
+- The council and the extra judges cover only the 60 evaluation items per direction, not all 200.
+- Claude runs at its default temperature, the Gemini judges at 0.
+- Temperature 0 does not make the API fully deterministic: in a test, `gemini-3.8-flash` gave two different answers to the same item.
 - The judge may share the weaknesses of the systems it judges, for example in Darija.
 
 ## Commit evidence
@@ -92,3 +135,8 @@ Repository [eceorenler/team-tokens-arabic-spanish-mt](https://github.com/eceoren
 
 - [`1c4ea83`](https://github.com/eceorenler/team-tokens-arabic-spanish-mt/commit/1c4ea83) (2026-12-11) – LLM judge results: 3 directions × 3 rounds (`results/judge/`)
 - [`4faab9c`](https://github.com/eceorenler/team-tokens-arabic-spanish-mt/commit/4faab9c) (2026-12-11) – executed LLM judge notebook (`notebooks/05b_llm_judge.ipynb`)
+- [`a9d3419`](https://github.com/eceorenler/team-tokens-arabic-spanish-mt/commit/a9d3419) (2026-12-11) – Phase 5b problems added to `problems_log.md`
+- [`f55d5f7`](https://github.com/eceorenler/team-tokens-arabic-spanish-mt/commit/f55d5f7) (2026-12-11) – README: progress list and repository layout
+- [`b2f1ee9`](https://github.com/eceorenler/team-tokens-arabic-spanish-mt/commit/b2f1ee9) (2026-12-12) – bonus: council of judges results (`results/judge/council/`)
+- [`f475f70`](https://github.com/eceorenler/team-tokens-arabic-spanish-mt/commit/f475f70) (2026-12-12) – executed council of judges notebook (`notebooks/05c_council_judges.ipynb`)
+- [`42ac6b3`](https://github.com/eceorenler/team-tokens-arabic-spanish-mt/commit/42ac6b3) (2026-12-12) – Phase 5c problems added to `problems_log.md`
