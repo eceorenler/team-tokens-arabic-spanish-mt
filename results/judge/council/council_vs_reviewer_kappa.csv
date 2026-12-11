@@ -1,0 +1,13 @@
+direction,judge,n,kappa,ci_low,ci_high,raw_agreement_%
+arb-spa,gemini-3.5-flash-lite,60,0.293,0.127,0.459,50.0
+arb-spa,gemini-3.8-flash,60,0.298,0.116,0.471,51.7
+arb-spa,claude-haiku-5-5,60,0.416,0.246,0.584,60.0
+arb-spa,council,60,0.356,0.178,0.53,55.0
+spa-arb,gemini-3.5-flash-lite,60,0.328,0.173,0.481,51.7
+spa-arb,gemini-3.8-flash,60,0.37,0.219,0.533,55.0
+spa-arb,claude-haiku-5-5,60,0.432,0.271,0.591,60.0
+spa-arb,council,60,0.395,0.237,0.551,56.7
+ary-spa,gemini-3.5-flash-lite,60,0.442,0.294,0.599,58.3
+ary-spa,gemini-3.8-flash,60,0.395,0.243,0.546,55.0
+ary-spa,claude-haiku-5-5,60,0.419,0.275,0.563,56.7
+ary-spa,council,60,0.509,0.357,0.655,63.3
