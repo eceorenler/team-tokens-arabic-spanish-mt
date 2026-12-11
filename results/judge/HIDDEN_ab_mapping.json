@@ -1,0 +1,2408 @@
+{
+  "arb-spa": {
+    "1001": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "1005": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "1007": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "1009": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "11": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "111": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "115": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "119": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "121": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "13": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "131": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "137": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "139": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "14": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "143": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "149": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "159": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "160": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "164": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "168": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "169": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "172": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "175": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "186": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "187": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "191": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "200": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "207": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "208": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "210": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "211": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "220": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "231": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "236": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "24": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "244": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "246": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "250": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "265": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "269": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "278": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "279": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "281": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "293": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "298": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "3": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "30": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "300": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "301": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "304": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "308": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "312": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "313": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "318": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "320": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "323": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "345": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "346": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "349": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "355": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "356": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "358": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "362": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "374": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "38": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "385": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "388": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "391": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "400": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "410": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "413": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "420": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "431": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "441": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "444": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "45": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "452": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "455": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "46": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "463": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "468": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "470": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "475": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "480": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "481": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "488": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "489": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "494": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "50": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "500": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "501": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "502": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "511": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "520": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "524": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "528": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "530": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "541": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "555": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "560": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "568": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "570": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "571": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "578": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "583": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "584": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "590": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "595": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "596": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "6": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "603": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "604": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "607": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "614": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "617": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "619": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "623": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "627": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "63": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "641": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "649": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "650": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "653": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "654": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "660": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "662": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "670": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "671": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "679": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "680": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "684": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "685": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "686": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "69": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "690": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "692": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "693": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "70": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "701": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "704": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "706": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "711": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "715": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "72": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "726": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "731": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "733": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "738": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "744": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "748": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "777": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "779": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "782": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "794": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "797": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "80": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "801": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "802": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "804": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "806": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "809": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "814": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "818": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "819": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "830": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "831": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "836": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "847": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "851": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "858": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "863": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "872": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "875": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "876": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "878": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "88": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "886": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "887": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "895": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "905": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "91": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "910": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "912": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "914": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "915": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "925": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "930": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "931": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "932": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "937": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "949": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "950": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "959": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "963": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "964": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "972": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "974": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "975": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "979": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "997": {
+      "A": "direct",
+      "B": "pivot"
+    }
+  },
+  "ary-spa": {
+    "1001": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "1005": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "1007": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "1009": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "11": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "111": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "115": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "119": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "121": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "13": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "131": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "137": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "139": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "14": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "143": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "149": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "159": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "160": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "164": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "168": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "169": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "172": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "175": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "186": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "187": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "191": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "200": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "207": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "208": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "210": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "211": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "220": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "231": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "236": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "24": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "244": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "246": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "250": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "265": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "269": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "278": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "279": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "281": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "293": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "298": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "3": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "30": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "300": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "301": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "304": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "308": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "312": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "313": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "318": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "320": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "323": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "345": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "346": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "349": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "355": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "356": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "358": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "362": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "374": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "38": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "385": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "388": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "391": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "400": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "410": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "413": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "420": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "431": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "441": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "444": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "45": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "452": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "455": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "46": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "463": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "468": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "470": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "475": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "480": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "481": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "488": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "489": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "494": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "50": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "500": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "501": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "502": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "511": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "520": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "524": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "528": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "530": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "541": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "555": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "560": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "568": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "570": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "571": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "578": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "583": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "584": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "590": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "595": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "596": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "6": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "603": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "604": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "607": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "614": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "617": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "619": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "623": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "627": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "63": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "641": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "649": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "650": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "653": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "654": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "660": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "662": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "670": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "671": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "679": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "680": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "684": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "685": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "686": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "69": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "690": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "692": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "693": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "70": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "701": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "704": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "706": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "711": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "715": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "72": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "726": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "731": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "733": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "738": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "744": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "748": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "777": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "779": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "782": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "794": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "797": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "80": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "801": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "802": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "804": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "806": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "809": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "814": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "818": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "819": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "830": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "831": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "836": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "847": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "851": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "858": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "863": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "872": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "875": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "876": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "878": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "88": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "886": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "887": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "895": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "905": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "91": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "910": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "912": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "914": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "915": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "925": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "930": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "931": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "932": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "937": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "949": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "950": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "959": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "963": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "964": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "972": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "974": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "975": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "979": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "997": {
+      "A": "direct",
+      "B": "pivot"
+    }
+  },
+  "spa-arb": {
+    "1001": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "1005": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "1007": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "1009": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "11": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "111": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "115": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "119": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "121": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "13": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "131": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "137": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "139": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "14": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "143": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "149": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "159": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "160": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "164": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "168": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "169": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "172": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "175": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "186": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "187": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "191": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "200": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "207": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "208": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "210": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "211": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "220": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "231": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "236": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "24": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "244": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "246": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "250": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "265": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "269": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "278": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "279": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "281": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "293": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "298": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "3": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "30": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "300": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "301": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "304": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "308": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "312": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "313": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "318": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "320": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "323": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "345": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "346": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "349": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "355": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "356": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "358": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "362": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "374": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "38": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "385": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "388": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "391": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "400": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "410": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "413": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "420": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "431": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "441": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "444": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "45": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "452": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "455": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "46": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "463": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "468": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "470": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "475": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "480": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "481": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "488": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "489": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "494": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "50": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "500": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "501": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "502": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "511": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "520": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "524": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "528": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "530": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "541": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "555": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "560": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "568": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "570": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "571": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "578": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "583": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "584": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "590": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "595": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "596": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "6": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "603": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "604": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "607": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "614": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "617": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "619": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "623": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "627": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "63": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "641": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "649": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "650": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "653": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "654": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "660": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "662": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "670": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "671": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "679": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "680": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "684": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "685": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "686": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "69": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "690": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "692": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "693": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "70": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "701": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "704": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "706": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "711": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "715": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "72": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "726": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "731": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "733": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "738": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "744": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "748": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "777": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "779": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "782": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "794": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "797": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "80": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "801": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "802": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "804": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "806": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "809": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "814": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "818": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "819": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "830": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "831": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "836": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "847": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "851": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "858": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "863": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "872": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "875": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "876": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "878": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "88": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "886": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "887": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "895": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "905": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "91": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "910": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "912": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "914": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "915": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "925": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "930": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "931": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "932": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "937": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "949": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "950": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "959": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "963": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "964": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "972": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "974": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "975": {
+      "A": "direct",
+      "B": "pivot"
+    },
+    "979": {
+      "A": "pivot",
+      "B": "direct"
+    },
+    "997": {
+      "A": "direct",
+      "B": "pivot"
+    }
+  }
+}
