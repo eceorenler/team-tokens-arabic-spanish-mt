@@ -35,14 +35,15 @@ data/
 └── freeze_meta.json        seed, date, SHA-256 of the test manifest
 notebooks/
 ├── 02_dataset_preparation.ipynb
-├── 03_translation_direct_pivot.ipynb      (next)
+├── 03_translation_direct_pivot.ipynb
 ├── 04_bleu_evaluation.ipynb
-├── 05_llm_judge.ipynb
-├── 06_human_calibration_kappa.ipynb
-├── 07_error_analysis.ipynb
-└── 08_bonus_reverse_direction.ipynb
-results/                    outputs of phases 3–8
-docs/                       project plan
+├── 05a_ab_mapping_and_reviewer_sheets.ipynb
+├── 05b_llm_judge.ipynb
+├── 06_human_calibration_kappa.ipynb      (next)
+└── 07_error_analysis.ipynb
+results/                    outputs of phases 3–7
+doc/                        research problem, questions and hypotheses
+contributions/              one file per team member
 problems_log.md             problems we hit and how we dealt with them
 ```
 
@@ -53,9 +54,9 @@ problems_log.md             problems we hit and how we dealt with them
 ## Progress
 
 - [x] Phase 2 – Dataset preparation
-- [ ] Phase 3 – Direct and pivot translation
-- [ ] Phase 4 – BLEU evaluation
-- [ ] Phase 5 – LLM judge
+- [x] Phase 3 – Direct and pivot translation
+- [x] Phase 4 – BLEU evaluation
+- [x] Phase 5 – LLM judge (5a: blind A/B mapping and reviewer sheets · 5b: 3 rounds × 3 directions × 200 items)
 - [ ] Phase 6 – Human calibration (Cohen's kappa)
 - [ ] Phase 7 – Error analysis
 - [ ] Phase 8 – Bonus experiments
