@@ -1,0 +1,7 @@
+{
+  "error_labels_blind_sha256": "d0186a45e75f922baa2d68b3efc7f3af4f70f16a1fa72d50510c9ffb2c4787b6",
+  "rq2_scan_blind_sha256": "cbd9486787541395ab703ec4cf07738785f9e6692e56ecb5587ac5a0eaad9b2c",
+  "hash_note": "SHA-256 of the file with LF line endings",
+  "frozen_utc": "2026-12-11T21:29:59+00:00",
+  "note": "Labels fixed before the A/B mapping was applied."
+}
