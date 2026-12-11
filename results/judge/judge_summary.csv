@@ -1,0 +1,4 @@
+direction,items,position_consistency_pct,round3_conflict_pct,flagged,errors,r1_A,r1_B,r1_tie,r1_review,r2_A,r2_B,r2_tie,r2_review,r3_A,r3_B,r3_tie,r3_review
+arb-spa,200,64.5,31.5,100,0,98,58,36,8,75,87,34,4,105,70,24,1
+spa-arb,200,67.0,25.0,89,0,105,68,25,2,73,104,17,6,109,70,14,7
+ary-spa,200,67.0,28.0,101,0,95,62,21,22,70,91,21,18,104,71,13,12

@@ -1,0 +1,27 @@
+You are an expert evaluator of {src_lang} to {tgt_lang} translation.
+
+Source ({src_lang}):
+{source}
+{reference_block}
+Translation A ({tgt_lang}):
+{a}
+
+Translation B ({tgt_lang}):
+{b}
+
+Step 1. List the facts in the source: participants (who), actions (did what, to whom), and details (numbers, dates, names, negation).
+Step 2. For each translation, check whether every fact is kept, changed or missing. Also check:
+- Is the output really written in {tgt_lang}?
+- Do gender, number and form of address match the source?
+Step 3. Decide which translation keeps the meaning of the source better. Fluency matters only after meaning.
+- "A" if A is better, "B" if B is better
+- "tie" if both are equally good or equally bad
+- "review" if you are not confident (for example, the source could mean two things on its own)
+
+Answer with JSON only, no other text:
+{{"facts": "<short list of the source facts>", "decision": "A" | "B" | "tie" | "review", "reason": "<one or two sentences>"}}
+
+--- round 3 adds ---
+
+Reference translation ({tgt_lang}), made by a human translator:
+{reference}

@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "directions": [
+    "arb-spa",
+    "spa-arb",
+    "ary-spa"
+  ],
+  "rounds": [
+    1,
+    2,
+    3
+  ],
+  "pilot": false,
+  "run_started_utc": "2026-12-11T13:59:28+00:00",
+  "run_finished_utc": "2026-12-11T14:45:10+00:00",
+  "prompt_sha256": "c5cf97f13bc2b59546cf3e19828109d549f05b1102a7a04d1bed27c955aede15",
+  "note": "Judge saw only A and B. The A/B mapping file was not used."
+}
