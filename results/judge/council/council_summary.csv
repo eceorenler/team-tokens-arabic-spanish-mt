@@ -1,0 +1,13 @@
+direction,judge,items,position_consistency_pct,r1_A,r1_B,r1_tie,r1_review
+arb-spa,gemini-3.5-flash-lite,60,75.0,29,14,13,4
+arb-spa,gemini-3.8-flash,60,91.7,30,16,14,0
+arb-spa,claude-haiku-5-5,60,76.7,29,16,15,0
+arb-spa,council,60,,29,14,14,3
+spa-arb,gemini-3.5-flash-lite,60,70.0,26,22,12,0
+spa-arb,gemini-3.8-flash,60,91.7,26,21,13,0
+spa-arb,claude-haiku-5-5,60,78.3,29,16,15,0
+spa-arb,council,60,,27,19,13,1
+ary-spa,gemini-3.5-flash-lite,60,65.0,28,18,7,7
+ary-spa,gemini-3.8-flash,60,85.0,23,19,18,0
+ary-spa,claude-haiku-5-5,60,75.0,29,22,9,0
+ary-spa,council,60,,27,18,9,6

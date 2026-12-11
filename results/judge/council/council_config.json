@@ -1,0 +1,27 @@
+{
+  "base_judge": "gemini-3.5-flash-lite",
+  "extra_judges": [
+    {
+      "provider": "gemini",
+      "model": "gemini-3.8-flash"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5"
+    }
+  ],
+  "skipped_no_key": [
+    "gpt-5-mini"
+  ],
+  "items": "data/evaluation_subset.csv (60 per direction)",
+  "rounds": [
+    1,
+    2
+  ],
+  "temperature": 0.0,
+  "council_rule": "majority of round 1 decisions; no majority -> review",
+  "run_started_utc": "2026-12-11T21:04:34+00:00",
+  "run_finished_utc": "2026-12-11T22:51:07+00:00",
+  "prompt_sha256": "c5cf97f13bc2b59546cf3e19828109d549f05b1102a7a04d1bed27c955aede15",
+  "note": "Judges saw only A and B. The A/B mapping file was not used."
+}
