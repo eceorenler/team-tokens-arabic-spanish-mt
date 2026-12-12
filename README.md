@@ -4,24 +4,86 @@
 
 ## Problem
 
-Moroccans are the largest foreign community in Spain (968,999 people on 1 January 2025, INE). People who write Arabic need to reach Spanish-speaking public services such as hospitals, municipalities and schools. Most translation systems route Arabic → Spanish through English. This project asks whether that pivot loses information that a direct translation keeps.
+Moroccans are the largest foreign community in Spain (968,999 people on 1 January 2025, INE). People who write Arabic need to reach Spanish-speaking public services such as hospitals, municipalities and schools. Most translation systems route Arabic → Spanish through English. This project asks whether that pivot loses information that a direct translation keeps, for example the gender of the person addressed, which Arabic and Spanish both mark and English usually does not.
 
 ## Research questions
 
-1. Does direct neural machine translation outperform English-pivot translation for Modern Standard Arabic → Spanish?
-2. How reliably can an LLM judge translation quality compared with an independent bilingual human reviewer?
+The full problem statement, questions and hypotheses are in [`doc/research_problem.md`](doc/research_problem.md).
+
+1. **RQ1 – Direct or pivot?** For this user, does direct translation outperform English-pivot translation for MSA → Spanish? Does the answer change in the reverse direction (Spanish → MSA)?
+2. **RQ2 – What does the pivot lose?** Are the pivot's errors concentrated in information that English does not mark (gender, number, addressee), rather than spread evenly across error types?
+3. **RQ3 – Does the user's variety matter?** On the same sentences and the same Spanish references, does the direct/pivot gap change when the source is Darija instead of MSA?
+4. **RQ4 – Can an LLM replace the missing bilingual checker?** How well does an LLM judge agree with an independent bilingual human reviewer (Cohen's kappa)? Is it equally reliable when judging Spanish output and Arabic output?
+
+**Hypotheses H1–H4 were committed before the results.** `doc/research_problem.md` was committed in `8bed033` (2026-12-10 22:44, UTC+3), after the translations were generated but before any BLEU score (`dc38618`, 23:06), judge decision or reviewer decision existed.
 
 ## Setup
 
 | Part | Choice |
 |---|---|
-| Direction | Arabic (`arb_Arab`) → Spanish (`spa_Latn`); bonus: Spanish → Arabic; extra: Darija (`ary_Arab`) → Spanish |
+| Directions | MSA (`arb_Arab`) → Spanish (`spa_Latn`); reverse: Spanish → MSA; hard language: Darija (`ary_Arab`) → Spanish |
 | Data | FLORES+ `devtest`, 200 frozen sentences (seed 20261210) |
 | Model | `facebook/nllb-200-distilled-600M`, beam search with 4 beams |
-| Routes | Direct: `arb_Arab → spa_Latn` · Pivot: `arb_Arab → eng_Latn → spa_Latn` |
-| Metric | Corpus BLEU (floor) + chrF |
-| Judge | LLM judge, 3 rounds (blind, swapped A/B, reference shown) |
-| Calibration | Bilingual reviewer, 60 items per direction, Cohen's kappa |
+| Routes | Direct: `source → target` · Pivot: `source → eng_Latn → target`, same checkpoint, English intermediate saved |
+| Metrics | Corpus BLEU and chrF, paired bootstrap |
+| LLM judge | `gemini-3.5-flash-lite`, temperature 0, 3 rounds × 200 items × 3 directions (blind, A/B swapped, reference shown) |
+| Calibration | Independent bilingual reviewer, 60 items per direction, Cohen's kappa with bootstrap intervals |
+| Error analysis | 10 error categories, labelled blind to the route, frozen and fingerprinted before unblinding |
+| Bonus | Council of judges: `gemini-3.8-flash` and `claude-haiku-5-5` added on the reviewer's 60 items per direction |
+
+## Results
+
+All numbers come from the files in `results/`. Details: Phase 6 in [`contributions/TUANA_HARMANKAYA_2309111029_tia88na.md`](contributions/TUANA_HARMANKAYA_2309111029_tia88na.md), Phase 7 in [`doc/error_analysis.md`](doc/error_analysis.md).
+
+### BLEU and chrF (`results/bleu/`)
+
+| Direction | BLEU direct | BLEU pivot | chrF direct | chrF pivot | chrF difference significant? |
+|---|---:|---:|---:|---:|---|
+| MSA → Spanish | 19.81 | 20.12 | 49.32 | 49.25 | no (p = 0.90) |
+| Spanish → MSA | 12.00 | 13.34 | 46.89 | 48.44 | yes, pivot ahead (p < 0.001) |
+| Darija → Spanish | 15.51 | 15.32 | 43.63 | 43.10 | no (p = 0.28) |
+
+### RQ1 – Direct or pivot: no winner
+
+| Direction | Judge round 1 (200) direct : pivot | Reviewer (60) direct : pivot | Errors (60) direct : pivot |
+|---|---|---|---|
+| MSA → Spanish | 71 : 85 (p = 0.30) | 12 : 17 (p = 0.46) | 43 : 41 |
+| Spanish → MSA | 85 : 88 (p = 0.88) | 14 : 14 (p = 1.00) | 71 : 71 |
+| Darija → Spanish | 75 : 82 (p = 0.63) | 15 : 15 (p = 1.00) | 81 : 87 |
+
+The two routes are statistically indistinguishable in every direction, for the judge, the reviewer and the error counts. The pivot's chrF lead in Spanish → MSA comes without fewer errors, which points to a metric effect (the references were translated from English) rather than better translations.
+
+### RQ2 – What the pivot loses
+
+- For an Arabic source, the pivot goes wrong in the English step: 85% of its errors in MSA → Spanish and 92% in Darija → Spanish are already in the English. In Spanish → MSA most pivot errors appear in the English → Arabic step instead.
+- **H2 is not supported.** Only 10 of 600 test sentences carry gender, number or addressee information that English does not mark. Pivot-only errors in this category are 5 of 55, against 2 of 51 for direct-only errors (p = 0.25). FLORES+ is general-domain text, so a targeted test set would be needed.
+
+### RQ3 – Darija as the source
+
+- Both routes are clearly worse with Darija: about twice as many major errors per sentence as with MSA, about 6 chrF points lower, and all negation errors in the study (e.g. "has not changed at all" → "keep changing").
+- Within Darija the pivot does slightly better on major errors: the direct route has more of them in 13 sentences, the pivot in 4 (p = 0.049). With six tests this is an indication, not a finding.
+
+### RQ4 – LLM judge vs bilingual reviewer
+
+| Direction | Kappa (judge vs reviewer) | 95% CI | Raw agreement | Kappa where both pick A or B |
+|---|---:|---|---:|---:|
+| MSA → Spanish | 0.29 | 0.13–0.45 | 50.0% | 0.62 |
+| Spanish → MSA | 0.33 | 0.17–0.48 | 51.7% | 0.69 |
+| Darija → Spanish | 0.44 | 0.30–0.60 | 58.3% | 0.85 |
+
+- Most disagreements are about whether there is a difference at all: the reviewer often calls a pair a tie, while the judge still picks a side. Where both pick a side, they mostly agree.
+- The judge has a clear **position bias**: only 64.5–67% of its decisions survive swapping A and B.
+- The judge is not less reliable on Arabic output, so that part of H4 is not supported.
+- **Bonus, council of judges:** a stronger model is much less sensitive to order (85–92% position consistency). The majority vote of three judges agrees with the reviewer better than the main judge in every direction (kappa 0.36–0.51).
+
+### Hypotheses
+
+| | Status |
+|---|---|
+| H1 – direct preferred for MSA → Spanish on meaning | Not supported |
+| H2 – pivot-only errors concentrated in gender/number/addressee | Not supported (too few cases) |
+| H3 – both routes worse with Darija; pivot hurt less | First part supported, second part partly |
+| H4 – judge weaker on Arabic output; position bias | Position bias supported, Arabic part not |
 
 ## Repository layout
 
@@ -39,10 +101,21 @@ notebooks/
 ├── 04_bleu_evaluation.ipynb
 ├── 05a_ab_mapping_and_reviewer_sheets.ipynb
 ├── 05b_llm_judge.ipynb
-├── 06_human_calibration_kappa.ipynb      (next)
+├── 05c_council_judges.ipynb          bonus: two extra judges
+├── 05e_council_vs_reviewer.ipynb     bonus: each judge and the council vs the reviewer
+├── 06_human_calibration_kappa.ipynb
 └── 07_error_analysis.ipynb
-results/                    outputs of phases 3–7
-doc/                        research problem, questions and hypotheses
+results/
+├── run_config.json         model, decoding, versions, run date
+├── translations/           direct and pivot outputs, English intermediates, record table
+├── bleu/                   BLEU, chrF, bootstrap, sentence scores, chart
+├── judge/                  judge rounds, kappa, disagreements, RQ1, A/B mapping
+│   └── council/            bonus: council of judges
+├── human_review/           reviewer sheets and decisions
+└── error_analysis/         error labels, pivot error origin, RQ2/RQ3 tables, figures
+doc/
+├── research_problem.md     problem, questions and hypotheses (before the results)
+└── error_analysis.md       Phase 7 write-up
 contributions/              one file per team member
 problems_log.md             problems we hit and how we dealt with them
 ```
@@ -51,12 +124,24 @@ problems_log.md             problems we hit and how we dealt with them
 
 `data/test_manifest.csv` · SHA-256 `104dfeee8ae3779f59ee577cd6db8136f8472c0421f41d37e586d28a1c772ad8` · frozen 2026-12-10 18:18 UTC, before any model output was produced.
 
+## Team
+
+| Role | Member | Phases |
+|---|---|---|
+| Person A | [Ece Mina Örenler](contributions/ECE_MİNA_ÖRENLER_220901539_eceorenler.md) | Setup and coordination; Phases 1–5a |
+| Person B | [Zehra Özcan](contributions/ZEHRA_OZCAN_2309011051_zehraoz36.md) | Phase 5b LLM judge; bonus council of judges |
+| Person C | [Tuana Harmankaya](contributions/TUANA_HARMANKAYA_2309111029_tia88na.md) | Phase 6 human calibration and kappa |
+| Person D | [Yunus Emre Demirel](contributions/YUNUS_EMRE_DEMIREL_210911053_iondris.md) | Phase 7 error analysis; Darija as a hard language |
+| Person E | [Begüm Ziyade](contributions/BEGUM_ZIYADE_220901561_bgmzyd.md) | README and final integration; presentation |
+
 ## Progress
 
 - [x] Phase 2 – Dataset preparation
 - [x] Phase 3 – Direct and pivot translation
 - [x] Phase 4 – BLEU evaluation
 - [x] Phase 5 – LLM judge (5a: blind A/B mapping and reviewer sheets · 5b: 3 rounds × 3 directions × 200 items)
-- [ ] Phase 6 – Human calibration (Cohen's kappa)
-- [ ] Phase 7 – Error analysis
-- [ ] Phase 8 – Bonus experiments
+- [x] Phase 6 – Human calibration (Cohen's kappa)
+- [x] Phase 7 – Error analysis
+- [x] Phase 8 – Bonus experiments: reverse direction (Spanish → MSA), council of judges (5c, 5e). Jev as a judge was not run (paid credit only; see `problems_log.md`).
+- [ ] Reviewer check of the presentation error examples
+- [ ] Presentation
