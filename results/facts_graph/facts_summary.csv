@@ -1,0 +1,10 @@
+direction,route,facts,kept,changed,lost,kept_%
+arb-spa,direct,47,42,4,1,89.4
+arb-spa,pivot English,47,41,5,1,87.2
+arb-spa,pivot,47,41,5,1,87.2
+ary-spa,direct,41,32,7,2,78.0
+ary-spa,pivot English,41,30,9,2,73.2
+ary-spa,pivot,41,30,9,2,73.2
+all,direct,88,74,11,3,84.1
+all,pivot English,88,71,14,3,80.7
+all,pivot,88,71,14,3,80.7

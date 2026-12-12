@@ -29,7 +29,7 @@ The full problem statement, questions and hypotheses are in [`doc/research_probl
 | LLM judge | `gemini-3.5-flash-lite`, temperature 0, 3 rounds × 200 items × 3 directions (blind, A/B swapped, reference shown) |
 | Calibration | Independent bilingual reviewer, 60 items per direction, Cohen's kappa with bootstrap intervals |
 | Error analysis | 10 error categories, labelled blind to the route, frozen and fingerprinted before unblinding |
-| Bonus | Council of judges: `gemini-3.8-flash` and `claude-haiku-5-5` added on the reviewer's 60 items per direction |
+| Bonus | Council of judges: `gemini-3.8-flash` and `claude-haiku-5-5` added on the reviewer's 60 items per direction · Facts graph: 88 facts in 14 sentences checked in both routes |
 
 ## Results
 
@@ -76,6 +76,14 @@ The two routes are statistically indistinguishable in every direction, for the j
 - The judge is not less reliable on Arabic output, so that part of H4 is not supported.
 - **Bonus, council of judges:** a stronger model is much less sensitive to order (85–92% position consistency). The majority vote of three judges agrees with the reviewer better than the main judge in every direction (kappa 0.36–0.51).
 
+### Bonus – Facts graph ([`doc/facts_graph.md`](doc/facts_graph.md))
+
+14 sentences (MSA and Darija → Spanish) were written as graphs of who did what to whom, with numbers and negation: 88 facts in total.
+
+- The direct route keeps 84.1% of the facts, the pivot 80.7%. The routes differ on only 11 facts (7 vs 4, p = 0.55), so again neither route wins.
+- Numbers (16 of 16) and agents are almost always kept. What is lost are participants, places and attributes.
+- All 17 facts the pivot gets wrong are already wrong in its English intermediate.
+
 ### Hypotheses
 
 | | Status |
@@ -104,7 +112,8 @@ notebooks/
 ├── 05c_council_judges.ipynb          bonus: two extra judges
 ├── 05e_council_vs_reviewer.ipynb     bonus: each judge and the council vs the reviewer
 ├── 06_human_calibration_kappa.ipynb
-└── 07_error_analysis.ipynb
+├── 07_error_analysis.ipynb
+└── 08_facts_graph.ipynb              bonus: facts graph
 results/
 ├── run_config.json         model, decoding, versions, run date
 ├── translations/           direct and pivot outputs, English intermediates, record table
@@ -112,10 +121,12 @@ results/
 ├── judge/                  judge rounds, kappa, disagreements, RQ1, A/B mapping
 │   └── council/            bonus: council of judges
 ├── human_review/           reviewer sheets and decisions
-└── error_analysis/         error labels, pivot error origin, RQ2/RQ3 tables, figures
+├── error_analysis/         error labels, pivot error origin, RQ2/RQ3 tables, figures
+└── facts_graph/            bonus: fact annotation, summary tables, figure
 doc/
 ├── research_problem.md     problem, questions and hypotheses (before the results)
-└── error_analysis.md       Phase 7 write-up
+├── error_analysis.md       Phase 7 write-up
+└── facts_graph.md          bonus: facts graph write-up
 contributions/              one file per team member
 problems_log.md             problems we hit and how we dealt with them
 ```
@@ -132,7 +143,7 @@ problems_log.md             problems we hit and how we dealt with them
 | Person B | [Zehra Özcan](contributions/ZEHRA_OZCAN_2309011051_zehraoz36.md) | Phase 5b LLM judge; bonus council of judges |
 | Person C | [Tuana Harmankaya](contributions/TUANA_HARMANKAYA_2309111029_tia88na.md) | Phase 6 human calibration and kappa |
 | Person D | [Yunus Emre Demirel](contributions/YUNUS_EMRE_DEMIREL_210911053_iondris.md) | Phase 7 error analysis; Darija as a hard language |
-| Person E | [Begüm Ziyade](contributions/BEGUM_ZIYADE_220901561_bgmzyd.md) | README and final integration; presentation |
+| Person E | [Begüm Ziyade](contributions/BEGUM_ZIYADE_220901561_bgmzyd.md) | README and final integration; bonus facts graph; presentation |
 
 ## Progress
 
@@ -142,6 +153,6 @@ problems_log.md             problems we hit and how we dealt with them
 - [x] Phase 5 – LLM judge (5a: blind A/B mapping and reviewer sheets · 5b: 3 rounds × 3 directions × 200 items)
 - [x] Phase 6 – Human calibration (Cohen's kappa)
 - [x] Phase 7 – Error analysis
-- [x] Phase 8 – Bonus experiments: reverse direction (Spanish → MSA), council of judges (5c, 5e). Jev as a judge was not run (paid credit only; see `problems_log.md`).
+- [x] Phase 8 – Bonus experiments: reverse direction (Spanish → MSA), council of judges (5c, 5e), facts graph (08). Jev as a judge was not run (paid credit only; see `problems_log.md`).
 - [ ] Reviewer check of the presentation error examples
 - [ ] Presentation

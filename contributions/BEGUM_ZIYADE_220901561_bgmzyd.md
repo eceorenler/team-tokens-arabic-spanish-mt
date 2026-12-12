@@ -23,7 +23,24 @@ The main message of the summary is that **neither route wins**: direct and Engli
 | 6 | Progress list closed for Phases 6–8; open items (reviewer check of the presentation examples, presentation) listed | `README.md` (`338e2ba`), section *Progress* |
 | 7 | Model commit hash added to the run record (it was null since Phase 3) | `results/run_config.json`, `results/translations/record_table.csv`, `problems_log.md` |
 | 8 | Checked the request to rename the filled reviewer sheets; kept the names because notebook 06 and the SHA-256 record depend on them, and logged the decision | `problems_log.md` |
-| 9 | Presentation (3 minutes): slides and speaker notes | in progress |
+| 9 | Bonus: facts graph – sample rule, 88 facts in 14 sentences checked in the direct output, the English intermediate and the pivot output | `results/facts_graph/facts_annotation.csv` |
+| 10 | Facts graph notebook: sample and annotation checks, summary tables, sign test, pivot step check, figure | `notebooks/08_facts_graph.ipynb`, `results/facts_graph/` |
+| 11 | Facts graph write-up | `doc/facts_graph.md` |
+| 12 | Presentation (3 minutes): slides and speaker notes | in progress |
+
+## Bonus: facts graph
+
+I wrote 14 source sentences (MSA and Darija → Spanish) as small graphs of who did what to whom, with numbers and negation, and checked each of the 88 facts in the direct output, the pivot's English intermediate and the pivot output. The sentences were chosen by a fixed rule before annotation, not for their errors.
+
+| | Direct | Pivot |
+|---|---:|---:|
+| Facts kept (of 88) | 74 (84.1%) | 71 (80.7%) |
+| Facts kept by only this route | 7 | 4 |
+
+- The routes differ on only 11 facts (p = 0.55): the facts graph agrees with Phases 4–7 that neither route wins.
+- Numbers (16 of 16) and agents survive in both routes; participants, places and attributes are what gets lost.
+- All 17 facts the pivot gets wrong are already wrong in its English intermediate, the same pattern Phase 7 found.
+- Clearest case, Darija 312: in the pivot the released hostages are "shot … by Filipino photographers", so the photographers turn from patients into agents.
 
 ## 1. How the summary was built
 

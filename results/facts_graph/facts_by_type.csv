@@ -1,0 +1,7 @@
+type,facts,direct_kept,pivot_kept,direct_kept_%,pivot_kept_%
+who,14,14,13,100.0,92.9
+did_what,18,16,15,88.9,83.3
+to_whom_what,18,13,13,72.2,72.2
+number,16,16,16,100.0,100.0
+negation,4,3,3,75.0,75.0
+other,18,12,11,66.7,61.1

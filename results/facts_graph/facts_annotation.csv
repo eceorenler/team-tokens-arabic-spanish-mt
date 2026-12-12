@@ -1,0 +1,89 @@
+direction,sentence_id,fact_id,type,head,relation,tail,direct,pivot_en,pivot_es,note
+arb-spa,50,1,who,Iraq Study Group,agent_of,present,kept,kept,kept,
+arb-spa,50,2,did_what,present,action,present (report),kept,kept,kept,
+arb-spa,50,3,to_whom_what,present,object,its report,kept,kept,kept,
+arb-spa,50,4,number,present,at,12:00 GMT,kept,kept,kept,
+arb-spa,50,5,other,present,time,today,kept,kept,kept,
+arb-spa,115,1,who,government,agent_of,promise,kept,kept,kept,
+arb-spa,115,2,did_what,promise,action,promise to provide,changed,kept,kept,direct: 'prometió ahorrar' (promised to save)
+arb-spa,115,3,to_whom_what,provide,object,vials of vaccine,kept,kept,kept,
+arb-spa,115,4,number,vials,quantity,several million,kept,kept,kept,
+arb-spa,115,5,other,vaccine,against,encephalitis,kept,changed,changed,pivot: 'meningitis'; direct 'inflamación cerebral' is a literal rendering of encephalitis
+arb-spa,115,6,to_whom_what,help,recipient,health agencies,kept,kept,kept,
+arb-spa,115,7,other,prepare,time,next year,kept,kept,kept,
+arb-spa,121,1,who,he,agent_of,engrave,kept,kept,kept,
+arb-spa,121,2,did_what,engrave,action,engrave banknotes,kept,changed,changed,pivot: 'printing'
+arb-spa,121,3,to_whom_what,engrave,object,banknotes,kept,kept,kept,
+arb-spa,121,4,to_whom_what,engrave,beneficiary,many countries,kept,kept,kept,
+arb-spa,121,5,to_whom_what,example,is,portraits of the prime minister,kept,changed,changed,pivot: 'photographs' (labelled a minor meaning shift in Phase 7)
+arb-spa,121,6,other,portraits,place,front of the new notes,kept,kept,kept,
+arb-spa,121,7,number,notes,value,5 and 100 dollars,kept,kept,kept,
+arb-spa,137,1,to_whom_what,build,object,the dam,kept,kept,kept,
+arb-spa,137,2,did_what,build,action,build (dam),kept,kept,kept,
+arb-spa,137,3,number,build,year,1963,kept,kept,kept,
+arb-spa,137,4,who,seasonal floods,undergoer_of,stop,kept,kept,kept,
+arb-spa,137,5,did_what,stop,action,stop (floods),kept,kept,kept,
+arb-spa,137,6,did_what,floods,action,spread sediment,kept,kept,kept,pivot Spanish ungrammatical ('cesaron que extenderían') but the fact is recoverable
+arb-spa,137,7,other,spread,place,throughout the river,kept,kept,kept,
+arb-spa,139,1,number,extinct species,count,two,kept,kept,kept,
+arb-spa,139,2,did_what,fish species,state,become extinct,kept,kept,kept,
+arb-spa,139,3,number,endangered species,count,two others,kept,kept,kept,
+arb-spa,139,4,did_what,fish species,state,become endangered,kept,kept,kept,
+arb-spa,139,5,to_whom_what,endangered species,includes,humpback chub,changed,changed,changed,direct: 'la cebolla' (the onion); pivot: catfish
+arb-spa,139,6,other,extinction,cause,as a result,kept,kept,kept,
+arb-spa,281,1,number,people,count,three,kept,kept,kept,
+arb-spa,281,2,other,people,place,inside the house,kept,kept,kept,
+arb-spa,281,3,who,the car,agent_of,hit,kept,kept,kept,
+arb-spa,281,4,did_what,hit,action,hit (house),kept,kept,kept,
+arb-spa,281,5,to_whom_what,hit,object,the house,changed,changed,changed,English 'hit him' turns the house into a man; both Spanish outputs use a masculine pronoun ('con él' / 'lo') that cannot refer to 'la casa'
+arb-spa,281,6,negation,people,hurt,none of them hurt,kept,kept,kept,
+arb-spa,293,1,who,Israel,agent_of,demand,kept,kept,kept,
+arb-spa,293,2,did_what,demand,action,demand (presence),kept,kept,kept,
+arb-spa,293,3,to_whom_what,demand,object,continued military presence,changed,kept,kept,direct: 'permanente' (permanent) instead of continued
+arb-spa,293,4,other,presence,place,in the valley,lost,lost,lost,
+arb-spa,293,5,number,presence,duration,ten years,kept,kept,kept,
+arb-spa,293,6,other,presence,condition,once an agreement is signed,kept,kept,kept,
+arb-spa,293,7,who,Palestinian Authority,agent_of,agree,kept,kept,kept,
+arb-spa,293,8,did_what,agree,action,agree (to presence),kept,kept,kept,
+arb-spa,293,9,number,presence,duration,only five years,kept,kept,kept,
+ary-spa,30,1,negation,dinosaur feathers,have,not have,kept,kept,kept,
+ary-spa,30,2,to_whom_what,have,object,important and complete chain of evolution ('backbone'),kept,kept,kept,judged against the Darija source (which differs from the FLORES English)
+ary-spa,30,3,to_whom_what,feathers,have,other feather features,kept,kept,kept,
+ary-spa,30,4,who,researchers,agent_of,find,kept,kept,kept,
+ary-spa,30,5,did_what,find,action,find (conclude),kept,kept,kept,
+ary-spa,30,6,other,backbone,came,after the other features,changed,changed,changed,all outputs: 'derived from' instead of 'came after'
+ary-spa,30,7,other,'because ... but' clause,cause_of,researchers' conclusion,kept,changed,changed,pivot: 'because' now explains 'they do have other feathers characteristics'
+ary-spa,46,1,who,he,agent_of,say,kept,kept,kept,
+ary-spa,46,2,did_what,say,action,say,kept,kept,kept,
+ary-spa,46,3,who,we,agent_of,try to reduce,kept,kept,kept,
+ary-spa,46,4,did_what,reduce,action,try to reduce,kept,kept,kept,
+ary-spa,46,5,to_whom_what,reduce,object,carbon dioxide per unit of GDP,kept,kept,kept,
+ary-spa,46,6,number,reduce,deadline,2020,kept,kept,kept,'from here to 2020' copies the source wording (minor meaning shift in Phase 7) but the year is kept
+ary-spa,46,7,number,reduce,baseline,2005 level,kept,kept,kept,
+ary-spa,186,1,who,(people),agent_of,suspect,kept,changed,changed,pivot: 'I suspect that I am infected'
+ary-spa,186,2,other,cases,suspected of,H5N1,kept,kept,kept,
+ary-spa,186,3,other,cases,place,Croatia,lost,lost,lost,
+ary-spa,186,4,negation,cases,status,not confirmed,lost,lost,lost,all outputs: 'still confirmed'
+ary-spa,186,5,other,not confirmed,aspect,still,kept,kept,kept,
+ary-spa,244,1,who,camera,agent_of,show,kept,kept,kept,
+ary-spa,244,2,other,camera,mounted on,back of the shuttle,changed,kept,kept,direct: 'helicóptero'
+ary-spa,244,3,did_what,show,action,show,kept,kept,kept,
+ary-spa,244,4,number,show,time,about 3 minutes after launch,kept,kept,kept,
+ary-spa,244,5,to_whom_what,show,object,pieces of insulation foam,changed,kept,kept,direct: 'fumiga' (not a word)
+ary-spa,244,6,other,foam,separating from,fuel tank,kept,kept,kept,
+ary-spa,250,1,who,Hokuriku Electric Power,agent_of,report,kept,kept,kept,name spelled 'Hokurico' in all outputs but still identifiable
+ary-spa,250,2,negation,report,polarity,did not report,kept,kept,kept,
+ary-spa,250,3,to_whom_what,report,object,effects of the earthquake,kept,kept,kept,
+ary-spa,250,4,did_what,report,action,report (second clause),kept,kept,kept,
+ary-spa,250,5,number,reactors,ids,No. 1 and 2,kept,kept,kept,
+ary-spa,250,6,other,reactors,place,Shika nuclear power plant,changed,changed,changed,direct: 'Chica'; pivot: 'Cheka'
+ary-spa,250,7,did_what,reactors,state,shut down,kept,changed,changed,pivot: 'were shutting down' (ongoing instead of done)
+ary-spa,298,1,who,Martelly,possessor_of,council,kept,kept,kept,
+ary-spa,298,2,to_whom_what,council,is,provisional electoral council,kept,kept,kept,
+ary-spa,298,3,number,council,ordinal,fifth,kept,kept,kept,
+ary-spa,298,4,number,council,period,four years,kept,kept,kept,
+ary-spa,312,1,number,hostages,count,six,kept,kept,kept,
+ary-spa,312,2,to_whom_what,hostages,include,small children and old people,kept,changed,changed,pivot: 'adults' instead of old people
+ary-spa,312,3,did_what,hostages,undergo,released,changed,changed,changed,direct: 'asesinados' (killed); pivot: 'shot'
+ary-spa,312,4,other,released,time,early,changed,changed,changed,all outputs: 'first'
+ary-spa,312,5,to_whom_what,Filipino photographers,also_undergo,released,changed,changed,changed,direct: also killed; pivot: photographers become the shooters ('by Filipino photographers')
