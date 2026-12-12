@@ -21,7 +21,9 @@ The main message of the summary is that **neither route wins**: direct and Engli
 | 4 | Repository layout updated with the bonus notebooks (05c, 05e), `results/error_analysis/`, `results/judge/council/`, `results/human_review/`, `doc/error_analysis.md` and `contributions/` | `README.md` (`338e2ba`), section *Repository layout* |
 | 5 | Team table with roles and links to every contribution file | `README.md` (`338e2ba`), section *Team* |
 | 6 | Progress list closed for Phases 6–8; open items (reviewer check of the presentation examples, presentation) listed | `README.md` (`338e2ba`), section *Progress* |
-| 7 | Presentation (3 minutes): slides and speaker notes | in progress |
+| 7 | Model commit hash added to the run record (it was null since Phase 3) | `results/run_config.json`, `results/translations/record_table.csv`, `problems_log.md` |
+| 8 | Checked the request to rename the filled reviewer sheets; kept the names because notebook 06 and the SHA-256 record depend on them, and logged the decision | `problems_log.md` |
+| 9 | Presentation (3 minutes): slides and speaker notes | in progress |
 
 ## 1. How the summary was built
 

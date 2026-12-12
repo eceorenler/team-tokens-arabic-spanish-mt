@@ -23,7 +23,7 @@ The full problem statement, questions and hypotheses are in [`doc/research_probl
 |---|---|
 | Directions | MSA (`arb_Arab`) → Spanish (`spa_Latn`); reverse: Spanish → MSA; hard language: Darija (`ary_Arab`) → Spanish |
 | Data | FLORES+ `devtest`, 200 frozen sentences (seed 20261210) |
-| Model | `facebook/nllb-200-distilled-600M`, beam search with 4 beams |
+| Model | `facebook/nllb-200-distilled-600M` (revision `f8d333a`), beam search with 4 beams |
 | Routes | Direct: `source → target` · Pivot: `source → eng_Latn → target`, same checkpoint, English intermediate saved |
 | Metrics | Corpus BLEU and chrF, paired bootstrap |
 | LLM judge | `gemini-3.5-flash-lite`, temperature 0, 3 rounds × 200 items × 3 directions (blind, A/B swapped, reference shown) |
