@@ -30,6 +30,7 @@ The full problem statement, questions and hypotheses are in [`doc/research_probl
 | Calibration | Independent bilingual reviewer, 60 items per direction, Cohen's kappa with bootstrap intervals |
 | Error analysis | 10 error categories, labelled blind to the route, frozen and fingerprinted before unblinding |
 | Bonus | Council of judges: `gemini-3.8-flash` and `claude-haiku-5-5` added on the reviewer's 60 items per direction · Facts graph: 88 facts in 14 sentences checked in both routes |
+| Targeted test | 32 MSA sentences built for RQ2 (8 base sentences × 4 variants: you to a woman, you plural, you to a man, she), same model and routes; checked on the Spanish adjective ending |
 
 ## Results
 
@@ -56,7 +57,20 @@ The two routes are statistically indistinguishable in every direction, for the j
 ### RQ2 – What the pivot loses
 
 - For an Arabic source, the pivot goes wrong in the English step: 85% of its errors in MSA → Spanish and 92% in Darija → Spanish are already in the English. In Spanish → MSA most pivot errors appear in the English → Arabic step instead.
-- **H2 is not supported.** Only 10 of 600 test sentences carry gender, number or addressee information that English does not mark. Pivot-only errors in this category are 5 of 55, against 2 of 51 for direct-only errors (p = 0.25). FLORES+ is general-domain text, so a targeted test set would be needed.
+- **On FLORES+, H2 could not be tested.** Only 10 of 600 test sentences carry gender, number or addressee information that English does not mark. Pivot-only errors in this category are 5 of 55, against 2 of 51 for direct-only errors (p = 0.25).
+- **On a targeted set, H2 is supported** ([`doc/targeted_test.md`](doc/targeted_test.md)). 32 MSA sentences were built so that only the agreement changes. On the 16 items where English cannot carry the information, the direct route keeps it and the pivot does not in 8 items; the reverse happens in 0 (one-sided sign test, p = 0.004).
+
+| Variant | English carries it | Direct kept | Pivot kept |
+|---|---:|---:|---:|
+| you, to a woman | 0/8 | 2/8 | 0/8 |
+| you, plural | 0/8 | 6/8 | 0/8 |
+| you, to a man (control) | 0/8 | 6/8 | 6/8 |
+| she (control) | 7/8 | 7/8 | 6/8 |
+
+  - **Number is lost in English.** The pivot turns plural "you" into singular *tú* in all 8 plural items; the direct route keeps the plural in 6.
+  - **Gender is lost on both routes, for different reasons.** The pivot loses it in English. The direct route loses it to the model's masculine default: it writes *registrado* for a woman in 5 of 8 items.
+  - **The control works.** Where English can say "she", the pivot keeps the feminine as well as the direct route.
+  - The set and the hypothesis were committed before the run (`c6b0546`, `06d22ae`, 16:23–16:24 UTC+3; run 16:30). One frame (F7) had a poor Arabic word choice; without it the result is 6 vs 0, p = 0.016.
 
 ### RQ3 – Darija as the source
 
@@ -89,7 +103,7 @@ The two routes are statistically indistinguishable in every direction, for the j
 | | Status |
 |---|---|
 | H1 – direct preferred for MSA → Spanish on meaning | Not supported |
-| H2 – pivot-only errors concentrated in gender/number/addressee | Not supported (too few cases) |
+| H2 – pivot loses gender/number/addressee that English does not mark | Not testable on FLORES+ (too few cases); **supported on the targeted set** (8 vs 0, p = 0.004) |
 | H3 – both routes worse with Darija; pivot hurt less | First part supported, second part partly |
 | H4 – judge weaker on Arabic output; position bias | Position bias supported, Arabic part not |
 
@@ -97,6 +111,7 @@ The two routes are statistically indistinguishable in every direction, for the j
 
 ```
 data/
+├── targeted_test_set.csv   targeted gender/number test (32 sentences, committed before the run)
 ├── raw/                    FLORES+ files as downloaded
 ├── processed/              dev and devtest aligned by sentence id
 ├── dataset_stats.csv
@@ -113,7 +128,8 @@ notebooks/
 ├── 05e_council_vs_reviewer.ipynb     bonus: each judge and the council vs the reviewer
 ├── 06_human_calibration_kappa.ipynb
 ├── 07_error_analysis.ipynb
-└── 08_facts_graph.ipynb              bonus: facts graph
+├── 08_facts_graph.ipynb              bonus: facts graph
+└── 09_targeted_gender_number_test.ipynb   RQ2: targeted gender/number test
 results/
 ├── run_config.json         model, decoding, versions, run date
 ├── translations/           direct and pivot outputs, English intermediates, record table
@@ -122,11 +138,13 @@ results/
 │   └── council/            bonus: council of judges
 ├── human_review/           reviewer sheets and decisions
 ├── error_analysis/         error labels, pivot error origin, RQ2/RQ3 tables, figures
-└── facts_graph/            bonus: fact annotation, summary tables, figure
+├── facts_graph/            bonus: fact annotation, summary tables, figure
+└── targeted_test/          RQ2: targeted test translations, checks and results
 doc/
 ├── research_problem.md     problem, questions and hypotheses (before the results)
 ├── error_analysis.md       Phase 7 write-up
-└── facts_graph.md          bonus: facts graph write-up
+├── facts_graph.md          bonus: facts graph write-up
+└── targeted_test.md        RQ2: targeted test design, hypothesis and results
 contributions/              one file per team member
 problems_log.md             problems we hit and how we dealt with them
 ```
@@ -139,7 +157,7 @@ problems_log.md             problems we hit and how we dealt with them
 
 | Role | Member | Phases |
 |---|---|---|
-| Person A | [Ece Mina Örenler](contributions/ECE_MİNA_ÖRENLER_220901539_eceorenler.md) | Setup and coordination; Phases 1–5a |
+| Person A | [Ece Mina Örenler](contributions/ECE_MINA_ORENLER_220901539_eceorenler.md) | Setup and coordination; Phases 1–5a; targeted gender/number test |
 | Person B | [Zehra Özcan](contributions/ZEHRA_OZCAN_2309011051_zehraoz36.md) | Phase 5b LLM judge; bonus council of judges |
 | Person C | [Tuana Harmankaya](contributions/TUANA_HARMANKAYA_2309111029_tia88na.md) | Phase 6 human calibration and kappa |
 | Person D | [Yunus Emre Demirel](contributions/YUNUS_EMRE_DEMIREL_210911053_iondris.md) | Phase 7 error analysis; Darija as a hard language |
@@ -153,6 +171,6 @@ problems_log.md             problems we hit and how we dealt with them
 - [x] Phase 5 – LLM judge (5a: blind A/B mapping and reviewer sheets · 5b: 3 rounds × 3 directions × 200 items)
 - [x] Phase 6 – Human calibration (Cohen's kappa)
 - [x] Phase 7 – Error analysis
-- [x] Phase 8 – Bonus experiments: reverse direction (Spanish → MSA), council of judges (5c, 5e), facts graph (08). Jev as a judge was not run (paid credit only; see `problems_log.md`).
-- [ ] Reviewer check of the presentation error examples
+- [x] Phase 8 – Bonus experiments: reverse direction (Spanish → MSA), council of judges (5c, 5e), facts graph (08), Darija as a hard language (Phase 7). Not attempted: Jev as a judge (paid access only), subtitle translation, training our own model, cross-group test.
+- [x] Phase 9 – Targeted gender/number test for RQ2 (09)
 - [ ] Presentation
