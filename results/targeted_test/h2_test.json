@@ -1,0 +1,7 @@
+{
+  "items": 16,
+  "only_direct_kept": 8,
+  "only_pivot_kept": 0,
+  "p_one_sided_sign_test": 0.0039,
+  "pivot_lost_where_english_lacks_info": 13
+}

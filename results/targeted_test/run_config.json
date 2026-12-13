@@ -1,0 +1,9 @@
+{
+  "model": "facebook/nllb-200-distilled-600M",
+  "num_beams": 4,
+  "max_new_tokens": 256,
+  "seed": 20261210,
+  "device": "cpu",
+  "test_set_sha256": "9bd551f97ac6f8619ffdf984ab2666a4fe165ad186472a446b8c7364413fa2ab",
+  "run_utc": "2026-12-13T13:30:59+00:00"
+}

@@ -1,0 +1,5 @@
+group,items,english_has_info,direct_kept,direct_lost,direct_unclear,pivot_kept,pivot_lost,pivot_unclear
+you (to a woman),8,0,2,5,1,0,5,3
+you (plural),8,0,6,1,1,0,8,0
+you (to a man) - control,8,0,6,0,2,6,0,2
+she - control,8,7,7,0,1,6,0,2
