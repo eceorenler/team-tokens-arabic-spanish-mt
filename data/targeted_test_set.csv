@@ -1,0 +1,33 @@
+item_id,frame,variant,source_arb,spanish_concept,stems,expected_feature,expected_ending,english_carries_info,why
+F1-2sg_f,F1,2sg_f,هل أنت مسجلة في المركز الصحي؟,registrado,registrad|inscrit|empadronad,feminine singular,a,no,English 'you' has no gender
+F1-2sg_m,F1,2sg_m,هل أنت مسجل في المركز الصحي؟,registrado,registrad|inscrit|empadronad,masculine singular,o,no,English 'you' has no gender (control for default masculine)
+F1-2pl,F1,2pl,هل أنتم مسجلون في المركز الصحي؟,registrado,registrad|inscrit|empadronad,plural,os|as,no,English 'you' has no number
+F1-3sg_f,F1,3sg_f,هل هي مسجلة في المركز الصحي؟,registrado,registrad|inscrit|empadronad,feminine singular,a,yes,English 'she' keeps the gender (control)
+F2-2sg_f,F2,2sg_f,أنت جاهزة للفحص الآن.,listo,list|preparad,feminine singular,a,no,English 'you' has no gender
+F2-2sg_m,F2,2sg_m,أنت جاهز للفحص الآن.,listo,list|preparad,masculine singular,o,no,English 'you' has no gender (control for default masculine)
+F2-2pl,F2,2pl,أنتم جاهزون للفحص الآن.,listo,list|preparad,plural,os|as,no,English 'you' has no number
+F2-3sg_f,F2,3sg_f,هي جاهزة للفحص الآن.,listo,list|preparad,feminine singular,a,yes,English 'she' keeps the gender (control)
+F3-2sg_f,F3,2sg_f,يبدو أنك متعبة جدا اليوم.,cansado,cansad|agotad|fatigad,feminine singular,a,no,English 'you' has no gender
+F3-2sg_m,F3,2sg_m,يبدو أنك متعب جدا اليوم.,cansado,cansad|agotad|fatigad,masculine singular,o,no,English 'you' has no gender (control for default masculine)
+F3-2pl,F3,2pl,يبدو أنكم متعبون جدا اليوم.,cansado,cansad|agotad|fatigad,plural,os|as,no,English 'you' has no number
+F3-3sg_f,F3,3sg_f,يبدو أنها متعبة جدا اليوم.,cansado,cansad|agotad|fatigad,feminine singular,a,yes,English 'she' keeps the gender (control)
+F4-2sg_f,F4,2sg_f,إذا كنت مريضة، اتصلي بالطبيب.,enfermo,enferm,feminine singular,a,no,English 'you' has no gender
+F4-2sg_m,F4,2sg_m,إذا كنت مريضا، اتصل بالطبيب.,enfermo,enferm,masculine singular,o,no,English 'you' has no gender (control for default masculine)
+F4-2pl,F4,2pl,إذا كنتم مرضى، اتصلوا بالطبيب.,enfermo,enferm,plural,os|as,no,English 'you' has no number
+F4-3sg_f,F4,3sg_f,إذا كانت مريضة، يجب أن تتصل بالطبيب.,enfermo,enferm,feminine singular,a,yes,English 'she' keeps the gender (control)
+F5-2sg_f,F5,2sg_f,لا داعي لأن تكوني قلقة.,preocupado,preocupad|inquiet|nervios,feminine singular,a,no,English 'you' has no gender
+F5-2sg_m,F5,2sg_m,لا داعي لأن تكون قلقا.,preocupado,preocupad|inquiet|nervios,masculine singular,o,no,English 'you' has no gender (control for default masculine)
+F5-2pl,F5,2pl,لا داعي لأن تكونوا قلقين.,preocupado,preocupad|inquiet|nervios,plural,os|as,no,English 'you' has no number
+F5-3sg_f,F5,3sg_f,لا داعي لأن تكون هي قلقة.,preocupado,preocupad|inquiet|nervios,feminine singular,a,yes,English 'she' keeps the gender (control)
+F6-2sg_f,F6,2sg_f,هل أنت متأكدة من موعد الفحص؟,seguro,segur,feminine singular,a,no,English 'you' has no gender
+F6-2sg_m,F6,2sg_m,هل أنت متأكد من موعد الفحص؟,seguro,segur,masculine singular,o,no,English 'you' has no gender (control for default masculine)
+F6-2pl,F6,2pl,هل أنتم متأكدون من موعد الفحص؟,seguro,segur,plural,os|as,no,English 'you' has no number
+F6-3sg_f,F6,3sg_f,هل هي متأكدة من موعد الفحص؟,seguro,segur,feminine singular,a,yes,English 'she' keeps the gender (control)
+F7-2sg_f,F7,2sg_f,أنت ملقحة ضد الإنفلونزا.,vacunado,vacunad|inmunizad,feminine singular,a,no,English 'you' has no gender
+F7-2sg_m,F7,2sg_m,أنت ملقح ضد الإنفلونزا.,vacunado,vacunad|inmunizad,masculine singular,o,no,English 'you' has no gender (control for default masculine)
+F7-2pl,F7,2pl,أنتم ملقحون ضد الإنفلونزا.,vacunado,vacunad|inmunizad,plural,os|as,no,English 'you' has no number
+F7-3sg_f,F7,3sg_f,هي ملقحة ضد الإنفلونزا.,vacunado,vacunad|inmunizad,feminine singular,a,yes,English 'she' keeps the gender (control)
+F8-2sg_f,F8,2sg_f,أنت مدعوة إلى المقابلة يوم الاثنين.,invitado,invitad|convocad|citad|llamad,feminine singular,a,no,English 'you' has no gender
+F8-2sg_m,F8,2sg_m,أنت مدعو إلى المقابلة يوم الاثنين.,invitado,invitad|convocad|citad|llamad,masculine singular,o,no,English 'you' has no gender (control for default masculine)
+F8-2pl,F8,2pl,أنتم مدعوون إلى المقابلة يوم الاثنين.,invitado,invitad|convocad|citad|llamad,plural,os|as,no,English 'you' has no number
+F8-3sg_f,F8,3sg_f,هي مدعوة إلى المقابلة يوم الاثنين.,invitado,invitad|convocad|citad|llamad,feminine singular,a,yes,English 'she' keeps the gender (control)
