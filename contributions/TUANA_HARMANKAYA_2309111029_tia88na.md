@@ -47,6 +47,19 @@ reviewer called 30 of 60 items a tie in Arabic -> Spanish, the judge only 36 of 
 
 ## 2. Reading the 84 disagreements
 
+Every disagreement was read with the source sentence, both translations and the
+reference side by side, together with the judge's own stated reason, and given one
+cause:
+
+- **judge wrong** - the reviewer's verdict is the defensible one; the judge put fluency
+  before meaning or missed a content error.
+- **reviewer slip** - the judge's verdict is the defensible one; the reviewer missed a
+  visible error such as a corrupted name.
+- **reviewer looked at something else** - both translations are poor, so the reviewer
+  answered `review` while the judge still chose the less bad one.
+- **A and B nearly identical** - the two translations differ in wording only; the
+  reviewer's `tie` is reasonable and the judge's choice is arbitrary.
+
 | Cause | Items |
 |---|---:|
 | A and B nearly identical | 50 |
@@ -93,8 +106,8 @@ pivot route on reference-based metrics.
 ## 4. Limitations of this phase
 
 - 60 items per direction; the bootstrap intervals are wide and all overlap.
-- One reviewer, and the sheets carry no name field, so it is not recorded whether the
-  same person filled all three directions.
+- One reviewer judged all three directions (confirmed with the reviewer), so the three
+  kappa values are comparable, but they rest on a single person's judgement.
 - The reviewer left no comments, so the reasons behind their decisions are reconstructed
   from the translations rather than stated.
 - Kappa is computed against the judge's round 1 only. The judge's position inconsistency
@@ -109,3 +122,4 @@ pivot route on reference-based metrics.
 - `3c60a43` - Add RQ1 route results (direct vs pivot, judge and reviewer)
 - `3c42d7f` - Add judge and kappa runs to the record table
 - `b99e8e5` - Update notebook 06: kappa, disagreement causes, RQ1 unblinding
+- `50afb33` - Tidy notebook 06: remove helper cells, document the cause categories
