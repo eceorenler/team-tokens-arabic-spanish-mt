@@ -1,9 +1,9 @@
 # Ece Mina Örenler
 
-- Student ID:220901539
+- Student ID: 220901539
 - GitHub: [@eceorenler](https://github.com/eceorenler)
 - Repository: [eceorenler/team-tokens-arabic-spanish-mt](https://github.com/eceorenler/team-tokens-arabic-spanish-mt)
-- Role: Person A – project setup and coordination; Phases 1–5a (research problem, dataset, translation, BLEU, blind A/B mapping and reviewer sheets)
+- Role: Person A – project setup and coordination; Phases 1–5a (research problem, dataset, translation, BLEU, blind A/B mapping and reviewer sheets); targeted gender/number test (RQ2)
 
 ## Summary
 
@@ -16,6 +16,8 @@ I set up the project and built the pipeline up to the point where the judge and 
 - prepared the blind A/B material for the judge and the bilingual reviewer.
 
 I also organised the reviewer, split the remaining work between the team, and kept the A/B mapping sealed until all judgments were recorded.
+
+After Phase 7 showed that FLORES+ cannot test H2, I designed and ran a **targeted gender/number test**. It is the only part of the study that answers RQ2 directly: the pivot loses what English cannot say (8 vs 0, p = 0.004).
 
 The research questions and hypotheses were committed **before** any result existed (`8bed033`, 22:44), and the test set was frozen before any model output was produced. Every later phase compares against that record.
 
@@ -33,7 +35,8 @@ The research questions and hypotheses were committed **before** any result exist
 | 8 | Reviewer sheets (60 items per direction, drop-down decisions, no reference or system names), right-to-left layout for Arabic | `results/human_review/reviewer_sheet_*.xlsx` (`1112bdb`) |
 | 9 | Reviewer coordination: instructions, priority order and deadline; hand-over of the sealed mapping to Person C after all judgments were recorded | messages to the reviewer; `3fdf3fd` (mapping verified by Person C) |
 | 10 | Task split for Persons B–E with detailed steps and bonus descriptions | shared with the team (not in the repository) |
-| 11 | Problems in Phases 2–4 | `problems_log.md` |
+| 11 | Problems in Phases 2–4 and in the targeted test | `problems_log.md` |
+| 12 | Targeted gender/number test for RQ2: 32 minimal-pair sentences, hypothesis committed before the run, translation, automatic and manual check, sign test | `data/targeted_test_set.csv`, `doc/targeted_test.md`, `notebooks/09_targeted_gender_number_test.ipynb`, `results/targeted_test/` (`c6b0546`, `06d22ae`, `2dcea32`, `de261fe`, `2c26a41`) |
 
 ## 1. Research problem (Phase 1)
 
@@ -93,13 +96,36 @@ The reverse direction reuses the same sentences. A reviewer who judged a sentenc
 - The mapping file itself was **not** committed. Only its SHA-256 (`c17c69ed…a441b`) went into the repository. I handed the mapping over after the judge's three rounds and the reviewer's decisions were recorded. Person C verified it against the fingerprint before opening it (exact match).
 - The reviewer sheets were checked automatically for system names and references.
 
-## 6. Limitations of my phases
+## 6. Targeted gender/number test (RQ2)
+
+**Why.** Phase 7 found that only 10 of 600 FLORES+ sentences carry gender, number or addressee information that English does not mark, so H2 could not be tested there.
+
+**Design.**
+- 8 base sentences from the public-service scenario, each in 4 variants that differ only in the agreement of one adjective or participle: you to a woman, you plural, you to a man (control), she (control).
+- The output is Spanish, where the agreement shows in the adjective ending, so the check needs no Arabic reader. A rule reads the ending and unclear rows are read by hand.
+- The set and the hypothesis were committed **before** the run (`c6b0546`, `06d22ae`).
+
+**Result.**
+
+| Variant | English carries it | Direct kept | Pivot kept |
+|---|---:|---:|---:|
+| you, to a woman | 0/8 | 2/8 | 0/8 |
+| you, plural | 0/8 | 6/8 | 0/8 |
+| you, to a man (control) | 0/8 | 6/8 | 6/8 |
+| she (control) | 7/8 | 7/8 | 6/8 |
+
+- Where English cannot carry the information, direct keeps it and pivot does not in 8 items, the reverse in 0 (p = 0.004).
+- Number is lost in the English step. Gender is lost on both routes: by the pivot in English, by the direct route to the model's masculine default.
+- One frame (F7) had a poor Arabic word choice. The set was frozen, so F7 is reported. Without F7 the result is 6 vs 0, p = 0.016.
+
+## 7. Limitations of my phases
 
 - One model (NLLB-200-distilled-600M), so all conclusions are about this model.
 - FLORES+ is general-domain text and its references come from English, which can favour the pivot on reference-based metrics.
 - Darija in FLORES+ is in Arabic script; in 4 of the 200 sentences it is identical to the MSA text.
 - The automatic language check cannot tell MSA from Darija.
-- `model_revision` was not captured automatically (transformers 5) and has to be recorded by hand.
+- `model_revision` was not captured automatically (transformers 5); Person E recorded it by hand.
+- The targeted test sentences were written by the team with AI assistance and not checked by a native speaker; the test is a small probe of one mechanism (32 items).
 
 ## Commit evidence
 
@@ -112,3 +138,5 @@ The reverse direction reuses the same sentences. A reviewer who judged a sentenc
 - `dc38618` – corpus BLEU, chrF and paired bootstrap
 - `67bcf64` – executed BLEU notebook
 - `1112bdb` – updated reviewer sheets (right-to-left layout for Arabic)
+- `c6b0546`, `06d22ae` – targeted test set, plan and hypothesis (before the run)
+- `2dcea32`, `de261fe`, `2c26a41` – targeted test results, executed notebook, results write-up
