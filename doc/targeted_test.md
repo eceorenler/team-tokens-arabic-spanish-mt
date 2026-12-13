@@ -48,4 +48,53 @@ H2 could not be tested on FLORES+: only 10 of 600 test sentences carry gender, n
 
 ## Results
 
-*(added after the run: `results/targeted_test/`)*
+*Added after the run (2026-12-13). Files: `results/targeted_test/`, `notebooks/09_targeted_gender_number_test.ipynb`.*
+
+### Kept / lost per variant
+
+The automatic rule plus a manual reading of the unclear rows (`MANUAL` in notebook 09).
+
+| Variant | Items | English carries it | Direct kept / lost / unclear | Pivot kept / lost / unclear |
+|---|---:|---:|---|---|
+| `2sg_f` – you, to a woman | 8 | 0 | 2 / 5 / 1 | 0 / 5 / 3 |
+| `2pl` – you, plural | 8 | 0 | 6 / 1 / 1 | 0 / 8 / 0 |
+| `2sg_m` – you, to a man (control) | 8 | 0 | 6 / 0 / 2 | 6 / 0 / 2 |
+| `3sg_f` – she (control) | 8 | 7 | 7 / 0 / 1 | 6 / 0 / 2 |
+
+`unclear` means the output expresses no gender or number at all, for example *No tienes que preocuparte*.
+
+### Pre-registered test
+
+- On the 16 items where English cannot carry the information, **direct keeps it and pivot does not in 8 items; the reverse happens in 0**.
+- Exact one-sided sign test: **p = 0.004** (`h2_test.json`).
+- The pivot gets the feature wrong in 13 of these 16 items and leaves it unexpressed in the other 3. The English intermediate carries it in none of them.
+
+**H2-targeted is supported.**
+
+### What the numbers show
+
+1. **Number is lost in English.**
+   - The English intermediate never marks plural "you" (0/8). The pivot then produces singular *tú* in all 8 plural items: *¿Estás registrado…?*, *Te invitan…*.
+   - The direct route keeps the plural in 6/8: *¿Están registrados…?*, *Están invitados…*.
+2. **Gender is lost on both routes, for different reasons.**
+   - Addressing a woman, the pivot never keeps the feminine (0/8), because English "you" has no gender.
+   - The direct route keeps it in only 2/8 and writes the masculine elsewhere: *¿Estás registrado…?* for هل أنت مسجلة.
+   - The masculine control is right on both routes (6/8). The model translates "you" as masculine by default.
+   - So the pivot loses gender **in English**, and the direct route loses it **to the model's masculine default**.
+3. **The control works.**
+   - Where English *can* carry the information ("she"), the pivot keeps the feminine as well as the direct route (6/8 vs 7/8).
+   - The loss appears exactly where English has no form for the information.
+
+### Sensitivity check
+
+- Frame F7 (ملقحة, "vaccinated") was a poor wording choice: the word more often means "pollinated / inseminated".
+- Both routes produced nonsense for F7 (*contaminados*, *controlada*, *Es una inyección*). Where F7 keeps the feature, it does so on a wrong word.
+- The set was frozen, so F7 stays in the main result. Without F7, the test is **6 vs 0, p = 0.016**, so the conclusion does not depend on it.
+
+### Link to the main study
+
+- On FLORES+ only 10 of 600 sentences carried this kind of information, so H2 could not be tested there (`doc/error_analysis.md`, §3.4).
+- On a set built for the question, the effect is clear for number and present for gender.
+- For the public-service user this means:
+  - an officer's message to "you (all)" routed through English reaches the family as a message to one person;
+  - neither route reliably addresses a woman as a woman.
