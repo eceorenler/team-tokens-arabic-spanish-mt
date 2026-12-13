@@ -244,8 +244,8 @@ These extend the limitations stated before the results (`doc/research_problem.md
   - One model from one company, with position consistency of only 64.5–67%.
   - Its real errors put fluency before meaning (Phase 6).
 - **Human evaluation.**
-  - One reviewer, 60 items per direction, no comments.
-  - The sheets carry no name, so it is not recorded whether the same person judged all three directions.
+  - 60 items per direction, no comments.
+  - One reviewer judged all three directions (confirmed with the reviewer).
   - The reviewer's Darija proficiency was not formally confirmed, although the project plan (task 42) asked for it. The 14 `review` answers on Darija may partly reflect this.
 - **Error annotation.**
   - Each translation was labelled once; agreement between annotators was not measured.
