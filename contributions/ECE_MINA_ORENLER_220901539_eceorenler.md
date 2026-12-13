@@ -1,6 +1,6 @@
 # Ece Mina Örenler
 
-- Student ID: STUDENT_ID
+- Student ID:220901539
 - GitHub: [@eceorenler](https://github.com/eceorenler)
 - Repository: [eceorenler/team-tokens-arabic-spanish-mt](https://github.com/eceorenler/team-tokens-arabic-spanish-mt)
 - Role: Person A – project setup and coordination; Phases 1–5a (research problem, dataset, translation, BLEU, blind A/B mapping and reviewer sheets)
