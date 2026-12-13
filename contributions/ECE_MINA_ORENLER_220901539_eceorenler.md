@@ -32,7 +32,7 @@ The research questions and hypotheses were committed **before** any result exist
 | 7 | Blind A/B mapping for all 600 items; the mapping was kept outside the repo and only its fingerprint was committed | `notebooks/05a_ab_mapping_and_reviewer_sheets.ipynb`, `results/judge/judge_items_*.csv`, `results/judge/ab_mapping_fingerprint.json` (`20c15f6`, `f76cf77`) |
 | 8 | Reviewer sheets (60 items per direction, drop-down decisions, no reference or system names), right-to-left layout for Arabic | `results/human_review/reviewer_sheet_*.xlsx` (`1112bdb`) |
 | 9 | Reviewer coordination: instructions, priority order and deadline; hand-over of the sealed mapping to Person C after all judgments were recorded | messages to the reviewer; `3fdf3fd` (mapping verified by Person C) |
-| 10 | Task split for Persons B–E with detailed steps and bonus descriptions | team document (`Proje4_Durum_ve_Gorev_Dagilimi.pdf`) |
+| 10 | Task split for Persons B–E with detailed steps and bonus descriptions | shared with the team (not in the repository) |
 | 11 | Problems in Phases 2–4 | `problems_log.md` |
 
 ## 1. Research problem (Phase 1)
